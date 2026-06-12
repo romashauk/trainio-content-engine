@@ -1,0 +1,218 @@
+/* Trainio — on-brand article preview styles
+   Mirrors the design tokens in the site's app/globals.css. */
+
+:root {
+  /* Brand (green, anchored on #056631) */
+  --brand-50: #e9f5ee;
+  --brand-100: #d3ebdd;
+  --brand-200: #a8d7bc;
+  --brand-600: #056631;
+  --brand-700: #045427;
+
+  /* Ink (text) */
+  --ink-900: #121212;
+  --ink-700: #333333;
+  --ink-500: #6b6b6b;
+  --ink-300: #a3a3a3;
+
+  /* Surfaces & lines */
+  --surface: #ffffff;
+  --surface-subtle: #fafafa;
+  --surface-muted: #f4f4f4;
+  --border: #ececec;
+  --border-strong: #dcdcdc;
+
+  /* Semantic */
+  --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
+  --primary-soft: var(--brand-50);
+  --success: #16a34a;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --shadow-card: 0 1px 2px rgb(18 18 18 / 0.04), 0 8px 24px rgb(18 18 18 / 0.06);
+
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 3rem 1.5rem 6rem;
+  background: var(--surface);
+  color: var(--ink-700);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--brand-200);
+}
+
+/* ---------- Headings (sentence case, tight tracking) ---------- */
+h1,
+h2,
+h3,
+h4 {
+  color: var(--ink-900);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  letter-spacing: -0.015em;
+  margin: 2.5rem 0 0.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+  margin: 2rem 0 0.5rem;
+}
+
+p {
+  margin: 0 0 1.1rem;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--primary-hover);
+  text-decoration: underline;
+}
+
+/* ---------- Lists ---------- */
+ul,
+ol {
+  margin: 0 0 1.25rem;
+  padding-left: 1.4rem;
+}
+
+li {
+  margin-bottom: 0.45rem;
+}
+
+li::marker {
+  color: var(--primary);
+}
+
+/* ---------- Emphasis, quotes, rules ---------- */
+strong {
+  color: var(--ink-900);
+}
+
+blockquote {
+  margin: 1.75rem 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 3px solid var(--brand-200);
+  color: var(--ink-500);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2.5rem 0;
+}
+
+/* ---------- Code (rare in this content) ---------- */
+code {
+  background: var(--surface-muted);
+  border-radius: var(--radius-sm);
+  padding: 0.1em 0.35em;
+  font-size: 0.9em;
+}
+
+/* ---------- Tables ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.9375rem;
+}
+
+th {
+  text-align: left;
+  color: var(--ink-900);
+  background: var(--surface-subtle);
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--border);
+}
+
+/* ---------- Images & figures ---------- */
+img {
+  max-width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--ink-300);
+  text-align: center;
+}
+
+/* ---------- Callout (use for key takeaways) ---------- */
+.callout {
+  background: var(--primary-soft);
+  border: 1px dashed var(--brand-200);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.25rem;
+  margin: 1.75rem 0;
+}
+
+.callout > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- CTA button (solid green — one per article) ---------- */
+.cta,
+a.cta {
+  display: inline-block;
+  background: var(--primary);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cta:hover,
+a.cta:hover {
+  background: var(--primary-hover);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Eyebrow label above H1 */
+.eyebrow {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  margin-bottom: 0.75rem;
+}

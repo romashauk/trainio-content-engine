@@ -1,13 +1,14 @@
-# Brand folder (empty by design)
+# Brand folder — Trainio
 
-The engine is brand-agnostic. Drop brand assets here when ready; stages pick them up automatically — no skill edits needed.
+Brand assets for the engine. Stages pick these up automatically — no skill edits needed.
 
-Expected files (all optional):
+Current files:
 
-- `products.md` — product/feature list with one-line use cases → used by stage 04 (Annotation) to map product mentions into outlines
-- `style-guide.md` — writing voice rules → overrides defaults in stage 05 (Draft)
-- `site.md` — site URL + sitemap or list of published articles → used by stage 02 (References) and stage 06 (internal linking)
+- `products.md` ✅ — product/feature list with use cases → used by stage 04 (Annotation) to map product mentions into outlines
+- `style-guide.md` ✅ — writing voice rules → overrides defaults in stage 05 (Draft)
+- `site.md` ✅ — site URL (https://www.trainio.ai) + published pages → used by stage 02 (References) and stage 06 (internal linking)
+- `preview.css` ✅ — blog styles → used by stage 08 to render on-brand previews
+
+Still missing (optional):
+
 - `tone-examples/` — 3–10 published articles in your voice → the model infers voice from real samples better than from rules
-- `preview.css` — blog styles → used by stage 08 to render on-brand previews
-
-Until these exist, every stage degrades gracefully (noted in its output) and produces neutral, high-quality output.

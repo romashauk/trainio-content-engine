@@ -8,12 +8,13 @@ Edit this file to change engine-wide behavior. Skills read it at the start of ev
 - `engine/linking.md` — internal cluster system, anchor/placement rules, external source tiers
 - `engine/aeo.md` — answer-engine extractability rules, E-E-A-T signals, schema, SERP-feature targeting
 
-## Identity (fill in when brand is connected)
+## Identity
 
-- **Site URL:** TBD — set when brand assets are added (used by stage 02 References and stage 06 internal linking)
-- **Brand name:** TBD
-- **Product list:** `brand/products.md` (does not exist yet — stages 02 and 04 degrade gracefully)
-- **Style guide override:** `brand/style-guide.md` (optional; until it exists, `skills/05-draft.md` defaults apply)
+- **Site URL:** https://www.trainio.ai (sitemap: https://www.trainio.ai/sitemap.xml) — used by stage 02 References and stage 06 internal linking
+- **Brand name:** Trainio
+- **Product list:** `brand/products.md`
+- **Style guide override:** `brand/style-guide.md` (overrides `skills/05-draft.md` defaults)
+- **Site map / link targets:** `brand/site.md`
 
 ## Defaults
 
