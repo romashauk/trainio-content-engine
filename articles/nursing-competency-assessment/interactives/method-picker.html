@@ -1,0 +1,59 @@
+<div id="nca-picker" class="ncax">
+  <style>
+  #nca-picker{--ncax-accent:#0f766e;--ncax-bg:#f8fafc;--ncax-border:#e2e8f0;--ncax-ink:#0f172a;--ncax-muted:#475569;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ncax-ink);max-width:760px;margin:0 auto}
+  #nca-picker *{box-sizing:border-box}
+  #nca-picker .ncax-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0}
+  #nca-picker .ncax-tab{flex:1 1 150px;cursor:pointer;border:1px solid var(--ncax-border);background:#fff;border-radius:10px;padding:12px 14px;text-align:left;transition:.15s;font:inherit;color:inherit}
+  #nca-picker .ncax-tab:hover{border-color:var(--ncax-accent)}
+  #nca-picker .ncax-tab[aria-selected="true"]{background:var(--ncax-accent);border-color:var(--ncax-accent);color:#fff}
+  #nca-picker .ncax-tab b{display:block;font-size:14px;font-weight:700}
+  #nca-picker .ncax-tab span{display:block;font-size:12px;opacity:.85;margin-top:2px}
+  #nca-picker .ncax-panel{border:1px solid var(--ncax-border);background:var(--ncax-bg);border-radius:12px;padding:20px}
+  #nca-picker .ncax-panel h4{margin:0 0 4px;font-size:18px;font-weight:700}
+  #nca-picker .ncax-tag{display:inline-block;font-size:12px;font-weight:600;color:var(--ncax-accent);margin-bottom:12px}
+  #nca-picker .ncax-row{margin:10px 0}
+  #nca-picker .ncax-k{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--ncax-muted);font-weight:700;margin-bottom:2px}
+  #nca-picker .ncax-v{font-size:15px;line-height:1.5}
+  #nca-picker .ncax-v ul{margin:4px 0 0;padding-left:18px}
+  #nca-picker .ncax-v li{margin:2px 0}
+  </style>
+  <div class="ncax-tabs" role="tablist" aria-label="Pick a competency type to see the verification methods that fit">
+    <button type="button" class="ncax-tab" role="tab" data-i="0" aria-selected="true"><b>Knowledge</b><span>What they know</span></button>
+    <button type="button" class="ncax-tab" role="tab" data-i="1" aria-selected="false"><b>Technical</b><span>What their hands do</span></button>
+    <button type="button" class="ncax-tab" role="tab" data-i="2" aria-selected="false"><b>Critical thinking</b><span>What they decide</span></button>
+    <button type="button" class="ncax-tab" role="tab" data-i="3" aria-selected="false"><b>Interpersonal</b><span>How they handle people</span></button>
+  </div>
+  <div class="ncax-panel" id="ncax-panel" role="tabpanel"></div>
+  <script>
+  (function(){
+    var data=[
+      {t:"Knowledge competencies",tag:"Facts, thresholds, and policy",looks:"High-alert medication rules, sepsis warning signs, policy thresholds, documentation requirements.",methods:["Proctored post-test with a defined passing score","Case-based quiz","Structured discussion with a qualified assessor"],art:"Scored test or quiz with date, passing criteria, and assessor on file.",doc:"\"Passed high-alert medication exam, 92% (pass ≥ 85%), proctored by unit educator, 03/2026.\""},
+      {t:"Technical / psychomotor competencies",tag:"Hands-on skills",looks:"Medication pass, wound care, catheter insertion, infusion pump setup, transfers.",methods:["Return demonstration against written criteria","Observation of actual daily work","Skills-lab check for low-frequency skills"],art:"Signed observation checklist showing each criterion met.",doc:"\"Return demonstration, sterile dressing change — all 6 criteria met, observed by CNS, 03/2026.\""},
+      {t:"Critical thinking / judgment competencies",tag:"Decisions under ambiguity",looks:"Prioritization, escalation decisions, recognizing clinical decline, delegation calls.",methods:["Case study — “what would you do, and why”","Simulation with decision points","Chart audit with rationale review"],art:"Assessor-scored case response or audit note with rationale.",doc:"\"Deterioration case scenario: identified cues, escalated per protocol with correct SBAR — scored 4/4, 03/2026.\""},
+      {t:"Interpersonal / behavioral competencies",tag:"The least-validated category",looks:"De-escalation, family conversations, handoffs, end-of-life discussions, complaint recovery.",methods:["Observed roleplay or simulation scored against a rubric","Standardized-patient exercise","AI voice roleplay with rubric scoring and transcript"],art:"Scenario transcript or recording plus the scored rubric.",doc:"\"De-escalation scenario (agitated family member): rubric 9/10, transcript on file, 04/2026.\""}
+    ];
+    var root=document.getElementById("nca-picker");
+    if(!root)return;
+    var panel=root.querySelector("#ncax-panel");
+    var tabs=root.querySelectorAll(".ncax-tab");
+    function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+    function render(i){
+      var d=data[i];
+      var ms="<ul>";for(var m=0;m<d.methods.length;m++){ms+="<li>"+esc(d.methods[m])+"</li>"}ms+="</ul>";
+      panel.innerHTML='<h4>'+esc(d.t)+'</h4><span class="ncax-tag">'+esc(d.tag)+'</span>'+
+        '<div class="ncax-row"><div class="ncax-k">What it looks like</div><div class="ncax-v">'+esc(d.looks)+'</div></div>'+
+        '<div class="ncax-row"><div class="ncax-k">Methods that verify it</div><div class="ncax-v">'+ms+'</div></div>'+
+        '<div class="ncax-row"><div class="ncax-k">Evidence artifact</div><div class="ncax-v">'+esc(d.art)+'</div></div>'+
+        '<div class="ncax-row"><div class="ncax-k">Documentation line</div><div class="ncax-v">'+d.doc+'</div></div>';
+    }
+    for(var j=0;j<tabs.length;j++){
+      tabs[j].addEventListener("click",function(){
+        for(var n=0;n<tabs.length;n++)tabs[n].setAttribute("aria-selected","false");
+        this.setAttribute("aria-selected","true");
+        render(parseInt(this.getAttribute("data-i"),10));
+      });
+    }
+    render(0);
+  })();
+  </script>
+</div>

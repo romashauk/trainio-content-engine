@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/numbering" Id="rId1" Target="numbering.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Id="rId2" Target="styles.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Id="rId3" Target="settings.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/webSettings" Id="rId4" Target="webSettings.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/fontTable" Id="rId5" Target="fontTable.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Id="rId6" Target="theme/theme1.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footnotes" Id="rId7" Target="footnotes.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/comments" Id="rId8" Target="comments.xml"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId30" Target="https://pmc.ncbi.nlm.nih.gov/articles/PMC3298202/" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId25" Target="https://pubmed.ncbi.nlm.nih.gov/29535649/" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId23" Target="https://pubmed.ncbi.nlm.nih.gov/39103602/" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId24" Target="https://www.aafp.org/pubs/fpm/blogs/inpractice/entry/responding-to-upset-patients.html" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId22" Target="https://www.capc.org/blog/a-calmer-approach-how-to-manage-and-de-escalate-patient-agitation/" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId35" Target="https://www.hpso.com/Resources/Strategies-for-the-Workplace/Handling-the-Angry-Patient" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId20" Target="https://www.trainio.ai/blog/communication-in-healthcare" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId26" Target="https://www.trainio.ai/blog/de-escalation-techniques-healthcare" TargetMode="External"/>
+  <Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Id="rId39" Target="https://www.trainio.ai/library?category=De-escalation%20%26%20conflict" TargetMode="External"/>
+</Relationships>

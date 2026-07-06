@@ -1,0 +1,54 @@
+<div id="wpv-types" class="wpvx">
+  <style>
+  #wpv-types{--wpvx-accent:#0f766e;--wpvx-bg:#f8fafc;--wpvx-border:#e2e8f0;--wpvx-ink:#0f172a;--wpvx-muted:#475569;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--wpvx-ink);max-width:760px;margin:0 auto}
+  #wpv-types *{box-sizing:border-box}
+  #wpv-types .wpvx-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0}
+  #wpv-types .wpvx-tab{flex:1 1 140px;cursor:pointer;border:1px solid var(--wpvx-border);background:#fff;border-radius:10px;padding:12px 14px;text-align:left;transition:.15s;font:inherit;color:inherit}
+  #wpv-types .wpvx-tab:hover{border-color:var(--wpvx-accent)}
+  #wpv-types .wpvx-tab[aria-selected="true"]{background:var(--wpvx-accent);border-color:var(--wpvx-accent);color:#fff}
+  #wpv-types .wpvx-tab b{display:block;font-size:14px;font-weight:700}
+  #wpv-types .wpvx-tab span{display:block;font-size:12px;opacity:.85;margin-top:2px}
+  #wpv-types .wpvx-panel{border:1px solid var(--wpvx-border);background:var(--wpvx-bg);border-radius:12px;padding:20px}
+  #wpv-types .wpvx-panel h4{margin:0 0 4px;font-size:18px;font-weight:700}
+  #wpv-types .wpvx-tag{display:inline-block;font-size:12px;font-weight:600;color:var(--wpvx-accent);margin-bottom:12px}
+  #wpv-types .wpvx-row{margin:10px 0}
+  #wpv-types .wpvx-k{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--wpvx-muted);font-weight:700;margin-bottom:2px}
+  #wpv-types .wpvx-v{font-size:15px;line-height:1.5}
+  </style>
+  <div class="wpvx-tabs" role="tablist" aria-label="Types of workplace violence in healthcare">
+    <button type="button" class="wpvx-tab" role="tab" data-i="0" aria-selected="true"><b>Type I</b><span>Criminal intent</span></button>
+    <button type="button" class="wpvx-tab" role="tab" data-i="1" aria-selected="false"><b>Type II</b><span>Patient / visitor</span></button>
+    <button type="button" class="wpvx-tab" role="tab" data-i="2" aria-selected="false"><b>Type III</b><span>Worker-on-worker</span></button>
+    <button type="button" class="wpvx-tab" role="tab" data-i="3" aria-selected="false"><b>Type IV</b><span>Personal relationship</span></button>
+  </div>
+  <div class="wpvx-panel" id="wpvx-panel" role="tabpanel"></div>
+  <script>
+  (function(){
+    var data=[
+      {t:"Type I — Criminal intent",tag:"Rarest in clinical settings",who:"Someone with no legitimate relationship to the facility, usually committing another crime.",ex:"An armed robbery at a pharmacy counter, or an assault in a hospital parking structure.",prev:"Physical security: access control, cameras, lighting, and panic alarms."},
+      {t:"Type II — Patient / visitor on worker",tag:"Most common in healthcare",who:"The patient, resident, or family member being served.",ex:"A patient in withdrawal swinging at a nurse; a frightened daughter screaming at front-desk staff.",prev:"De-escalation skill, safe staffing, and environmental design — this is where practiced skill matters most."},
+      {t:"Type III — Worker-on-worker",tag:"Drives turnover and silence",who:"A current or former employee.",ex:"A supervisor bullying a new hire; lateral hostility on a unit.",prev:"An anti-bullying policy, a reporting channel staff trust, and culture."},
+      {t:"Type IV — Personal relationship",tag:"Follows an employee to work",who:"Someone with a personal tie to an employee, most often an abusive partner.",ex:"A domestic partner confronting a staff member during a shift.",prev:"Threat assessment, security awareness, and supportive leave policies."}
+    ];
+    var root=document.getElementById("wpv-types");
+    if(!root)return;
+    var panel=root.querySelector("#wpvx-panel");
+    var tabs=root.querySelectorAll(".wpvx-tab");
+    function render(i){
+      var d=data[i];
+      panel.innerHTML='<h4>'+d.t+'</h4><span class="wpvx-tag">'+d.tag+'</span>'+
+        '<div class="wpvx-row"><div class="wpvx-k">Who commits it</div><div class="wpvx-v">'+d.who+'</div></div>'+
+        '<div class="wpvx-row"><div class="wpvx-k">Healthcare example</div><div class="wpvx-v">'+d.ex+'</div></div>'+
+        '<div class="wpvx-row"><div class="wpvx-k">What prevents it</div><div class="wpvx-v">'+d.prev+'</div></div>';
+    }
+    for(var j=0;j<tabs.length;j++){
+      tabs[j].addEventListener("click",function(){
+        for(var n=0;n<tabs.length;n++)tabs[n].setAttribute("aria-selected","false");
+        this.setAttribute("aria-selected","true");
+        render(parseInt(this.getAttribute("data-i"),10));
+      });
+    }
+    render(0);
+  })();
+  </script>
+</div>

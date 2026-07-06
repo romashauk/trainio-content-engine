@@ -1,0 +1,10 @@
+const { chromium } = require('playwright'); const path=require('path');
+(async()=>{ const inp=process.argv[2], out=process.argv[3];
+  const b=await chromium.launch({headless:true});
+  const c=await b.newContext({viewport:{width:800,height:450},deviceScaleFactor:2});
+  const p=await c.newPage();
+  await p.goto('file://'+path.resolve(inp),{waitUntil:'networkidle',timeout:20000});
+  await p.evaluate(()=>document.fonts.ready); await p.waitForTimeout(200);
+  const el=await p.$('#chart'); await el.screenshot({path:out,type:'png'});
+  await b.close(); console.log('saved',out);
+})().catch(e=>{console.error(e.message);process.exit(1);});

@@ -1,0 +1,3 @@
+{ "name": "trainio-infographic-generator", "private": true, "version": "1.0.0",
+  "description": "Branded blog infographics (HTML/CSS -> PNG via Playwright), readable at blog display size.",
+  "dependencies": { "playwright": "^1.61.0" } }

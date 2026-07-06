@@ -1,0 +1,92 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#tcx{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-500:#14804a;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:720px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#tcx *{box-sizing:border-box}
+#tcx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:tcxIn .5s ease both}
+@keyframes tcxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#tcx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}
+#tcx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}
+#tcx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:tcxPulse 2.6s infinite}
+@keyframes tcxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#tcx .count{font-size:.8125rem;color:var(--ink-500)}
+#tcx .zone{padding:20px 24px 6px}
+#tcx .grp{margin-bottom:16px;animation:tcxIn .5s ease both}
+#tcx .grp:nth-child(2){animation-delay:.06s}#tcx .grp:nth-child(3){animation-delay:.12s}
+#tcx .glabel{font-size:.6875rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-400);margin:0 0 9px}
+#tcx .chips{display:flex;flex-wrap:wrap;gap:8px}
+#tcx .chip{font-family:inherit;font-size:.9375rem;font-weight:500;color:var(--ink-900);background:var(--surface);border:1px solid var(--border-strong);border-radius:999px;padding:8px 16px;cursor:pointer;transition:color .15s,background .15s,border-color .15s,box-shadow .15s,transform .15s}
+#tcx .chip:hover{border-color:var(--brand-600);color:var(--brand-600);background:var(--brand-50);transform:translateY(-1px)}
+#tcx .chip:focus-visible{outline:2px solid var(--brand-600);outline-offset:2px}
+#tcx .chip.active{background:var(--brand-600);border-color:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.24)}
+#tcx .dwrap{padding:6px 24px 24px}
+#tcx .detail{position:relative;overflow:hidden;background:var(--subtle);border:1px solid var(--border);border-radius:var(--r-lg);padding:22px 24px;transition:opacity .22s ease,transform .22s ease}
+#tcx .detail.swap{opacity:0;transform:translateY(6px)}
+#tcx .quote{position:absolute;top:-14px;right:14px;font-size:104px;line-height:1;color:var(--brand-100);user-select:none;pointer-events:none}
+#tcx .tag{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}
+#tcx .dname{font-size:1.5rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;color:var(--ink-900);margin:0 0 9px;position:relative}
+#tcx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 18px;max-width:56ch;position:relative}
+#tcx .turn{display:flex;flex-direction:column;gap:9px;position:relative}
+#tcx .line{border-radius:var(--r-md);padding:12px 15px}
+#tcx .line .role{font-size:.6875rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;display:block;margin-bottom:3px}
+#tcx .line .say{font-size:.9375rem;line-height:1.45}
+#tcx .pt{background:var(--surface);border:1px solid var(--border)}
+#tcx .pt .role{color:var(--ink-500)}#tcx .pt .say{color:var(--ink-500)}
+#tcx .you{background:var(--brand-50);border:1px solid var(--brand-100)}
+#tcx .you .role{color:var(--brand-600)}#tcx .you .say{color:var(--brand-800)}
+#tcx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media(max-width:520px){#tcx .dname{font-size:1.3rem}#tcx .head,#tcx .zone,#tcx .dwrap{padding-left:16px;padding-right:16px}}
+</style>
+<div id="tcx">
+<h2 class="sr">Interactive explorer of therapeutic communication techniques. Select a technique to see what it is and an example exchange.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>Interactive</span><span class="count">14 techniques</span></div>
+  <div class="zone" id="tcx-chips"></div>
+  <div class="dwrap"><div class="detail" id="tcx-detail"></div></div>
+</div></div>
+<script>
+(function(){
+  var T=[
+    {g:'Create space',n:'Active listening',w:'Give the patient your full attention — verbally and nonverbally — and signal that you’re following.',you:'(turns toward the patient, sets the chart down) “I’m listening — go on.”'},
+    {g:'Create space',n:'Using silence',w:'Let pauses sit instead of rushing to fill them, so the patient can gather a hard thought.',you:'(waits a few seconds rather than jumping in)'},
+    {g:'Create space',n:'Offering self',w:'Make your presence available without conditions or an agenda.',you:'“I’ll sit with you for a few minutes.”'},
+    {g:'Create space',n:'Broad openings',w:'Invite the patient to set the direction rather than answering yes or no.',you:'“What’s been on your mind today?”'},
+    {g:'Reflect back',n:'Restating',w:'Repeat the patient’s words back to confirm you heard them and invite more.',pt:'“I just can’t sleep at all.”',you:'“You can’t sleep at all.”'},
+    {g:'Reflect back',n:'Reflecting',w:'Name the feeling under the words, turning it back so the patient explores it.',pt:'“Should I even bother with this surgery?”',you:'“You sound unsure whether it’s worth it.”'},
+    {g:'Reflect back',n:'Seeking clarification',w:'Admit when something isn’t clear and ask the patient to help you understand.',you:'“I’m not sure I follow what you mean by ‘off.’ Can you describe it?”'},
+    {g:'Reflect back',n:'Making observations',w:'State what you notice out loud, gently, to open a door.',you:'“You seem tense this morning.”'},
+    {g:'Guide gently',n:'Giving recognition',w:'Acknowledge the patient and their effort without flattering or judging.',you:'“I noticed you walked the full hallway today.”'},
+    {g:'Guide gently',n:'Focusing',w:'Guide a rambling or anxious conversation back to the point that matters most.',you:'“Let’s stay with the chest pain for a moment — tell me more about that.”'},
+    {g:'Guide gently',n:'Exploring',w:'Go deeper on a topic the patient raises, without interrogating.',you:'“Tell me more about what happens when the dizziness starts.”'},
+    {g:'Guide gently',n:'Summarizing',w:'Pull the conversation together so you both confirm the same understanding.',you:'“So the pain started Tuesday, it’s worse at night, and the new pill isn’t helping — did I get that right?”'},
+    {g:'Guide gently',n:'Presenting reality',w:'Offer your perception calmly when a patient’s view is distorted, without arguing.',you:'“I understand it feels that way. What I see is that the test came back normal.”'},
+    {g:'Guide gently',n:'Encouraging collaboration',w:'Frame the next step as something you do together, which supports adherence.',you:'“Let’s figure out a plan that fits your schedule.”'}
+  ];
+  var root=document.getElementById('tcx'); if(!root) return;
+  var chipsEl=root.querySelector('#tcx-chips'), detail=root.querySelector('#tcx-detail');
+  var groups=[]; T.forEach(function(t,i){var g=groups.find(function(x){return x.g===t.g;}); if(!g){g={g:t.g,items:[]};groups.push(g);} g.items.push(i);});
+  var html=''; groups.forEach(function(gr){
+    html+='<div class="grp"><p class="glabel">'+gr.g+'</p><div class="chips">';
+    gr.items.forEach(function(i){html+='<button class="chip" data-i="'+i+'" aria-pressed="false">'+T[i].n+'</button>';});
+    html+='</div></div>';
+  });
+  chipsEl.innerHTML=html;
+  var chips=Array.prototype.slice.call(root.querySelectorAll('.chip'));
+  function paint(i){
+    var t=T[i], turn='<div class="turn">';
+    if(t.pt) turn+='<div class="line pt"><span class="role">Patient</span><span class="say">'+t.pt+'</span></div>';
+    turn+='<div class="line you"><span class="role">You</span><span class="say">'+t.you+'</span></div></div>';
+    detail.innerHTML='<span class="quote" aria-hidden="true">“</span><span class="tag">'+t.g+'</span><h3 class="dname">'+t.n+'</h3><p class="dwhat">'+t.w+'</p>'+turn;
+  }
+  function show(i,animate){
+    chips.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},130);}
+    else paint(i);
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

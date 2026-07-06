@@ -1,0 +1,934 @@
+{
+  "_id": "drafts.how-to-improve-hcahps-scores",
+  "_type": "post",
+  "title": "How to Improve Your HCAHPS Scores: A Practical Guide",
+  "slug": {
+    "_type": "slug",
+    "current": "how-to-improve-hcahps-scores"
+  },
+  "headline": "How to Improve Your HCAHPS Scores: A Practical Guide",
+  "description": "What HCAHPS measures, how it's scored, and how to improve your scores — with the communication domains that move overall rating front and center.",
+  "funnelStage": "MOFU",
+  "cta": "demo",
+  "tags": [
+    "how to improve hcahps scores",
+    "hcahps",
+    "what is hcahps",
+    "hcahps domains",
+    "hcahps survey questions",
+    "improving hcahps scores"
+  ],
+  "date": "2026-06-30",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "HCAHPS is the national survey that asks discharged patients what their hospital stay was actually like, and the results are public and tied to Medicare payment. The fastest way to raise your scores is to improve the domains patients weigh most heavily — and those are the communication ones: how nurses and doctors listened, explained, and treated them. Most guides hand you a script. Scripts help you start, but patients can tell when they're being read to, and scripted units plateau. The bigger lever is helping staff practice the conversations until they sound like themselves. This guide covers what HCAHPS measures, how it's scored, and how to move each domain."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kc",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "HCAHPS is the first national, standardized, publicly reported survey of patients' hospital experience, developed by CMS with AHRQ and reported on Medicare's Care Compare."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Scores feed Hospital Value-Based Purchasing: patient-experience measures sit in a domain worth 25% of a hospital's Total Performance Score, with 2% of Medicare payments at risk."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "CMS updated the survey for 2025 — adding Care Coordination, Restfulness of the Hospital Environment, and an Information about Symptoms item, and retiring Care Transition."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "The communication domains (nurses, doctors, medicines, responsiveness) are the strongest drivers of overall rating, so that's where improvement work pays off most."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "Scripts get you started but plateau; the durable gains come from staff practicing real patient conversations with feedback."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ke",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "What is HCAHPS?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "HCAHPS (the Hospital Consumer Assessment of Healthcare Providers and Systems) is a standardized survey that asks recently discharged patients about their experience of hospital care. It was developed by the Centers for Medicare & Medicaid Services (CMS) in partnership with the Agency for Healthcare Research and Quality (AHRQ), and it has been publicly reported since 2008 — the first national, standardized, publicly reported measure of patients' perspectives on hospital care."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kl",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ki",
+          "href": "https://www.cms.gov/medicare/quality/initiatives/hospital-quality-initiative/hcahps-patients-perspectives-care-survey"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "In plain terms: it's the scorecard the public, payers, and your own board use to judge how it feels to be a patient at your hospital. A random sample of patients is surveyed after discharge, and results are published on Medicare's "
+        },
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [
+            "ki"
+          ],
+          "text": "Care Compare"
+        },
+        {
+          "_type": "span",
+          "_key": "kk",
+          "marks": [],
+          "text": " site so anyone can compare hospitals."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kn",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "km",
+          "marks": [],
+          "text": "Why HCAHPS matters"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kv",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kp",
+          "href": "https://www.cms.gov/medicare/quality/value-based-programs/hospital-purchasing"
+        },
+        {
+          "_type": "link",
+          "_key": "ks",
+          "href": "https://hcahpsonline.org/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ko",
+          "marks": [],
+          "text": "HCAHPS isn't just a reputation metric — it's money. The scores feed "
+        },
+        {
+          "_type": "span",
+          "_key": "kq",
+          "marks": [
+            "kp"
+          ],
+          "text": "Hospital Value-Based Purchasing"
+        },
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [],
+          "text": ", where patient experience (the \"Person and Community Engagement\" domain) is one of four equally weighted domains, so it accounts for 25% of a hospital's Total Performance Score. CMS withholds 2% of participating hospitals' Medicare payments and redistributes it based on performance, which means your HCAHPS results directly affect what you're paid. Results also drive your public "
+        },
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [
+            "ks"
+          ],
+          "text": "HCAHPS Star Ratings"
+        },
+        {
+          "_type": "span",
+          "_key": "ku",
+          "marks": [],
+          "text": " and influence how patients, referrers, and employers choose where to go. For a mid-size hospital, a few points can be worth a meaningful share of margin."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": "How HCAHPS is scored and reported"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kz",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": "HCAHPS uses \"top-box\" scoring: what gets reported is the percentage of patients who gave the most positive response — \"Always\" on the frequency questions, a 9 or 10 on the 0–10 overall rating, or \"Definitely yes\" on the recommend question. That detail matters for improvement: moving a patient from \"Usually\" to \"Always\" is the entire game. A unit where care is merely good — but not consistently, every shift, every interaction — scores far lower than its staff expect. Scores are risk-adjusted and reported as rolling four-quarter averages, so changes show up gradually rather than overnight."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k11",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k10",
+          "marks": [],
+          "text": "What HCAHPS measures: the domains"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": "HCAHPS groups its questions into composite measures (often called domains) plus two global items. CMS updated the survey effective with 2025 discharges — adding new measures and retiring the old Care Transition composite — so the current set differs from older guides you may find. Here's what patients are actually asked about:"
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k14",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k15",
+          "cells": [
+            "Measure",
+            "What patients are asked"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k16",
+          "cells": [
+            "Communication with Nurses",
+            "How often nurses listened carefully, explained things clearly, and treated them with courtesy and respect"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k17",
+          "cells": [
+            "Communication with Doctors",
+            "How often doctors listened carefully, explained clearly, and treated them with courtesy and respect"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k18",
+          "cells": [
+            "Responsiveness of Hospital Staff",
+            "How quickly staff responded to the call button and help getting to the bathroom"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k19",
+          "cells": [
+            "Communication about Medicines",
+            "Whether staff explained new medicines and described possible side effects"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1a",
+          "cells": [
+            "Discharge Information",
+            "Whether they got clear information about what to do after leaving"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1b",
+          "cells": [
+            "Care Coordination *(new for 2025)*",
+            "Whether staff stayed informed about their care and worked together, including planning for after discharge"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1c",
+          "cells": [
+            "Restfulness of Hospital Environment *(new for 2025)*",
+            "How often the area around their room was restful (replaces the old \"Quietness\" measure)"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1d",
+          "cells": [
+            "Cleanliness of Hospital Environment",
+            "How often their room and bathroom were kept clean"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1e",
+          "cells": [
+            "Information about Symptoms *(new for 2025)*",
+            "Whether they got information about symptoms or problems to watch for after leaving"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1f",
+          "cells": [
+            "Overall Hospital Rating",
+            "A single 0–10 rating of the hospital"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1g",
+          "cells": [
+            "Recommend the Hospital",
+            "Whether they would recommend the hospital to friends and family"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1h",
+          "marks": [],
+          "text": "Not every measure carries equal weight with patients. The two global items — overall rating and willingness to recommend — are what most people see first, and research consistently finds they're driven more by how patients felt treated than by clinical or hotel-style factors. Use the explorer below to see what each measure captures and where the realistic levers are."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k1j",
+      "mode": "inline",
+      "title": "HCAHPS domains explorer",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#hpx{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#hpx *{box-sizing:border-box}\n#hpx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:hpxIn .5s ease both}\n@keyframes hpxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#hpx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}\n#hpx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}\n#hpx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:hpxPulse 2.6s infinite}\n@keyframes hpxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#hpx .count{font-size:.8125rem;color:var(--ink-500)}\n#hpx .body{display:grid;grid-template-columns:248px 1fr;gap:0}\n#hpx .steps{border-right:1px solid var(--border);padding:10px}\n#hpx .step{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font-family:inherit;font-size:.8125rem;font-weight:500;color:var(--ink-700);background:transparent;border:0;border-radius:var(--r-md);padding:8px 10px;cursor:pointer;transition:background .15s,color .15s}\n#hpx .step:hover{background:var(--brand-50);color:var(--brand-700)}\n#hpx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}\n#hpx .step.active{background:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.2)}\n#hpx .step .n{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}\n#hpx .step.active .n{background:rgba(255,255,255,.2);color:#fff}\n#hpx .step .lbl{line-height:1.25}\n#hpx .detail{padding:22px 24px;animation:hpxIn .4s ease both}\n#hpx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}\n#hpx .phase{display:inline-flex;align-items:center;gap:8px;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#hpx .badge{display:inline-block;font-size:.625rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--brand-600);border-radius:999px;padding:3px 8px;margin-left:8px;vertical-align:middle}\n#hpx .dname{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}\n#hpx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}\n#hpx .note{font-size:.875rem;line-height:1.55;color:var(--ink-500);border-left:3px solid var(--brand-200);padding:4px 0 4px 13px}\n#hpx .note b{color:var(--brand-700);font-weight:600}\n#hpx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}\n@media(max-width:560px){#hpx .body{grid-template-columns:1fr}#hpx .steps{border-right:0;border-bottom:1px solid var(--border)}}\n</style>\n<div id=\"hpx\">\n<h2 class=\"sr\">Interactive explorer of the HCAHPS domains. Select a measure to see what patients are asked and the lever to improve it.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>HCAHPS · the measures</span><span class=\"count\">11 measures · updated 2025</span></div>\n  <div class=\"body\">\n    <div class=\"steps\" id=\"hpx-steps\"></div>\n    <div class=\"detail\" id=\"hpx-detail\"></div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var S=[\n    {n:'Communication with Nurses',cat:'Communication',w:'How often nurses listened carefully, explained things clearly, and treated patients with courtesy and respect.',lever:'The highest-impact domain — nurses have the most contact hours. Coach sitting down, teach-back, and narrating care, then <b>practice it until it holds under load</b>.'},\n    {n:'Communication with Doctors',cat:'Communication',w:'How often doctors listened carefully, explained clearly, and treated patients with courtesy and respect.',lever:'Sit instead of stand, ask \"what questions do you have?\", and confirm the patient can repeat the plan. <b>Align the message with nursing</b> so patients don\\'t hear two stories.'},\n    {n:'Responsiveness of Hospital Staff',cat:'Communication',w:'How quickly staff responded to the call button and to help getting to the bathroom.',lever:'Hourly rounding and clear call-light ownership — <b>plus de-escalating patients already frustrated about a wait</b>, which protects the score more than speed alone.'},\n    {n:'Communication about Medicines',cat:'Communication',w:'Whether staff explained new medicines and described possible side effects before giving them.',lever:'A 20-second habit at every med pass: <b>name it, say what it\\'s for, name the side effect to watch for</b> — every time, not just when it\\'s quiet.'},\n    {n:'Discharge Information',cat:'Care & discharge',w:'Whether patients got clear information about what to do once they left the hospital.',lever:'Run a <b>teach-back at discharge</b> and give one clear written summary everyone on the team references.'},\n    {n:'Care Coordination',cat:'Care & discharge',isNew:true,w:'Whether staff stayed informed and up to date and worked together, including planning for care after discharge.',lever:'Make sure the nurse, doctor, and discharge planner <b>tell the same story</b>. Conflicting messages are what sink this measure.'},\n    {n:'Restfulness of Environment',cat:'Environment',isNew:true,w:'How often the area around the room was restful. This replaced the old \"Quietness\" measure in the 2025 update.',lever:'Quiet-at-night protocols, lower overhead paging, cluster nighttime care — and <b>narrate the effort</b> (\"I\\'m closing your door to help you rest\") so patients notice it.'},\n    {n:'Cleanliness of Environment',cat:'Environment',w:'How often the patient\\'s room and bathroom were kept clean during the stay.',lever:'Largely operational. Fix the obvious issues and keep cleaning rounds <b>visible and consistent</b> — don\\'t spend your training budget here.'},\n    {n:'Information about Symptoms',cat:'Care & discharge',isNew:true,w:'Whether patients got information about symptoms or health problems to look out for after leaving.',lever:'Add <b>\"what to watch for and who to call\"</b> to the discharge conversation, every time — pairs naturally with teach-back.'},\n    {n:'Overall Hospital Rating',cat:'Global rating',w:'A single 0–10 rating of the hospital. Only a 9 or 10 counts as \"top-box\" in the reported score.',lever:'Driven mostly by <b>how patients felt treated</b>, not hotel factors. Win the communication domains and this global score follows.'},\n    {n:'Recommend the Hospital',cat:'Global rating',w:'Whether the patient would recommend the hospital to friends and family. Only \"Definitely yes\" counts.',lever:'Same emotional driver as overall rating. <b>Earned through consistent, genuine interactions</b> — not a script a patient can hear being read.'}\n  ];\n  var root=document.getElementById('hpx'); if(!root) return;\n  var stepsEl=root.querySelector('#hpx-steps'), detail=root.querySelector('#hpx-detail');\n  var html=''; S.forEach(function(s,i){html+='<button class=\"step\" data-i=\"'+i+'\" aria-pressed=\"false\"><span class=\"n\">'+(i+1)+'</span><span class=\"lbl\">'+s.n+'</span></button>';});\n  stepsEl.innerHTML=html;\n  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));\n  function paint(i){var s=S[i];\n    detail.innerHTML='<span class=\"phase\">'+s.cat+'</span><h3 class=\"dname\">'+s.n+(s.isNew?'<span class=\"badge\">New 2025</span>':'')+'</h3><p class=\"dwhat\">'+s.w+'</p><p class=\"note\"><b>Lever:</b> '+s.lever+'</p>';}\n  function show(i,animate){\n    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}\n    else paint(i);\n  }\n  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "_fallbackFile": "inline-1-hcahps-domains.png",
+      "_fallbackAlt": "an interactive explorer of the HCAHPS domains and how to improve each"
+    },
+    {
+      "_type": "block",
+      "_key": "k1l",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1k",
+          "marks": [],
+          "text": "How to improve your HCAHPS scores"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1n",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1m",
+          "marks": [],
+          "text": "Start where the leverage is. The communication domains move the global ratings more than anything else, and they're also where most hospitals have the most room. Cleanliness and a restful environment matter, but they're largely facilities and operations problems; the communication scores are won or lost in thousands of individual interactions you can actually train for. Work them in roughly this order."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1p",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1o",
+          "marks": [],
+          "text": "Communication with nurses"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1r",
+          "href": "/blog/communication-in-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [],
+          "text": "This is the single most influential domain, because nurses have the most contact hours with patients and set the tone for the whole stay. The three things patients are scored on — careful listening, clear explanation, and courtesy — are all communication skills, not clinical ones. The hospitals that move this measure stop relying on signage and start coaching the behaviors: sitting down during conversations so patients perceive more time was spent, checking understanding with teach-back, and narrating care (\"I'm going to check your IV now and explain what I'm seeing\") so patients feel informed rather than processed. None of this is hard to describe. It's hard to do consistently under load, which is why practice beats posters. For the underlying skills, see our guide to "
+        },
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [
+            "k1r"
+          ],
+          "text": "communication in healthcare"
+        },
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1w",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [],
+          "text": "Communication with doctors"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": "Physician communication scores suffer from a structural problem: doctors spend far less time at the bedside than nurses, often arrive during rounds when patients are groggy, and use language patients don't follow. The fixes are concrete — sit rather than stand, ask \"what questions do you have?\" instead of \"any questions?\", and confirm the patient can repeat the plan back. Hospitalist and resident groups that rehearse these moves, rather than just being reminded of them in email, see the gap close. It helps to align nurses and doctors on a shared message so patients don't hear two different stories, which also feeds the new Care Coordination measure."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k20",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [],
+          "text": "Responsiveness of hospital staff"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k28",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k22",
+          "href": "/blog/how-to-deal-with-angry-patients"
+        },
+        {
+          "_type": "link",
+          "_key": "k25",
+          "href": "/blog/de-escalation-techniques-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [],
+          "text": "Responsiveness — how fast someone comes when a patient needs help — has long been among the lowest-scoring measures nationally, and it's deeply tied to patient frustration. The operational fixes are well known: hourly rounding, no-pass zones for call lights, and clear ownership of who answers. But the experience score also depends on how staff handle the moment someone is already upset about a wait. A frustrated patient who's met with a defensive or rushed response rates the whole stay lower; one whose frustration is acknowledged and de-escalated often doesn't. Training staff to handle "
+        },
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [
+            "k22"
+          ],
+          "text": "angry or anxious patients"
+        },
+        {
+          "_type": "span",
+          "_key": "k24",
+          "marks": [],
+          "text": " and to "
+        },
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [
+            "k25"
+          ],
+          "text": "de-escalate tense moments"
+        },
+        {
+          "_type": "span",
+          "_key": "k27",
+          "marks": [],
+          "text": " protects this domain in a way that faster call-light response alone can't."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2a",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [],
+          "text": "Communication about medicines"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2c",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": "This is one of the toughest domains to score well on, because patients are routinely given new medications without a clear explanation of what they're for or what side effects to expect. The lever is a simple, repeatable habit at the moment of administration: name the medication, say what it's for in one sentence, and name the most common side effect to watch for. Staff know they should do this; the gap is doing it every time, especially when busy. Building it into the medication-pass routine — and practicing the 20-second version until it's automatic — is what moves the number."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2e",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": "Discharge information and care coordination"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": "Discharge is where a good stay can unravel. Patients are tired, overwhelmed, and about to manage their own care, and HCAHPS now asks about this twice — through Discharge Information and the new Care Coordination measure, which probes whether staff worked together and planned for life after the hospital. The improvements reinforce each other: a teach-back at discharge, a single clear written summary, a confirmed follow-up plan, and consistency between what the nurse, the doctor, and the discharge planner all say. When the team's messages line up, patients feel coordinated; when they conflict, both measures drop."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2i",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": "A restful, clean environment"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2j",
+          "marks": [],
+          "text": "The environment measures — Restfulness of the Hospital Environment (which replaced Quietness for 2025) and Cleanliness — are more operational than interpersonal, but staff behavior still moves them. Quiet-at-night protocols, lowering overhead paging, clustering nighttime care to avoid waking patients, and visibly maintaining clean rooms all help. Train staff to narrate the effort (\"I'm closing your door to help you rest\") so patients notice it. These domains rarely make or break your overall rating, so fix the obvious operational issues, but don't pour your training budget here."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2m",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [],
+          "text": "The lever most scripts miss: practice the conversations"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": "Notice the pattern across every domain that actually moves your scores: they're communication problems, and the gap is never that staff don't "
+        },
+        {
+          "_type": "span",
+          "_key": "k2o",
+          "marks": [
+            "em"
+          ],
+          "text": "know"
+        },
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": " what good looks like. It's that good communication is hard to perform consistently — with the tenth patient of a double shift, with a frightened family, with someone already angry about a wait."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2s",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [],
+          "text": "Why scripting alone plateaus"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2t",
+          "marks": [],
+          "text": "Most HCAHPS improvement programs reach for scripting because it's cheap and standardized. It does help at first: a script gives an anxious new nurse a reliable opening. But patients are remarkably good at detecting a recited script, and \"Always\" — the only response that scores — requires interactions that feel genuine, not performed. Scripted units tend to climb a few points and then stall, because a script can't teach someone to read a room, adjust tone, or recover when a conversation goes sideways. Those are skills, and skills are built by doing, not memorizing."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2w",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [],
+          "text": "Build it with practice"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2x",
+          "marks": [],
+          "text": "The hospitals that break through the plateau give staff repetitions of the actual conversations — explaining a new medication, calming a frustrated patient, running a teach-back at discharge — with feedback on each one. That's traditionally meant role-play workshops, which are effective but expensive and impossible to schedule across every shift."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3c",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k30",
+          "href": "/demo"
+        },
+        {
+          "_type": "link",
+          "_key": "k33",
+          "href": "/blog/de-escalation-training-healthcare-workers"
+        },
+        {
+          "_type": "link",
+          "_key": "k36",
+          "href": "/blog/how-to-improve-patient-experience"
+        },
+        {
+          "_type": "link",
+          "_key": "k39",
+          "href": "/library"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2z",
+          "marks": [],
+          "text": "This is the gap "
+        },
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [
+            "k30"
+          ],
+          "text": "Trainio"
+        },
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [],
+          "text": " is built for. It's AI voice-roleplay for healthcare teams: staff practice realistic patient conversations out loud — an upset patient, a confused family member, a medication explanation — and get instant, consistent feedback against a rubric, on their own schedule. It's the same logic as a flight simulator: rehearse the hard moments enough times that they're automatic before they happen with a real patient. For a structured program, pair it with a "
+        },
+        {
+          "_type": "span",
+          "_key": "k34",
+          "marks": [
+            "k33"
+          ],
+          "text": "de-escalation training"
+        },
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": " plan and the rest of our "
+        },
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [
+            "k36"
+          ],
+          "text": "patient-experience playbook"
+        },
+        {
+          "_type": "span",
+          "_key": "k38",
+          "marks": [],
+          "text": ", or browse ready-made "
+        },
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [
+            "k39"
+          ],
+          "text": "scenario libraries"
+        },
+        {
+          "_type": "span",
+          "_key": "k3b",
+          "marks": [],
+          "text": " to see what practice looks like for each domain."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3d",
+          "marks": [],
+          "text": "Improving HCAHPS scores comes down to making good patient communication happen every time, not just on a good day. Fix the operational basics, then put your training budget where it moves the needle — the conversations themselves."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k3f",
+      "q": "What is HCAHPS?",
+      "a": "HCAHPS is the Hospital Consumer Assessment of Healthcare Providers and Systems — a standardized national survey that asks recently discharged patients about their hospital experience. Developed by CMS with AHRQ and publicly reported since 2008, it's the first standardized way to compare patients' perspectives across hospitals, and the results are published on Medicare's Care Compare site."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3g",
+      "q": "What does HCAHPS stand for?",
+      "a": "HCAHPS stands for Hospital Consumer Assessment of Healthcare Providers and Systems. It's often pronounced \"H-caps.\""
+    },
+    {
+      "_type": "faq",
+      "_key": "k3h",
+      "q": "What are the HCAHPS domains?",
+      "a": "After the 2025 update, the publicly reported measures are: Communication with Nurses, Communication with Doctors, Responsiveness of Hospital Staff, Communication about Medicines, Discharge Information, Care Coordination, Restfulness of the Hospital Environment, Cleanliness of the Hospital Environment, Information about Symptoms, plus the two global items — Overall Hospital Rating and Recommend the Hospital. The older Care Transition measure was retired."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3i",
+      "q": "How are HCAHPS scores used in reimbursement?",
+      "a": "HCAHPS scores feed Hospital Value-Based Purchasing. Patient experience is one of four equally weighted domains, so it accounts for 25% of a hospital's Total Performance Score. CMS withholds 2% of Medicare payments and redistributes it based on performance, so scores directly affect reimbursement, alongside public reporting and star ratings."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3j",
+      "q": "How can a hospital improve its HCAHPS scores?",
+      "a": "Focus on the communication domains, because they drive the overall rating and have the most room to improve. Coach behaviors like sitting down, teach-back, and narrating care; standardize medication and discharge explanations; and respond fast — and calmly — when patients are frustrated. Scripts help staff start, but the durable gains come from practicing the real conversations with feedback until they're consistent."
+    }
+  ]
+}

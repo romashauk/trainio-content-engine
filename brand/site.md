@@ -18,6 +18,20 @@ Sitemap: https://www.trainio.ai/sitemap.xml
 | https://www.trainio.ai/terms | Terms & conditions | rarely — legal reference only |
 | https://www.trainio.ai/cookies | Cookies policy | rarely — legal reference only |
 
+## ICP solution pages (published 2026-06-12 — preferred deep-link targets for setting-specific contexts)
+
+Link the matching solutions page (not the bare /library filter) whenever an article discusses a specific care setting at buying-relevant depth; use the /library?audience= links only for "see example scenarios" contexts.
+
+| URL | Link to it when… |
+| --- | --- |
+| https://www.trainio.ai/solutions/behavioral-health | behavioral health staff training, CARF/Joint Commission competency, crisis de-escalation programs |
+| https://www.trainio.ai/solutions/senior-living | senior living/assisted living/memory care staff training, dementia communication, caregiver 90-day turnover |
+| https://www.trainio.ai/solutions/patient-access | front desk/patient access training, hospital complaints, collections conversations |
+| https://www.trainio.ai/solutions/home-care | home care/home health agency training, caregiver retention, client churn |
+| https://www.trainio.ai/solutions/hospice | hospice staff training, end-of-life conversations, CAHPS Hospice |
+| https://www.trainio.ai/solutions/dental-front-office | dental front office training, case acceptance, treatment-cost conversations |
+| https://www.trainio.ai/solutions/pharmacy | pharmacy staff training, counter conflict, refill/insurance conversations |
+
 ## Deep links worth using
 
 The library supports pre-filtered URLs — prefer these over the bare /library
@@ -34,6 +48,13 @@ link when context is setting- or topic-specific:
 
 ## Published articles
 
-None yet — no blog exists at the time of writing. There is nothing to
-cannibalize and no article-to-article links to make. First articles should
-link to the pages above; update this file as articles publish.
+Blog hub: https://www.trainio.ai/blog · categories: /blog/category/healthcare-communication, /blog/category/de-escalation, /blog/category/onboarding-retention, /blog/category/training-programs
+
+| URL | Topic / primary keyword | Funnel |
+| --- | --- | --- |
+| https://www.trainio.ai/blog/communication-in-healthcare | communication in healthcare (cluster hub: why it fails, costs, types, how to train) | TOFU |
+| https://www.trainio.ai/blog/de-escalation-techniques-healthcare | de-escalation techniques in healthcare (spoke #2: 10 BETA techniques, the don'ts, the window) | TOFU |
+| https://www.trainio.ai/blog/how-to-deal-with-angry-patients | how to deal with angry patients (spoke #3: 6 scripts, never-say swaps, anger vs abuse) | TOFU (MOFU bridge) |
+| https://www.trainio.ai/blog/de-escalation-training-healthcare-workers | de-escalation training for healthcare workers (spoke #4: physical-intervention fork, 7 criteria, all options compared) | MOFU |
+
+Cross-links live: hub ↔ #2 ↔ #3 ↔ #4 fully meshed. Hub → #2 (de-escalation skills cell) + #3 (angry-patient cost line). #2 → #3 (hospital row) + hub (closing). #3 → hub + #2 + #4 (closing). #4 → hub + #2 (ten techniques) + #3 (angry-patient scripts) + all 7 solutions LPs.

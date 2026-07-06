@@ -1,0 +1,75 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#hpx{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#hpx *{box-sizing:border-box}
+#hpx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:hpxIn .5s ease both}
+@keyframes hpxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#hpx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}
+#hpx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}
+#hpx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:hpxPulse 2.6s infinite}
+@keyframes hpxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#hpx .count{font-size:.8125rem;color:var(--ink-500)}
+#hpx .body{display:grid;grid-template-columns:248px 1fr;gap:0}
+#hpx .steps{border-right:1px solid var(--border);padding:10px}
+#hpx .step{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font-family:inherit;font-size:.8125rem;font-weight:500;color:var(--ink-700);background:transparent;border:0;border-radius:var(--r-md);padding:8px 10px;cursor:pointer;transition:background .15s,color .15s}
+#hpx .step:hover{background:var(--brand-50);color:var(--brand-700)}
+#hpx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}
+#hpx .step.active{background:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.2)}
+#hpx .step .n{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+#hpx .step.active .n{background:rgba(255,255,255,.2);color:#fff}
+#hpx .step .lbl{line-height:1.25}
+#hpx .detail{padding:22px 24px;animation:hpxIn .4s ease both}
+#hpx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}
+#hpx .phase{display:inline-flex;align-items:center;gap:8px;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}
+#hpx .badge{display:inline-block;font-size:.625rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--brand-600);border-radius:999px;padding:3px 8px;margin-left:8px;vertical-align:middle}
+#hpx .dname{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}
+#hpx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}
+#hpx .note{font-size:.875rem;line-height:1.55;color:var(--ink-500);border-left:3px solid var(--brand-200);padding:4px 0 4px 13px}
+#hpx .note b{color:var(--brand-700);font-weight:600}
+#hpx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media(max-width:560px){#hpx .body{grid-template-columns:1fr}#hpx .steps{border-right:0;border-bottom:1px solid var(--border)}}
+</style>
+<div id="hpx">
+<h2 class="sr">Interactive explorer of the HCAHPS domains. Select a measure to see what patients are asked and the lever to improve it.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>HCAHPS · the measures</span><span class="count">11 measures · updated 2025</span></div>
+  <div class="body">
+    <div class="steps" id="hpx-steps"></div>
+    <div class="detail" id="hpx-detail"></div>
+  </div>
+</div></div>
+<script>
+(function(){
+  var S=[
+    {n:'Communication with Nurses',cat:'Communication',w:'How often nurses listened carefully, explained things clearly, and treated patients with courtesy and respect.',lever:'The highest-impact domain — nurses have the most contact hours. Coach sitting down, teach-back, and narrating care, then <b>practice it until it holds under load</b>.'},
+    {n:'Communication with Doctors',cat:'Communication',w:'How often doctors listened carefully, explained clearly, and treated patients with courtesy and respect.',lever:'Sit instead of stand, ask "what questions do you have?", and confirm the patient can repeat the plan. <b>Align the message with nursing</b> so patients don\'t hear two stories.'},
+    {n:'Responsiveness of Hospital Staff',cat:'Communication',w:'How quickly staff responded to the call button and to help getting to the bathroom.',lever:'Hourly rounding and clear call-light ownership — <b>plus de-escalating patients already frustrated about a wait</b>, which protects the score more than speed alone.'},
+    {n:'Communication about Medicines',cat:'Communication',w:'Whether staff explained new medicines and described possible side effects before giving them.',lever:'A 20-second habit at every med pass: <b>name it, say what it\'s for, name the side effect to watch for</b> — every time, not just when it\'s quiet.'},
+    {n:'Discharge Information',cat:'Care & discharge',w:'Whether patients got clear information about what to do once they left the hospital.',lever:'Run a <b>teach-back at discharge</b> and give one clear written summary everyone on the team references.'},
+    {n:'Care Coordination',cat:'Care & discharge',isNew:true,w:'Whether staff stayed informed and up to date and worked together, including planning for care after discharge.',lever:'Make sure the nurse, doctor, and discharge planner <b>tell the same story</b>. Conflicting messages are what sink this measure.'},
+    {n:'Restfulness of Environment',cat:'Environment',isNew:true,w:'How often the area around the room was restful. This replaced the old "Quietness" measure in the 2025 update.',lever:'Quiet-at-night protocols, lower overhead paging, cluster nighttime care — and <b>narrate the effort</b> ("I\'m closing your door to help you rest") so patients notice it.'},
+    {n:'Cleanliness of Environment',cat:'Environment',w:'How often the patient\'s room and bathroom were kept clean during the stay.',lever:'Largely operational. Fix the obvious issues and keep cleaning rounds <b>visible and consistent</b> — don\'t spend your training budget here.'},
+    {n:'Information about Symptoms',cat:'Care & discharge',isNew:true,w:'Whether patients got information about symptoms or health problems to look out for after leaving.',lever:'Add <b>"what to watch for and who to call"</b> to the discharge conversation, every time — pairs naturally with teach-back.'},
+    {n:'Overall Hospital Rating',cat:'Global rating',w:'A single 0–10 rating of the hospital. Only a 9 or 10 counts as "top-box" in the reported score.',lever:'Driven mostly by <b>how patients felt treated</b>, not hotel factors. Win the communication domains and this global score follows.'},
+    {n:'Recommend the Hospital',cat:'Global rating',w:'Whether the patient would recommend the hospital to friends and family. Only "Definitely yes" counts.',lever:'Same emotional driver as overall rating. <b>Earned through consistent, genuine interactions</b> — not a script a patient can hear being read.'}
+  ];
+  var root=document.getElementById('hpx'); if(!root) return;
+  var stepsEl=root.querySelector('#hpx-steps'), detail=root.querySelector('#hpx-detail');
+  var html=''; S.forEach(function(s,i){html+='<button class="step" data-i="'+i+'" aria-pressed="false"><span class="n">'+(i+1)+'</span><span class="lbl">'+s.n+'</span></button>';});
+  stepsEl.innerHTML=html;
+  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));
+  function paint(i){var s=S[i];
+    detail.innerHTML='<span class="phase">'+s.cat+'</span><h3 class="dname">'+s.n+(s.isNew?'<span class="badge">New 2025</span>':'')+'</h3><p class="dwhat">'+s.w+'</p><p class="note"><b>Lever:</b> '+s.lever+'</p>';}
+  function show(i,animate){
+    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}
+    else paint(i);
+  }
+  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

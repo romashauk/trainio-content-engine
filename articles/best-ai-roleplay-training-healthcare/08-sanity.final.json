@@ -1,0 +1,1162 @@
+{
+  "_id": "drafts.best-ai-roleplay-training-healthcare",
+  "_type": "post",
+  "title": "Best AI Roleplay Training Platforms for Healthcare (2026)",
+  "slug": {
+    "_type": "slug",
+    "current": "best-ai-roleplay-training-healthcare"
+  },
+  "headline": "Best AI Roleplay Training Platforms for Healthcare (2026)",
+  "description": "Most AI roleplay tools are built for sales. Compare the best AI roleplay platforms for healthcare teams in 2026 — by use case, voice, and records.",
+  "funnelStage": "BOFU",
+  "cta": "demo",
+  "tags": [
+    "best ai roleplay training platforms for healthcare",
+    "ai roleplay training for healthcare",
+    "best ai roleplay tools for corporate training",
+    "ai roleplay platforms",
+    "de-escalation training software",
+    "healthcare communication training software"
+  ],
+  "date": "2026-06-19",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy1Pv"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "Most AI roleplay tools were built to help salespeople practice cold calls. That matters, because if you run training for a hospital, a behavioral health center, or a senior-living community, the conversations your staff dread aren't sales pitches — they're an angry family at the bedside, a patient escalating at the front desk, a colleague who won't speak up. This guide compares the AI roleplay platforms worth knowing in 2026 and, more usefully, tells you which ones are actually built for healthcare and which just list it as a vertical."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2",
+          "marks": [],
+          "text": "Full disclosure: Trainio publishes this guide and is one of the tools below. We've kept it fair — every other platform's description comes from its own site, and we tell you plainly who each one is for, including when that isn't us."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "ke",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Most AI roleplay tools are sales-first; only a few are built for healthcare conversations."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "For staff practicing de-escalation, angry patients, and family or end-of-life conversations, a healthcare-purpose-built tool fits best."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "For clinical reasoning and diagnosis practice, you want a virtual-patient student simulator — a different category."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "The feature that separates a toy from a training program is rubric-based feedback plus competency records you can show a surveyor."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kd",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc",
+              "marks": [],
+              "text": "HIPAA and a signed BAA only matter if real patient data enters the tool — check each vendor's posture before assuming it."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "How to choose an AI roleplay platform for healthcare"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ki",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "The right healthcare AI roleplay platform lets your staff practice the specific conversations they face, by voice, and gives both the learner and their manager a clear read on whether they're ready. Sales-grade scenario libraries and generic \"talk to an AI\" demos don't clear that bar. Weigh the options against these criteria:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kl",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [
+            "strong"
+          ],
+          "text": "Healthcare-specific scenarios"
+        },
+        {
+          "_type": "span",
+          "_key": "kk",
+          "marks": [],
+          "text": ", by care setting and role — not sales calls reskinned with a stethoscope."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "ko",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "km",
+          "marks": [
+            "strong"
+          ],
+          "text": "Voice practice"
+        },
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": ", not just chat. People don't type at an upset family; they speak, and tone is half the skill."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "kr",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [
+            "strong"
+          ],
+          "text": "Rubric-based feedback and competency records"
+        },
+        {
+          "_type": "span",
+          "_key": "kq",
+          "marks": [],
+          "text": " — a score against pass/fail criteria, with a transcript you can keep. This is what turns practice into the paper trail CARF and Joint Commission expect."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "ku",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ks",
+          "marks": [
+            "strong"
+          ],
+          "text": "Assignment and reporting"
+        },
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [],
+          "text": " by person, unit, and site, so you can see who's ready."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kv",
+          "marks": [
+            "strong"
+          ],
+          "text": "Security posture"
+        },
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": " — if real patient information will be used, you need a vendor that will sign a HIPAA BAA. Many won't."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k10",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [
+            "strong"
+          ],
+          "text": "Persona realism and custom scenarios"
+        },
+        {
+          "_type": "span",
+          "_key": "kz",
+          "marks": [],
+          "text": " — can you build the situation your team actually faces, fast?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k15",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k12",
+          "href": "/blog/de-escalation-training-healthcare-workers"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [],
+          "text": "For the bigger decision of whether AI roleplay is even the right format versus classroom or e-learning, start with our guide on "
+        },
+        {
+          "_type": "span",
+          "_key": "k13",
+          "marks": [
+            "k12"
+          ],
+          "text": "how to choose a de-escalation training program"
+        },
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k17",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k16",
+          "marks": [],
+          "text": "The best AI roleplay training platforms for healthcare in 2026"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k19",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [],
+          "text": "Trainio"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1e",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1b",
+          "href": "/custom-scenarios"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1a",
+          "marks": [],
+          "text": "Trainio is an AI voice-roleplay platform built specifically for healthcare teams. Staff practice the hardest conversations — de-escalating an angry patient, a family in crisis, an end-of-life discussion, a tense handoff — with AI, not on real patients, and get rubric-based feedback against pass/fail criteria after every attempt. It ships with a library of 1,000+ scenarios organized by care setting (behavioral health, senior living, patient access, home care, hospice, dental front office, pharmacy), and you can "
+        },
+        {
+          "_type": "span",
+          "_key": "k1c",
+          "marks": [
+            "k1b"
+          ],
+          "text": "build a custom scenario"
+        },
+        {
+          "_type": "span",
+          "_key": "k1d",
+          "marks": [],
+          "text": " from your own protocols in about a minute. Reports and transcripts give managers a competency record by person, team, and site. HIPAA BAAs, SSO, and HRIS are available on the Enterprise plan."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1m",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1j",
+          "href": "/blog/ai-roleplay-training-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1f",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [],
+          "text": " healthcare teams training staff on real interpersonal and de-escalation conversations, with competency records for accreditation. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1h",
+          "marks": [
+            "strong"
+          ],
+          "text": "Honest limit:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [],
+          "text": " it's purpose-built for healthcare soft-skills practice — not sales roleplay, and not clinical diagnosis simulation. (You can see "
+        },
+        {
+          "_type": "span",
+          "_key": "k1k",
+          "marks": [
+            "k1j"
+          ],
+          "text": "how AI roleplay training works"
+        },
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [],
+          "text": " in our deeper guide.)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1o",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1n",
+          "marks": [],
+          "text": "PlayAvatar"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1p",
+          "marks": [],
+          "text": "PlayAvatar offers AI roleplay simulations across industries and serves healthcare directly — its site describes training staff in patient communication, empathy, and difficult conversations, including explaining diagnoses, discussing treatment options, and comforting anxious patients and families. It supports video and voice roleplays with behavioral AI personas. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1r",
+          "marks": [],
+          "text": " patient-communication and empathy practice. It's the closest direct competitor on clinical interpersonal conversations."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": "Exec"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [],
+          "text": "Exec is a broader L&D and coaching platform that markets AI roleplay for healthcare among several verticals. It frames the product as \"a flight simulator for healthcare communication,\" with named scenarios like breaking bad news, de-escalating angry patients and relatives, and crisis-team communication. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1w",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": " teams that want healthcare communication scenarios inside a general-purpose L&D and coaching tool, rather than a healthcare-only platform."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k20",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [],
+          "text": "UneeQ (Digital Humans)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k24",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [],
+          "text": "UneeQ's distinctive angle is the digital human: full face-to-face, browser-based interactions where staff practice reading body language, facial expressions, and non-verbal cues, with personas that interrupt and escalate like real people. It targets customer service broadly across industries, including healthcare. "
+        },
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [],
+          "text": " teams that want visual, non-verbal practice, not just voice."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k26",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k25",
+          "marks": [],
+          "text": "Zenarate"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k27",
+          "marks": [],
+          "text": "Zenarate simulates voice, chat, and screen interactions for contact centers and customer-facing teams, with conversation simulation plus coaching and QA. Healthcare shows up among its customers (its site features St. Luke's University Health Network), though the platform is positioned for service organizations and agents rather than clinical staff. "
+        },
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [],
+          "text": " training patient-access and contact-center agents at scale."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2c",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": "ReflexAI"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": "ReflexAI provides AI simulations and automated quality assurance built for contact centers, with real strength in high-stakes and crisis conversations — it serves crisis response, mental health, and healthcare among other sectors. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2e",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": " crisis lines and mental-health contact centers that need both simulation and QA across every interaction."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2i",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": "Yoodli"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2j",
+          "marks": [],
+          "text": "Yoodli is an AI communication coach: it gives real-time feedback on delivery — pacing, filler words, clarity, tone — across sales, L&D, and general communication, for individuals and teams. Its site lists SOC 2 Type 2 and GDPR compliance. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [],
+          "text": " individuals polishing how they speak, rather than teams rehearsing specific clinical scenarios with competency tracking."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2o",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": "Sales-first tools: Second Nature, Hyperbound, Mindtickle, Quantified"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": "These are strong platforms — for sales. Second Nature and Quantified run AI buyer conversations for pitch and objection practice; Hyperbound drills SDR and AE cold calls; Mindtickle bundles roleplay into a full sales-enablement suite. They're excellent at what they do, but the scenarios, scoring, and integrations are built around revenue teams, not clinical or patient-facing conversations. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2q",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [],
+          "text": " sales organizations — not healthcare staff training."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2u",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2t",
+          "marks": [],
+          "text": "Comparison at a glance"
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k2v",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k2w",
+          "cells": [
+            "Platform",
+            "Best for",
+            "Built for healthcare?",
+            "Voice practice",
+            "Feedback / records"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2x",
+          "cells": [
+            "Trainio",
+            "Staff de-escalation, patient & family conversations",
+            "Yes",
+            "Voice",
+            "Rubric + competency records"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2y",
+          "cells": [
+            "PlayAvatar",
+            "Patient communication & empathy",
+            "Yes",
+            "Video & voice",
+            "Feedback"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2z",
+          "cells": [
+            "Exec",
+            "Healthcare scenarios in a general L&D tool",
+            "Partly (one vertical)",
+            "Voice & text",
+            "Adaptive feedback"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k30",
+          "cells": [
+            "UneeQ",
+            "Visual / non-verbal practice",
+            "No (CS, all industries)",
+            "Voice + digital human",
+            "Feedback"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k31",
+          "cells": [
+            "Zenarate",
+            "Patient-access / contact-center agents",
+            "No (contact centers)",
+            "Voice, chat, screen",
+            "Scoring + QA"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k32",
+          "cells": [
+            "ReflexAI",
+            "Crisis lines & QA",
+            "Partly (crisis/health)",
+            "Chat",
+            "Automated QA"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k33",
+          "cells": [
+            "Yoodli",
+            "Individual communication polish",
+            "No (general)",
+            "Voice",
+            "Delivery analytics"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k34",
+          "cells": [
+            "Second Nature / Hyperbound / Mindtickle / Quantified",
+            "Sales practice",
+            "No (sales)",
+            "Voice & chat",
+            "Sales scorecards"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k6y0",
+      "alt": "Comparison of the best AI roleplay platforms for healthcare",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-53fb13d7f81a39b4f6586fa2686abb1f2db8821e-2000x1018-png"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k36",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": "So which should you choose?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k38",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [],
+          "text": "Match the tool to the conversation you're actually training."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3e",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3b",
+          "href": "/library"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k39",
+          "marks": [
+            "strong"
+          ],
+          "text": "Staff de-escalation, angry patients, families, end-of-life — with records for accreditation:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [],
+          "text": " a healthcare-purpose-built platform (Trainio, or PlayAvatar for patient-communication emphasis). You can "
+        },
+        {
+          "_type": "span",
+          "_key": "k3c",
+          "marks": [
+            "k3b"
+          ],
+          "text": "try a scenario live"
+        },
+        {
+          "_type": "span",
+          "_key": "k3d",
+          "marks": [],
+          "text": " before you commit."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3h",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3f",
+          "marks": [
+            "strong"
+          ],
+          "text": "Clinical reasoning and diagnosis practice for students:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3g",
+          "marks": [],
+          "text": " a virtual-patient simulator — a different category aimed at education, not staff soft-skills."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3i",
+          "marks": [
+            "strong"
+          ],
+          "text": "Crisis-line and mental-health contact centers:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [],
+          "text": " ReflexAI, for its crisis depth and QA."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3n",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3l",
+          "marks": [
+            "strong"
+          ],
+          "text": "Patient-access or call-center agents at scale:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3m",
+          "marks": [],
+          "text": " Zenarate."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3o",
+          "marks": [
+            "strong"
+          ],
+          "text": "Sales teams:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3p",
+          "marks": [],
+          "text": " Second Nature, Hyperbound, Mindtickle, or Quantified."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3r",
+          "marks": [
+            "strong"
+          ],
+          "text": "An individual who wants to sound clearer:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3s",
+          "marks": [],
+          "text": " Yoodli."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3x",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3u",
+          "marks": [],
+          "text": "The honest summary: if you're training clinical or front-line "
+        },
+        {
+          "_type": "span",
+          "_key": "k3v",
+          "marks": [
+            "em"
+          ],
+          "text": "staff"
+        },
+        {
+          "_type": "span",
+          "_key": "k3w",
+          "marks": [],
+          "text": " on the interpersonal conversations that drive complaints, incidents, and turnover, you want a tool built for healthcare — not a sales bot, and not a student simulator."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k3y",
+      "q": "What is AI roleplay training?",
+      "a": "AI roleplay training lets staff practice realistic conversations with an AI persona that responds the way a real patient, family member, or colleague would, then gives feedback on how they handled it. It replaces the awkward, hard-to-schedule live roleplay of traditional training with unlimited, private, on-demand practice."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3z",
+      "q": "Does AI roleplay work for healthcare staff?",
+      "a": "Yes, when the scenarios and feedback are built for healthcare. Skills like de-escalation and difficult conversations improve with repetition and feedback, which is exactly what roleplay provides — practiced safely, with AI, instead of on real patients. The key is a tool with healthcare-specific scenarios and rubric-based scoring, not a generic chatbot."
+    },
+    {
+      "_type": "faq",
+      "_key": "k40",
+      "q": "What should healthcare teams look for in an AI roleplay tool?",
+      "a": "Look for healthcare-specific scenarios by care setting, voice (not just chat) practice, rubric-based feedback with competency records you can show a surveyor, assignment and reporting by role and unit, and a clear security posture — including a HIPAA BAA if real patient data will be used."
+    },
+    {
+      "_type": "faq",
+      "_key": "k41",
+      "q": "Are AI roleplay tools HIPAA compliant?",
+      "a": "It varies by vendor, so verify rather than assume. HIPAA only applies if protected health information is entered into the tool. Some platforms will sign a Business Associate Agreement (often on enterprise plans); many consumer-grade tools will not. Check each vendor's security documentation directly."
+    },
+    {
+      "_type": "faq",
+      "_key": "k42",
+      "q": "How is this different from clinical or patient simulation?",
+      "a": "Clinical and virtual-patient simulators train medical and nursing students on diagnosis, assessment, and clinical reasoning. The platforms in this guide train working staff on the interpersonal side — communication, de-escalation, and difficult conversations. They solve different problems and are usually bought by different teams. Choosing a platform comes down to one question: are you training staff on the hard conversations, or training students on clinical reasoning? If it's the former, see what a healthcare-built roleplay looks like for your setting."
+    }
+  ],
+  "cover": {
+    "_type": "image",
+    "alt": "A nurse practicing a patient conversation with an AI roleplay tool",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-b6e82d83d22270ca3f4677458fad934baeccf1c8-2752x1536-jpg"
+    }
+  },
+  "thumbnail": {
+    "_type": "image",
+    "alt": "Healthcare worker practicing a conversation at a laptop",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-35f962269e39dc79e0a5077af65a134a9123fb56-2048x2048-jpg"
+    }
+  }
+}

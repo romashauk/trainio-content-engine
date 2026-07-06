@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+#card{width:1000px;background:#fff;font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;color:#121212;padding:44px 48px 40px;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-600:#056631;--brand-700:#045427;--ink-500:#6b6b6b;--border:#ececec;--amber-50:#fdf6ec;--amber-100:#f6e6c8;--amber-700:#9a6a12}
+#card .eyebrow{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--brand-600);margin-bottom:10px}
+#card .dot{width:8px;height:8px;border-radius:50%;background:var(--brand-600)}
+#card h1{font-size:34px;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin-bottom:28px}
+#card .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#card .col{border:1px solid var(--border);border-radius:16px;overflow:hidden}
+#card .col .ch{padding:14px 20px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+#card .col.types .ch{background:var(--brand-600);color:#fff}
+#card .col.sources .ch{background:#1f2937;color:#fff}
+#card .row{display:flex;gap:13px;align-items:flex-start;padding:15px 20px;border-top:1px solid var(--border)}
+#card .row:first-of-type{border-top:none}
+#card .num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+#card .sources .num{background:#f1f3f5;color:#374151}
+#card .rt{font-size:16.5px;line-height:1.4}
+#card .rt b{font-weight:600}
+#card .rt span{color:var(--ink-500);font-size:15px}
+#card .foot{margin-top:24px;font-size:13.5px;color:var(--ink-500);display:flex;justify-content:space-between;align-items:center}
+#card .wm{font-weight:700;color:var(--brand-600);letter-spacing:-.01em}
+</style></head>
+<body><div id="card">
+  <div class="eyebrow"><span class="dot"></span>Conflict resolution in healthcare</div>
+  <h1>Types &amp; sources of conflict in healthcare</h1>
+  <div class="cols">
+    <div class="col types">
+      <div class="ch">3 types of conflict</div>
+      <div class="row"><div class="num">1</div><div class="rt"><b>Staff&#8209;to&#8209;staff</b> <span>— nurse vs. nurse, aide vs. charge nurse: workload, style, an incident</span></div></div>
+      <div class="row"><div class="num">2</div><div class="rt"><b>Interdisciplinary</b> <span>— nurse vs. physician, floor vs. administration, shift vs. shift</span></div></div>
+      <div class="row"><div class="num">3</div><div class="rt"><b>Staff&#8209;to&#8209;patient / family</b> <span>— a disputed bill or wait, a contested care decision</span></div></div>
+    </div>
+    <div class="col sources">
+      <div class="ch">5 common sources</div>
+      <div class="row"><div class="num">1</div><div class="rt"><b>Communication breakdowns</b> <span>— missed handoffs, assumptions</span></div></div>
+      <div class="row"><div class="num">2</div><div class="rt"><b>Role &amp; scope ambiguity</b> <span>— overlapping, unclear ownership</span></div></div>
+      <div class="row"><div class="num">3</div><div class="rt"><b>Resource &amp; staffing pressure</b> <span>— too few people, too little time</span></div></div>
+      <div class="row"><div class="num">4</div><div class="rt"><b>Competing priorities &amp; values</b> <span>— ethical / end&#8209;of&#8209;life</span></div></div>
+      <div class="row"><div class="num">5</div><div class="rt"><b>Hierarchy &amp; power gradients</b> <span>— juniors hesitate to speak up</span></div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Most conflict is structural, not personal.</span><span class="wm">Trainio</span></div>
+</div></body></html>

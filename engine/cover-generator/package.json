@@ -1,0 +1,13 @@
+{
+  "name": "trainio-cover-generator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Branded generative blog covers (HTML/CSS/Canvas -> PNG) for Trainio, both cover (1600x800) and thumbnail (500x500) formats.",
+  "scripts": {
+    "render": "node render-cover.js"
+  },
+  "dependencies": {
+    "@sanity/client": "^7.23.0",
+    "playwright": "^1.61.0"
+  }
+}

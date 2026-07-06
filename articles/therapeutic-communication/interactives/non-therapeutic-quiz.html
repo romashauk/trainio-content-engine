@@ -1,0 +1,92 @@
+<style>
+#tc-quiz{font-family:'Poppins',system-ui,-apple-system,sans-serif;max-width:680px;margin:0 auto;color:#121212}
+#tc-quiz *{box-sizing:border-box}
+#tc-quiz .card{background:#fff;border:1px solid #ececec;border-radius:16px;padding:22px 22px 18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+#tc-quiz .eyebrow{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#056631;margin-bottom:6px}
+#tc-quiz .q{font-size:18px;font-weight:600;line-height:1.4;margin:0 0 4px}
+#tc-quiz .said{font-size:14px;color:#5a5a5a;margin:0 0 16px;font-style:italic}
+#tc-quiz .opt{display:block;width:100%;text-align:left;border:1.5px solid #ececec;background:#fafafa;border-radius:10px;padding:13px 15px;margin:8px 0;font-size:15px;line-height:1.35;cursor:pointer;transition:border-color .15s,background .15s;color:#121212}
+#tc-quiz .opt:hover{border-color:#74bd97}
+#tc-quiz .opt:disabled{cursor:default}
+#tc-quiz .opt.correct{border-color:#056631;background:#e9f5ee}
+#tc-quiz .opt.wrong{border-color:#dc2626;background:#fdecec}
+#tc-quiz .fb{font-size:14px;line-height:1.45;margin:12px 0 4px;padding:11px 14px;border-left:3px solid #056631;background:#f4f4f4;display:none}
+#tc-quiz .fb.show{display:block}
+#tc-quiz .bar{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+#tc-quiz .prog{font-size:13px;color:#5a5a5a}
+#tc-quiz .next{border:none;background:#056631;color:#fff;font-weight:600;font-size:14px;border-radius:999px;padding:10px 20px;cursor:pointer;font-family:inherit}
+#tc-quiz .next:disabled{opacity:.4;cursor:default}
+#tc-quiz .result{text-align:center;padding:10px 0}
+#tc-quiz .result h3{font-size:22px;margin:0 0 6px}
+#tc-quiz .result p{font-size:15px;color:#5a5a5a;margin:0 0 14px}
+</style>
+<div id="tc-quiz">
+  <div class="card">
+    <div class="eyebrow">Quick check</div>
+    <div id="tcq-body"></div>
+    <div class="bar">
+      <span class="prog" id="tcq-prog"></span>
+      <button class="next" id="tcq-next" disabled>Next</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var Q=[
+    {said:'"I’m terrified about this surgery."',ans:1,opts:[
+      {t:'"Don’t worry — you’ll be fine."',why:'False reassurance dismisses the fear and ends the conversation.'},
+      {t:'"This is frightening. Tell me what worries you most."',why:'Acknowledging the emotion first opens the patient up.'},
+      {t:'"Most people do great with this procedure."',why:'Still reassurance — it answers the surface, not the fear.'}]},
+    {said:'A patient admits they stopped taking their medication.',ans:1,opts:[
+      {t:'"Why didn’t you take it?"',why:'A “why” question sounds like an accusation and triggers defensiveness.'},
+      {t:'"What got in the way of taking it?"',why:'Asking “how/what” explores the barrier without blame.'},
+      {t:'"You really need to take it every day."',why:'Advice/disapproval shuts down honesty.'}]},
+    {said:'"I don’t know if this treatment is even worth it."',ans:2,opts:[
+      {t:'"If I were you, I’d definitely do it."',why:'Giving advice takes ownership away from the patient.'},
+      {t:'"It’s the right choice, trust me."',why:'Approving sets you up as judge and makes future doubt costly to share.'},
+      {t:'"You sound unsure whether it’s worth it."',why:'Reflecting names the feeling and invites them to explore it.'}]},
+    {said:'A patient starts crying after hearing a diagnosis.',ans:0,opts:[
+      {t:'Sit with them: "I’m here. Take your time."',why:'Silence and offering self give room for the emotion.'},
+      {t:'"Everyone feels this way at first."',why:'Minimizing erases their individual experience.'},
+      {t:'"Let’s go over your discharge plan."',why:'Changing the subject signals their feelings don’t matter.'}]},
+    {said:'"I just can’t sleep at all."',ans:0,opts:[
+      {t:'"You can’t sleep at all."',why:'Restating confirms you heard them and invites more.'},
+      {t:'"Have you tried melatonin?"',why:'Jumping to advice skips understanding the problem.'},
+      {t:'"That’s really not a big deal."',why:'Minimizing dismisses the concern.'}]}
+  ];
+  var root=document.getElementById('tc-quiz'); if(!root) return;
+  var body=root.querySelector('#tcq-body'), prog=root.querySelector('#tcq-prog'), next=root.querySelector('#tcq-next');
+  var i=0, score=0, answered=false;
+  function render(){
+    answered=false; next.disabled=true;
+    var q=Q[i];
+    var h='<p class="q">Which response is therapeutic?</p><p class="said">'+q.said+'</p>';
+    q.opts.forEach(function(o,idx){h+='<button class="opt" data-i="'+idx+'">'+o.t+'</button>';});
+    h+='<div class="fb" id="tcq-fb"></div>';
+    body.innerHTML=h;
+    prog.textContent='Question '+(i+1)+' of '+Q.length;
+    body.querySelectorAll('.opt').forEach(function(btn){btn.addEventListener('click',function(){pick(parseInt(btn.dataset.i,10));});});
+  }
+  function pick(idx){
+    if(answered) return; answered=true;
+    var q=Q[i], btns=body.querySelectorAll('.opt');
+    btns.forEach(function(b){b.disabled=true;});
+    btns[q.ans].classList.add('correct');
+    if(idx!==q.ans) btns[idx].classList.add('wrong'); else score++;
+    var fb=body.querySelector('#tcq-fb');
+    fb.textContent=(idx===q.ans?'Correct. ':'Not quite. ')+q.opts[q.ans].why;
+    fb.classList.add('show');
+    next.disabled=false;
+  }
+  next.addEventListener('click',function(){
+    if(i<Q.length-1){i++;render();}
+    else{
+      body.innerHTML='<div class="result"><h3>'+score+' / '+Q.length+'</h3><p>'+
+        (score===Q.length?'Perfect — you’re acknowledging before explaining.':'The therapeutic move is almost always: acknowledge the emotion before solving the problem.')+
+        '</p></div>';
+      prog.textContent='Done'; next.disabled=true; next.style.visibility='hidden';
+    }
+  });
+  render();
+})();
+</script>

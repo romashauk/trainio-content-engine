@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+#card{width:1000px;background:#fff;font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;color:#121212;padding:44px 48px 40px;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-600:#056631;--brand-700:#045427;--ink-500:#6b6b6b;--ink-700:#333;--border:#ececec;--amber-50:#fdf6ec;--amber-100:#f6e6c8;--amber-700:#9a6a12}
+#card .eyebrow{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--brand-600);margin-bottom:10px}
+#card .dot{width:8px;height:8px;border-radius:50%;background:var(--brand-600)}
+#card h1{font-size:33px;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin-bottom:26px}
+#card .grid{display:flex;flex-direction:column;gap:12px}
+#card .s{display:grid;grid-template-columns:200px 1fr;gap:18px;border:1px solid var(--border);border-radius:14px;padding:16px 20px}
+#card .s .left{display:flex;flex-direction:column;gap:6px}
+#card .s .name{font-size:20px;font-weight:600;letter-spacing:-.01em}
+#card .s .axes{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 10px;align-self:flex-start}
+#card .s .right{display:flex;flex-direction:column;gap:7px;justify-content:center}
+#card .s .when,#card .s .risk{font-size:15.5px;line-height:1.4}
+#card .s .lab{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-right:7px}
+#card .s .when .lab{color:var(--brand-600)}
+#card .s .risk .lab{color:var(--amber-700)}
+#card .s .when b,#card .s .risk b{font-weight:500;color:var(--ink-700)}
+#card .foot{margin-top:22px;font-size:13.5px;color:var(--ink-500);display:flex;justify-content:space-between;align-items:center}
+#card .wm{font-weight:700;color:var(--brand-600);letter-spacing:-.01em}
+</style></head>
+<body><div id="card">
+  <div class="eyebrow"><span class="dot"></span>Thomas&#8209;Kilmann model</div>
+  <h1>The five conflict resolution styles</h1>
+  <div class="grid">
+    <div class="s"><div class="left"><div class="name">Avoiding</div><div class="axes">Unassertive · Uncooperative</div></div><div class="right"><div class="when"><span class="lab">Use when</span><b>the issue is trivial, or emotions are too hot to talk yet</b></div><div class="risk"><span class="lab">Risk</span><b>problems fester; "later" becomes never</b></div></div></div>
+    <div class="s"><div class="left"><div class="name">Accommodating</div><div class="axes">Unassertive · Cooperative</div></div><div class="right"><div class="when"><span class="lab">Use when</span><b>you're wrong, or the relationship matters more than this point</b></div><div class="risk"><span class="lab">Risk</span><b>resentment builds; the issue recurs</b></div></div></div>
+    <div class="s"><div class="left"><div class="name">Competing</div><div class="axes">Assertive · Uncooperative</div></div><div class="right"><div class="when"><span class="lab">Use when</span><b>a patient-safety emergency or an ethical line — no time to debate</b></div><div class="risk"><span class="lab">Risk</span><b>damages trust fast if it's your default</b></div></div></div>
+    <div class="s"><div class="left"><div class="name">Compromising</div><div class="axes">Moderate on both</div></div><div class="right"><div class="when"><span class="lab">Use when</span><b>stakes are roughly equal and you're out of time</b></div><div class="risk"><span class="lab">Risk</span><b>nobody's fully satisfied; papers over the real issue</b></div></div></div>
+    <div class="s"><div class="left"><div class="name">Collaborating</div><div class="axes">Assertive · Cooperative</div></div><div class="right"><div class="when"><span class="lab">Use when</span><b>high stakes, an ongoing relationship, care planning</b></div><div class="risk"><span class="lab">Risk</span><b>slow; overkill for small stuff</b></div></div></div>
+  </div>
+  <div class="foot"><span>No single style is best — match it to the moment.</span><span class="wm">Trainio</span></div>
+</div></body></html>

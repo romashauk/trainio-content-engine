@@ -1,0 +1,7 @@
+{
+  "cover":     { "file": "cover.webp",    "alt": "Clinician using therapeutic communication while actively listening to a patient" },
+  "thumbnail": { "file": "thumbnail.webp", "alt": "Clinician listening attentively to a patient" },
+  "inline": [
+    { "file": "inline-1-techniques.png", "alt": "Therapeutic communication techniques grouped into create space, reflect back, and guide gently", "afterKey": "k15" }
+  ]
+}

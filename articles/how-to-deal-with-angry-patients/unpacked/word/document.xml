@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">
+  <w:body>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">Front matter — title tag:</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> How to deal with angry patients: scripts that actually work · </w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">meta:</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> Word-for-word scripts for the six moments that produce most patient anger — the bill, the wait, the refusal — plus what never to say. By care setting. · </w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">slug:</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> how-to-deal-with-angry-patients · </w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">funnel stage:</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> TOFU (spoke #3) · </w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">category:</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> /blog/category/de-escalation · </w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">schema:</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> Article + FAQPage (see 07-seo.md) # How to deal with angry patients: scripts that actually work</w:t>
+      </w:r>
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The voice rises, the lobby goes quiet, and your mind goes blank. Every healthcare worker knows that moment — and most were handed a policy manual instead of words that work. Scripts exist so the blank moment has a default.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">Dealing with an angry patient means de-escalating the emotion before addressing the problem: stay calm, acknowledge the frustration as valid, listen without defending, and then offer a concrete next step.</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> That single sequence — emotion first, problem second — sits under every script in this guide, and it&#x2019;s part of the bigger picture of </w:t>
+      </w:r>
+      
+      
+      <w:hyperlink r:id="rId20">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">why communication breaks down in healthcare</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve">. Below: the method in brief, word-for-word scripts for the six moments that produce most patient anger, what never to say, and where the line is between anger and abuse.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">Key takeaways</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1001"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The rule under every script: acknowledge the emotion before explaining anything. Explanation before acknowledgment reads as defense, and defense is fuel.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1001"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Patient anger usually masks something quieter — fear, pain, grief, loss of control. Address the mask and you miss; address what&#x2019;s under it and the temperature drops.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1001"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The six scenarios below cover most real-world anger: the bill, the wait, the refusal, the family member, the refill, the legal threat.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1001"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">A script you&#x2019;ve read once is not a script you can deliver at a heart rate of 110. The words only hold up if they&#x2019;ve been practiced out loud.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="21" w:name="X7fe372ea07e97ed3894727e548671c8f6ab6830"/>
+      <w:r>
+        <w:t xml:space="preserve">What&#x2019;s the best way to respond to an angry patient?</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="21"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The best way to respond to an angry patient is a fixed sequence: pause and steady yourself, acknowledge the frustration as legitimate, listen until they finish, reflect back what you heard, offer a real choice, and commit to a specific next step. Resolve the emotion first; the problem only becomes solvable afterward.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">[IMAGE: the 6-step de-escalation sequence graphic — alt: how to deal with angry patients — the 6-step de-escalation sequence]</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">This sequence isn&#x2019;t folklore — it&#x2019;s the spine of two credited methods. The </w:t>
+      </w:r>
+      
+      <w:hyperlink r:id="rId22">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">CALMER framework</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve"> (Calm, Acknowledge, Listen, Mirror, Empower, Responsibility), developed at the University of Pittsburgh and </w:t>
+      </w:r>
+      
+      
+      <w:hyperlink r:id="rId23">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">piloted with standardized patients</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve">, and the AAFP&#x2019;s </w:t>
+      </w:r>
+      
+      <w:hyperlink r:id="rId24">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">six-step quick method</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve"> both run the same direction: emotion, then solution.</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Why that order? Clinicians have what the CALMER authors call a righting reflex — the urge to jump straight to fixing. But an explanation delivered to someone mid-anger just hands them something to argue against. Acknowledgment first is disarming in the most literal sense: it&#x2019;s hard to fight someone who isn&#x2019;t fighting back.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">It helps to know what you&#x2019;re actually de-escalating. Anger is usually the visible layer over something more vulnerable — fear about a diagnosis, pain, grief, shame about a bill they can&#x2019;t pay, or the loss of control that comes with being a patient at all. An international consensus on agitation lists </w:t>
+      </w:r>
+      
+      <w:hyperlink r:id="rId25">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">four early warning signs</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve">: inability to stay calm, motor or verbal hyperactivity, emotional tension, and difficulty communicating. Catch those, and you&#x2019;re often de-escalating before the shouting starts. The words below sit on top of a nonverbal layer — space, posture, one person talking — covered in our guide to </w:t>
+      </w:r>
+      
+      <w:hyperlink r:id="rId26">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">the ten de-escalation techniques</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve">.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="27" w:name="X1e4118cc361cb9bb94731adce3580bf9c92e9a0"/>
+      <w:r>
+        <w:t xml:space="preserve">Scripts for the six moments that produce most patient anger</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="27"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t>Three rules make a script work: acknowledge before you explain, never follow acknowledgment with &#x201C;but&#x201D; (it deletes everything before it), and end with a next step you&#x2019;ll actually do. Adjust the words to your voice — the structure is the part that matters.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="28" w:name="the-surprise-bill-front-desk"/>
+      <w:r>
+        <w:t xml:space="preserve">1. The surprise bill (front desk)</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="28"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The moment: a patient gets a number they didn&#x2019;t expect, in front of an audience.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BlockText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>&#x201C;You&#x2019;re right to ask about this — nobody likes a surprise on a bill. Let me pull it up so we&#x2019;re looking at the same thing. If something&#x2019;s wrong, I&#x2019;ll get it corrected, and if it&#x2019;s right, I&#x2019;ll walk you through exactly what it covers. Either way, you&#x2019;ll leave knowing what happened.&#x201D;</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Why it works: it agrees with the legitimate part (the surprise, not the amount), moves the conversation to a shared object — the screen instead of each other — and commits to an outcome in both directions, which removes the suspicion that you&#x2019;re defending the number.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="29" w:name="the-hour-long-wait-lobby-or-phone"/>
+      <w:r>
+        <w:t xml:space="preserve">2. The hour-long wait (lobby or phone)</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="29"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t>The moment: &#x201C;I&#x2019;ve been sitting here for an hour. Does anyone here care?&#x201D;</w:t>
+      </w:r>
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BlockText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>&#x201C;You have been waiting a long time, and I&#x2019;d be frustrated too. Here&#x2019;s what I can tell you: you&#x2019;re next in line / the doctor is handling an emergency, and the realistic wait from here is about twenty minutes. Would you rather hold your spot, or would rebooking for tomorrow morning work better?&#x201D;</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Why it works: it agrees with the fact (the </w:t>
+      </w:r>
+      
+      <w:hyperlink r:id="rId30">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">BETA de-escalation workgroup</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve"> calls this fogging — there&#x2019;s no arguing with &#x201C;you have been waiting&#x201D;), replaces the unknown with a concrete estimate, and ends with a genuine choice. Choice returns the control whose loss caused the anger.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="31" w:name="the-treatment-or-care-refusal-nurse-aide"/>
+      <w:r>
+        <w:t xml:space="preserve">3. The treatment or care refusal (nurse, aide)</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="31"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The moment: a patient or resident refuses the medication, the bath, the exercises — and bristles when pushed.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BlockText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>&#x201C;Okay — I&#x2019;m not going to force anything. Help me understand what&#x2019;s making this feel wrong today. (Listen.) That makes sense. Here&#x2019;s what I&#x2019;m worried about if we skip it, and here&#x2019;s what we could do instead — would the other option work for you?&#x201D;</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Why it works: dropping the push removes the thing being fought. The ask-then-listen beat usually surfaces the real obstacle — nausea, fear, embarrassment — which is rarely the stated one. Consequences arrive after the acknowledgment, as concern rather than leverage.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="32" w:name="X57447e35df88479dd2d17d66829b8d759c64cab"/>
+      <w:r>
+        <w:t xml:space="preserve">4. The furious family member (senior living, hospice, hospital)</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="32"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The moment: a daughter at the front desk, voice raised, after her mother&#x2019;s fall.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BlockText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>&#x201C;I&#x2019;m so glad you came in, and I&#x2019;m sorry this happened — if it were my mother, I&#x2019;d be asking the same questions. Let me get you with the person who knows the most about what happened. Before I do: tell me everything you&#x2019;re seeing, because I want to make sure none of it gets lost.&#x201D;</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t>Why it works: it allies with the anger instead of managing it — the family member&#x2019;s underlying fear is that nobody is taking it seriously. Inviting the full account (and writing it down) converts an adversary into a reporter. The handoff promise is specific, not &#x201C;someone will call you.&#x201D;</w:t>
+      </w:r>
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="33" w:name="X0e408e6323d5d243a4752c81a9200c826acd232"/>
+      <w:r>
+        <w:t xml:space="preserve">5. The refill that can&#x2019;t be filled (pharmacy, front desk)</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="33"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The moment: out of medication, out of patience, and the rule is the rule.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BlockText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>&#x201C;I hear you — being out of medication is stressful, and I want to get you covered. I can&#x2019;t fill it early; that rule isn&#x2019;t mine to bend. What I can do right now is call your prescriber for an override, and if I can&#x2019;t reach them today, here&#x2019;s exactly what to ask for so it&#x2019;s ready tomorrow.&#x201D;</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Why it works: it validates the stress without apologizing for the rule, states the limit once in plain words — no policy lecture — and immediately shifts the energy to the path that exists. The BETA principle: when options narrow to fight or leave, offer a third.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="34" w:name="im-calling-my-lawyer"/>
+      <w:r>
+        <w:t>6. &#x201C;I&#x2019;m calling my lawyer&#x201D;</w:t>
+      </w:r>
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="34"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The moment: the threat arrives, usually at peak volume.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BlockText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>&#x201C;That&#x2019;s your right, and I&#x2019;m not going to argue with you. What I&#x2019;d like to do, regardless, is make sure your complaint is fully documented today and gets to the people who can act on it. Can we sit down so I can take down exactly what happened?&#x201D;</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Why it works: the threat expects resistance; agreement defuses it. Moving straight to formal documentation does double duty — it takes the complaint seriously (often all that was wanted) and creates the record that protects everyone later. </w:t>
+      </w:r>
+      
+      <w:hyperlink r:id="rId35">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">HPSO&#x2019;s risk-management guidance</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve"> is blunt on this: document complaints, interventions, and outcomes every time — it deters frivolous claims and anchors the defense if one proceeds.</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="36" w:name="Xf859eb6414c4722b03ba49e2f9758b461d13809"/>
+      <w:r>
+        <w:t xml:space="preserve">What should you never say to an angry patient?</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="36"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t>The phrases that escalate are the ones that reach for control or defense: &#x201C;calm down,&#x201D; &#x201C;it&#x2019;s our policy,&#x201D; &#x201C;there&#x2019;s nothing I can do,&#x201D; &#x201C;you&#x2019;ll have to…,&#x201D; explaining before acknowledging, and agreement you don&#x2019;t mean. Each one tells the patient the conversation is about your position, not their problem.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">[IMAGE: never-say / say-instead phrase card — alt: what not to say to an angry patient — phrase swaps]</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">The swaps:</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1002"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>&#x201C;Calm down&#x201D;</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:t xml:space="preserve"> → say nothing; lower your own voice and slow your pace. Nobody has ever calmed down on command.</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1002"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>&#x201C;It&#x2019;s our policy&#x201D;</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:t xml:space="preserve"> → &#x201C;Here&#x2019;s the rule, and here&#x2019;s what I can do within it.&#x201D; Policy is an explanation, never an answer.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1002"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>&#x201C;There&#x2019;s nothing I can do&#x201D;</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:t xml:space="preserve"> → &#x201C;Here&#x2019;s what I can do.&#x201D; There is always a smaller true offer: documentation, a call, an escalation, a timeline.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1002"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>&#x201C;You&#x2019;ll have to…&#x201D;</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:t xml:space="preserve"> → &#x201C;The fastest way to get this fixed is…&#x201D; Same instruction, no command.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1002"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">Explaining first</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> → acknowledge first. The explanation survives; only its position changes.</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1002"/>
+        </w:numPr>
+        <w:pStyle w:val="Compact"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t xml:space="preserve">Fake agreement</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> → honest partial agreement, or agree to disagree. People in distress detect performance instantly.</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="37" w:name="X621cf48be3754d6b00977084de7fae3d95553b0"/>
+      <w:r>
+        <w:t xml:space="preserve">When it stops being anger — and starts being abuse</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="37"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Anger at the situation is workable; abuse aimed at you is a boundary. Slurs, discriminatory language, personal degradation, and threats are not de-escalation material — name the line once, offer one path back to the conversation, and if it&#x2019;s crossed again, exit and report. The CALMER authors are explicit that the framework does not apply to discriminatory language, and no employer should expect staff to absorb it.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">A boundary script:</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BlockText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>&#x201C;I want to help you with this, and I will — and I need us to do it without that language. If we can do that, I&#x2019;m right here. If not, I&#x2019;m going to step away and my manager will follow up.&#x201D;</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Two duties follow every boundary moment. Document it — the complaint, what was said, what you did, who was told — in an incident report (administrative) or the chart (clinical), per your setting&#x2019;s rules. And debrief: the staff member who took the abuse needs five minutes with a lead, not a shrug and the next patient. Teams that skip the debrief teach their people that absorbing abuse is the job, and those people leave.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="38" w:name="why-scripts-fail-without-practice"/>
+      <w:r>
+        <w:t xml:space="preserve">Why scripts fail without practice</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="38"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Here&#x2019;s the honest limit of an article like this: a script you&#x2019;ve read is not a script you can deliver with your heart pounding and a lobby watching. Under stress, people don&#x2019;t rise to what they&#x2019;ve read — they fall back on what they&#x2019;ve rehearsed.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">So rehearse against resistance, not in your head. Read script #1 aloud and it sounds easy; deliver it to someone who interrupts, escalates, and accuses you of hiding fees, and the gap shows up immediately. That gap is the training. The billing-dispute moment this article opens with exists as a live voice roleplay — &#x201C;Calm an angry patient at the desk,&#x201D; a persona named Frank DeLuca who pushes back exactly the way Tuesday&#x2019;s patient will. You can </w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      <w:hyperlink r:id="rId39">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+          </w:rPr>
+          <w:t xml:space="preserve">practice the angry-patient scenario live</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:t xml:space="preserve"> in a browser and get scored feedback on how you handled it — with AI, not on real patients.</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Ten minutes of that, weekly, on your setting&#x2019;s top three moments, and the scripts stop being words you remember and start being things you say.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="40" w:name="faq"/>
+      <w:r>
+        <w:t xml:space="preserve">FAQ</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="40"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="41" w:name="how-do-you-deal-with-rude-patients"/>
+      <w:r>
+        <w:t xml:space="preserve">How do you deal with rude patients?</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="41"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t>Rudeness without anger gets a lighter touch: stay professional, don&#x2019;t match the tone, and redirect to the task — &#x201C;Let&#x2019;s get this sorted for you.&#x201D; The acknowledge-listen-offer sequence still works when rudeness sharpens into anger. The line to hold is the same one as always: discourtesy is workable, abuse is not.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="42" w:name="why-do-patients-get-so-angry"/>
+      <w:r>
+        <w:t xml:space="preserve">Why do patients get so angry?</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="42"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Patient anger is almost always a second emotion. Underneath sits fear about health or money, pain, grief, embarrassment, a prior bad experience, or the loss of control that comes with being a patient. That&#x2019;s why acknowledgment de-escalates and explanation doesn&#x2019;t — the explanation answers the surface, acknowledgment answers what&#x2019;s underneath.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="43" w:name="should-you-apologize-to-an-angry-patient"/>
+      <w:r>
+        <w:t xml:space="preserve">Should you apologize to an angry patient?</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="43"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t>Express regret about the experience — &#x201C;I&#x2019;m sorry this happened&#x201D; — without assigning or accepting fault, which is a clinical and legal determination. Regret validates; admission speculates. Risk-management guidance consistently supports empathy plus documentation: acknowledge the experience, record the complaint and your response.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="44" w:name="X03daf7643d531db8beab854da2e28d21170f801"/>
+      <w:r>
+        <w:t xml:space="preserve">How do you train staff for angry patient scenarios?</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="44"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Realistic rehearsal with feedback: short role-played scenarios that push back — a peer, a standardized patient, or an AI voice persona — scored against a simple rubric (acknowledged first, no defensiveness, ended with a next step). Ten-minute weekly reps on your setting&#x2019;s most common moments outperform an annual workshop, because conversational skills decay without use.</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:bookmarkStart w:id="45" w:name="X3730b062ac25eb544935f6b1b01180cdc541745"/>
+      <w:r>
+        <w:t xml:space="preserve">The next one is already in the parking lot</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="45"/>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="FirstParagraph"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">Someone is driving toward your building right now with a bill in their glovebox, a refill that&#x2019;s out, or a mother on the third floor. The sequence is the same every time — acknowledge, listen, mirror, offer, commit — and the scripts above are the sequence with words already attached. When you&#x2019;re ready to make those words automatic across your whole team, start with our guide to [INTERNAL-LINK: how to choose a de-escalation training program — article #4, resolve when live].</w:t>
+      </w:r>
+    </w:p>
+    <w:sectPr/>
+  </w:body>
+</w:document>

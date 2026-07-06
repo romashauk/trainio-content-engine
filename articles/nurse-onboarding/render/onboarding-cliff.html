@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+#card{width:1000px;background:#fff;font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;color:#121212;padding:44px 48px 38px;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-600:#056631;--brand-700:#045427;--ink-500:#6b6b6b;--ink-700:#333;--border:#ececec;--amber-50:#fdf6ec;--amber-100:#f6e6c8;--amber-700:#9a6a12}
+#card .eyebrow{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--brand-600);margin-bottom:10px}
+#card .dot{width:8px;height:8px;border-radius:50%;background:var(--brand-600)}
+#card h1{font-size:32px;font-weight:600;letter-spacing:-.02em;line-height:1.12;margin-bottom:22px}
+#card .stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:24px}
+#card .stat{background:var(--amber-50);border:1px solid var(--amber-100);border-radius:14px;padding:18px 18px}
+#card .stat .big{font-size:34px;font-weight:700;letter-spacing:-.02em;color:var(--amber-700);line-height:1}
+#card .stat .lab{font-size:13.5px;color:var(--ink-700);margin-top:8px;line-height:1.35}
+#card .srclab{font-size:11.5px;color:var(--ink-500);margin:-12px 0 22px}
+#card .fixlab{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-700);margin-bottom:11px}
+#card .fixes{display:flex;flex-wrap:wrap;gap:8px}
+#card .fix{font-size:14.5px;font-weight:500;color:var(--ink-700);background:#fafafa;border:1px solid var(--border);border-radius:999px;padding:8px 15px}
+#card .fix.key{background:var(--brand-600);border-color:var(--brand-600);color:#fff;font-weight:600;box-shadow:0 6px 16px rgba(5,102,49,.2)}
+#card .foot{margin-top:24px;padding-top:14px;border-top:1px solid var(--border);font-size:13.5px;color:var(--ink-500);display:flex;justify-content:space-between;align-items:center}
+#card .wm{font-weight:700;color:var(--brand-600)}
+</style></head>
+<body><div id="card">
+  <div class="eyebrow"><span class="dot"></span>Nurse onboarding</div>
+  <h1>The first-90-day cliff</h1>
+  <div class="stats">
+    <div class="stat"><div class="big">22.7%</div><div class="lab">of new RNs leave within their first year</div></div>
+    <div class="stat"><div class="big">29%</div><div class="lab">of all RN departures have under 1 year of service</div></div>
+    <div class="stat"><div class="big">~$61K</div><div class="lab">cost to replace a single staff RN</div></div>
+  </div>
+  <div class="srclab">Source: NSI Nursing Solutions, 2025 National Health Care Retention &amp; RN Staffing Report</div>
+  <div class="fixlab">What gets them past it</div>
+  <div class="fixes">
+    <span class="fix">Structured orientation</span>
+    <span class="fix">A real preceptor</span>
+    <span class="fix">Graduated competencies</span>
+    <span class="fix">30-60-90 check-ins</span>
+    <span class="fix key">Practice the hard conversations</span>
+  </div>
+  <div class="foot"><span>New hires don't quit the clinical work — they quit feeling unprepared.</span><span class="wm">Trainio</span></div>
+</div></body></html>

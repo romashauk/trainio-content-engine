@@ -27,6 +27,7 @@ Purpose: strip the statistical fingerprints of AI writing and put a human pulse 
 3. **Specifics over generics:** "a 14-person B2B team" beats "many businesses"; 37% beats "a significant portion". Pull specifics from `01-research.md`; never fabricate them.
 4. **Asides:** occasional parentheticals and direct address ("yes, even if you hate spreadsheets") — sparingly, where the voice samples support it.
 5. **Voice match:** if `examples/articles/` has samples, the humanized draft should be indistinguishable in rhythm and quirks from them. Re-read one sample before this pass.
+6. **Anti-symmetry:** identical-shaped sections are the strongest surviving AI tell. Scan the article's silhouette — if every H2 runs ~3 paragraphs of ~3 sentences, break it: let one section be a tight 80 words, another carry a long worked example, one open with the quote instead of exposition. Same for H3 runs (six techniques ≠ six identical paragraph shapes). Protected zones (direct answers, definitions) stay surgical; vary everything around them.
 
 ## Pass 3 — The read-aloud test
 

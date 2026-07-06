@@ -1,0 +1,1513 @@
+{
+  "_id": "drafts.nursing-competency-assessment",
+  "_type": "post",
+  "title": "Nursing competency assessment: methods, checklist, evidence",
+  "slug": {
+    "_type": "slug",
+    "current": "nursing-competency-assessment"
+  },
+  "headline": "Nursing competency assessment: methods, checklist, and what surveyors actually pull",
+  "description": "How to build a nursing competency assessment program: match methods to competency types, build a real checklist, and keep evidence surveyors accept.",
+  "funnelStage": "MOFU",
+  "cta": "library",
+  "tags": [
+    "nursing competency assessment",
+    "nursing competency checklist",
+    "donna wright competency model",
+    "nursing competency assessment examples",
+    "clinical competency assessment",
+    "competency validation in nursing",
+    "nursing skills fair"
+  ],
+  "date": "2026-07-02",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy1Pv"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "A surveyor doesn't ask whether your nurses were trained. She pulls a chart, picks a name, and asks you to prove that person can do what the record says they can. An education leader at a community hospital described that exact moment to us: the Joint Commission walks in and says, \"show me all your education on an acute heart attack.\" If your answer is a folder of sign-in sheets, you have a training log — not a competency program. This guide covers how to build a nursing competency assessment program: which competencies to verify each year, which verification methods actually prove skill, what a defensible checklist looks like, how to validate the interpersonal competencies everyone skips, and the documentation that holds up on the spot."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2",
+          "marks": [],
+          "text": "A nursing competency assessment is the structured process of verifying — through observation, demonstration, testing, or other documented evidence — that a nurse can actually perform the specific skills, judgments, and behaviors their role requires. Training builds ability; a competency assessment proves the ability exists."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "ke",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Completed training is not demonstrated competency — the Joint Commission treats them as different things, and surveyors check for the difference."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "Match the verification method to the competency type: written tests can't validate a sterile technique, and observation checklists can't validate clinical judgment."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "Assess fewer competencies with stronger verification — select by risk, incident data, and your facility assessment, not by tradition."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "Interpersonal competencies like de-escalation and family communication need observed, scored evidence; they're the least-validated category in most programs."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kd",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc",
+              "marks": [],
+              "text": "Every verification should produce a retrievable artifact: the competency, the criteria, the method, the assessor, and the date."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "What counts as a competency assessment (and what doesn't)?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ki",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "A competency assessment verifies current ability against defined criteria — someone qualified confirms the nurse can perform the skill, make the judgment, or handle the conversation now, in their actual role. Attendance records, CE certificates, and self-assessments don't qualify on their own, because they document exposure to information rather than demonstrated performance."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kn",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kk",
+          "href": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000002254"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [],
+          "text": "That's not an opinion; it's the regulator's line. "
+        },
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [
+            "kk"
+          ],
+          "text": "The Joint Commission's standards FAQ"
+        },
+        {
+          "_type": "span",
+          "_key": "km",
+          "marks": [],
+          "text": " defines competency as \"a combination of observable and measurable knowledge, skills, abilities and personal attributes\" — education builds theoretical knowledge and training builds technical skill, but competency is all of it working together in performance. A clinical operations lead at a regulated multi-site practice told us her goal plainly: get everyone through their mandatory training \"so we can tick them off as compliant.\" That's an honest description of how most places run it. It's also the gap surveyors are trained to find: a completion record answers \"did they attend,\" not \"can they do it.\""
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "ko",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "kp",
+          "cells": [
+            "Counts as competency evidence",
+            "Doesn't count on its own"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "kq",
+          "cells": [
+            "Observed return demonstration against criteria",
+            "Sign-in sheet from an in-service"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "kr",
+          "cells": [
+            "Scored simulation or roleplay with a rubric",
+            "CE certificate"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "ks",
+          "cells": [
+            "Case-study response evaluated by a qualified assessor",
+            "LMS completion record"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "kt",
+          "cells": [
+            "Audit of actual documentation or daily work",
+            "Self-assessment questionnaire"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "ku",
+          "cells": [
+            "Proctored knowledge test (for knowledge competencies)",
+            "Years of experience"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k14",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kw",
+          "href": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-483/subpart-B/section-483.35"
+        },
+        {
+          "_type": "link",
+          "_key": "kz",
+          "href": "/blog/carf-accreditation"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kv",
+          "marks": [],
+          "text": "The requirement comes at you from more than one direction. For skilled nursing facilities, "
+        },
+        {
+          "_type": "span",
+          "_key": "kx",
+          "marks": [
+            "kw"
+          ],
+          "text": "42 CFR 483.35"
+        },
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": " — surveyed as F-tag 726 — requires sufficient nursing staff with the competencies and skill sets residents' care actually demands, tied to the facility assessment at §483.71 (F838) that you must review at least annually. Behavioral health organizations answer to "
+        },
+        {
+          "_type": "span",
+          "_key": "k10",
+          "marks": [
+            "kz"
+          ],
+          "text": "CARF accreditation"
+        },
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [],
+          "text": " workforce-competency standards, and state boards of nursing add their own layer. One note on vocabulary: competency-based "
+        },
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [
+            "em"
+          ],
+          "text": "education"
+        },
+        {
+          "_type": "span",
+          "_key": "k13",
+          "marks": [],
+          "text": " is a nursing-school curriculum model — different topic, different audience. This article is about verifying working nurses."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k16",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k15",
+          "marks": [],
+          "text": "Which nursing competencies should you assess this year?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k18",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k17",
+          "marks": [],
+          "text": "Select competencies by risk, not tradition. The strongest programs verify a short list drawn from four inputs: what's new or changed, what's high-risk or low-frequency, what your own incident and audit data flags as problem-prone, and what your facility assessment says your population requires. Re-validating everything every year produces exactly the checkbox program surveyors distrust."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k19",
+          "marks": [],
+          "text": "That selection discipline is also the only way the workload survives contact with reality. The education director quoted above runs annual training plans, CPR compliance, and competency records for a 440-person hospital with a team of two. Every competency on the annual list costs assessor hours — so each one should be there because something (data, regulation, or change) put it there, and you should be able to say what."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1c",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1b",
+          "marks": [],
+          "text": "Common nursing competencies assessed annually:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1d",
+          "marks": [],
+          "text": "Medication administration and high-alert medications"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1f",
+          "marks": [],
+          "text": "Infection prevention and control"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1h",
+          "marks": [],
+          "text": "Restraint and seclusion use"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1j",
+          "marks": [],
+          "text": "Fall prevention and mobility"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [],
+          "text": "Code response and BLS/ACLS currency"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1n",
+          "marks": [],
+          "text": "De-escalation and workplace-violence response"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1p",
+          "marks": [],
+          "text": "Wound care and pressure-injury prevention"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1r",
+          "marks": [],
+          "text": "Pain assessment and management"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": "Handoff communication and documentation"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [],
+          "text": "Equipment new to the unit this year"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": "Treat that list as a starting inventory, not a mandate — a memory-care community and an infusion clinic should not have the same annual list, and that difference is what F838's facility assessment is designed to surface."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k20",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [],
+          "text": "The method-match matrix: pick the verification method the competency deserves"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k22",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [],
+          "text": "A signed checklist is one verification method — it is not the program. The most common failure in competency assessment isn't missing paperwork; it's method mismatch: a written test \"verifying\" a hands-on skill, or a skills-day station \"verifying\" judgment that only shows up under pressure. Match the method to what the competency actually is, and the evidence gets more honest while the workload often goes down."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k24",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [],
+          "text": "A director who runs a nurse-aide training program described the mismatch problem to us in one sentence: he needed a way to flag that someone's \"theory skills are great, but you may be lacking in your physical display of skills.\" Written scores said competent. Hands said otherwise. The fix isn't more tests — it's the right kind of evidence per competency type."
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k25",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k26",
+          "cells": [
+            "Competency type",
+            "What it looks like",
+            "Methods that verify it",
+            "Evidence artifact"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k27",
+          "cells": [
+            "Knowledge",
+            "High-alert med rules, policy thresholds, signs of sepsis",
+            "Proctored post-test, case-based quiz, structured discussion",
+            "Scored test with date and passing criteria"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k28",
+          "cells": [
+            "Technical / psychomotor",
+            "Med pass, wound care, catheter insertion, pump setup",
+            "Return demonstration, observed daily work, skills-lab check",
+            "Signed observation checklist with criteria met"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k29",
+          "cells": [
+            "Critical thinking / judgment",
+            "Prioritization, escalation decisions, recognizing decline",
+            "Case study (\"what would you do\"), simulation with decision points, chart audit with rationale review",
+            "Assessor-scored case response or audit note"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2a",
+          "cells": [
+            "Interpersonal / behavioral",
+            "De-escalation, family conversations, handoffs, end-of-life talks",
+            "Observed roleplay or simulation scored against a rubric, standardized-patient exercise",
+            "Scenario transcript or recording plus rubric score"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2c",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": "Two rules make the matrix work in practice. First, every method must name its artifact before anyone schedules anything. If a verification leaves no evidence behind, it didn't happen — not as far as a surveyor is concerned. Second, one competency can use different methods for different people: Donna Wright's competency model argues for offering several valid verification options for the same competency, which respects experienced staff and produces better evidence than forcing everyone through the same station. Tracking who verified what, by which method, is the job competency management software actually exists to do — but the matrix works on a spreadsheet too."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2e",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": "What is the Donna Wright competency assessment model?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": "The Wright model is a competency assessment framework built on three commitments: ownership (staff own their practice and their competencies), empowerment (people choose from multiple valid ways to verify), and accountability (the process lives in an accountability-based culture, not a chase for signatures). Organizations use it to replace blanket annual re-validation with a smaller set of meaningful, risk-selected competencies."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": "In practice, adopting the model changes two habits. Annual lists shrink, and they stop being written top-down: in Wright's approach, the units doing the work identify the competencies that matter — the new, the high-risk, the problem-prone — rather than re-proving everything a nurse does. And verification stops being one-size-fits-all. The model catalogs eleven verification categories — return demonstrations, tests, evidence of daily work, case studies, exemplars, peer review, self-assessment, discussion groups, presentations, mock events, and quality monitors — and its core argument is blunt: a single verification method can never capture all three skill domains (technical, critical thinking, and interpersonal). That's the same logic the method-match matrix above operationalizes."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2j",
+          "marks": [],
+          "text": "One honest caveat: no regulator requires the Wright model, or any named model. The Joint Commission and CMS require defined competencies, qualified assessors, and evidence. Wright — laid out in "
+        },
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [
+            "em"
+          ],
+          "text": "The Ultimate Guide to Competency Assessment in Health Care"
+        },
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [],
+          "text": " — is a well-regarded way to get there. Cite it in your policy if you use it, but don't confuse the framework with the requirement."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2o",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": "The assessment cycle: initial, annual, and event-triggered"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": "Competency assessment is a cycle with three entry points — hire, calendar, and change — feeding one evidence file per nurse. Programs that only have the calendar entry point are the ones that get surprised."
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "imgnca1cycle",
+      "alt": "nursing competency assessment cycle — initial, annual, and event-triggered entry points",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-5f92719a8496acce614b257a286bfdec46902fef-1644x1208-png"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k2s",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [],
+          "text": "Initial competency at hire"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2x",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2u",
+          "href": "/blog/nurse-onboarding"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2t",
+          "marks": [],
+          "text": "Initial competency gets verified during orientation, before independent practice — which skills, verified how, by whom, documented where. A preceptor's global \"she's ready\" doesn't meet the bar; the file needs specific competencies with specific verifications. Orientation is the program; competency verification is the proof it produced. This is where your competency program and your "
+        },
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [
+            "k2u"
+          ],
+          "text": "nurse onboarding program"
+        },
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [],
+          "text": " are the same project wearing two badges."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2z",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [],
+          "text": "Annual competencies — and the skills-fair question"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k31",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k30",
+          "marks": [],
+          "text": "The annual cycle covers the risk-selected list from your facility assessment and incident data. About skills fairs: they're an efficient way to re-check psychomotor skills at stations, and a weak way to run an entire program — a nurse passing a stations circuit in October tells you little about judgment or communication in March. I'd keep the fair for what it does well (hands-on re-checks, equipment changes) and move knowledge, judgment, and interpersonal competencies to methods that fit them. The fair is a format, not a strategy."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k33",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [],
+          "text": "Event-triggered re-verification"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k35",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k34",
+          "marks": [],
+          "text": "Change re-opens competency. New equipment or a new protocol, an incident or near-miss, a nurse returning from extended leave, or a float to a new population — each is a trigger for targeted re-verification of the affected competencies, not a full re-validation. Programs that wire these triggers into practice catch the gaps that annual calendars miss by design."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k37",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k36",
+          "marks": [],
+          "text": "Who can assess competency?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k39",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k38",
+          "marks": [],
+          "text": "Someone qualified in the skill being reviewed — the Joint Commission expects assessors with the educational background, experience, or knowledge relevant to the skill being assessed, and your policy should say how you decide that. Peers can verify peers if they hold the competency and the training to assess it; managers aren't automatically qualified for clinical skills they don't practice. Write the assessor rule down; surveyors ask who verified the verifier."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3b",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [],
+          "text": "The nursing competency checklist that actually works"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3c",
+          "marks": [],
+          "text": "A competency checklist earns its keep when every line is an observable behavior with criteria — not a task name with a tick-box. \"Safe medication administration ✓\" verifies nothing. Five columns do: the competency, the observable criteria for meeting it, the verification method, the assessor and date, and the artifact filed as proof."
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k3e",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k3f",
+          "cells": [
+            "Competency",
+            "Observable criteria (meets =)",
+            "Method",
+            "Assessor / date",
+            "Evidence filed"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3g",
+          "cells": [
+            "High-alert medication administration",
+            "Verbalizes double-check triggers; completes independent double-check unprompted; documents per policy",
+            "Observed med pass + 5-question case quiz",
+            "Unit educator, 03/2026",
+            "Checklist + scored quiz"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3h",
+          "cells": [
+            "Recognizing clinical decline",
+            "Identifies deterioration cues in case scenario; escalates per protocol with correct SBAR",
+            "Case simulation with decision points",
+            "Clinical nurse specialist, 03/2026",
+            "Scored case response"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3i",
+          "cells": [
+            "De-escalation of an agitated family member",
+            "Uses validated de-escalation behaviors per rubric; maintains safety positioning; documents the encounter",
+            "Scored voice roleplay scenario",
+            "Educator via rubric review, 04/2026",
+            "Transcript + rubric score"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [],
+          "text": "Three rows, three different methods — that's the matrix doing its job on paper. Two build notes: write criteria as behaviors an assessor can see or hear (if two assessors could score it differently, the criterion is too vague), and keep a per-setting variant rather than one master list — a senior-living community, a home-health agency, and a hospice team verify different realities. Paper versus digital matters less than people argue; what matters is whether you can retrieve any nurse's record in minutes."
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "imgnca2checklist",
+      "alt": "nursing competency checklist template with observable criteria, method, assessor, and evidence columns",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-2fac1eeb2f5f26b14c7b4c056c02cb4583ee7872-1644x1110-png"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k3m",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3l",
+          "marks": [],
+          "text": "How do you validate communication and soft-skill competencies?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3n",
+          "marks": [],
+          "text": "Validate interpersonal competencies the same way you'd validate a sterile technique: observe the behavior under realistic conditions, score it against criteria, and file the evidence. Structured scenarios — simulation, standardized patients, voice roleplay — turn \"we assume she's fine with families\" into observable, repeatable proof. Assumption isn't evidence. And this is the category where nearly every program runs on assumption."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3t",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3q",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11444259/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3p",
+          "marks": [],
+          "text": "The research says educators know it, too. According to "
+        },
+        {
+          "_type": "span",
+          "_key": "k3r",
+          "marks": [
+            "k3q"
+          ],
+          "text": "a 2024 study in Nursing Open"
+        },
+        {
+          "_type": "span",
+          "_key": "k3s",
+          "marks": [],
+          "text": ", clinical nurse educators rated soft-skill competencies — five competency areas and 20 subcompetencies, from communication and conflict resolution to patient advocacy — as critical to evaluate in practicing nurses. Yet in most facilities these competencies appear on exactly zero checklists, because daily-work observation can't reliably catch them. You see the charting, not the hard conversation that happened behind a closed door. And the nurse who aces the workbook may still freeze when a daughter is shouting — theory skills great, live performance unknown."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3y",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3v",
+          "href": "/blog/de-escalation-training-healthcare-workers"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3u",
+          "marks": [],
+          "text": "So build the observation deliberately. A defensible interpersonal verification has four parts: a realistic scenario, behavioral criteria written in advance, a performance the assessor can actually watch or hear, and a filed artifact — recording or transcript plus the scored rubric. "
+        },
+        {
+          "_type": "span",
+          "_key": "k3w",
+          "marks": [
+            "k3v"
+          ],
+          "text": "De-escalation training"
+        },
+        {
+          "_type": "span",
+          "_key": "k3x",
+          "marks": [],
+          "text": " is the clearest example of why this matters: it's a competency that only shows up under pressure, which is exactly when nobody's watching. If a competency lives in a conversation, its evidence must be a conversation — observed, scored, and on file."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k43",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k40",
+          "href": "/blog/best-ai-roleplay-training-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3z",
+          "marks": [],
+          "text": "This is the problem AI roleplay was built for. Staff rehearse the agitated-family conversation out loud with a voice persona that reacts to how they handle it — with AI, not on real patients — and every session ends with a transcript and a rubric score against your criteria. That's the matrix's interpersonal row producing its own evidence: observable, repeatable, and filed the moment practice ends. Trainio's library has 1,000+ scenarios across care settings for exactly this kind of verification; if you're evaluating options, our guide to "
+        },
+        {
+          "_type": "span",
+          "_key": "k41",
+          "marks": [
+            "k40"
+          ],
+          "text": "AI roleplay training platforms"
+        },
+        {
+          "_type": "span",
+          "_key": "k42",
+          "marks": [],
+          "text": " compares the field honestly."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k45",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k44",
+          "marks": [],
+          "text": "Documentation that survives a surveyor"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k47",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k46",
+          "marks": [],
+          "text": "Return to the surveyor's question — \"show me all your education on an acute heart attack\" — and notice what it's really asking for: retrieval, on the spot, of one nurse's competency evidence. Surveyors don't grade binders on weight. They pick a person and a skill, pull the record, and cross-check it against what they observe on the unit and what staff say in interviews. Your documentation passes or fails as a system."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k49",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k48",
+          "marks": [],
+          "text": "A per-nurse evidence file that passes has five things:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4a",
+          "marks": [],
+          "text": "Current license and certifications, with expiry dates tracked."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k4d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4c",
+          "marks": [],
+          "text": "The initial competency record from orientation — which skills, verified how, by whom."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k4f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4e",
+          "marks": [],
+          "text": "Current-cycle verifications, each with criteria, method, assessor qualification, and date."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k4h",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4g",
+          "marks": [],
+          "text": "Any event-triggered re-verifications tied to incidents, equipment, or role changes."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k4j",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4i",
+          "marks": [],
+          "text": "The remediation trail, if there is one — gap found, action taken, re-verified."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k4o",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k4l",
+          "href": "/blog/joint-commission-survey-readiness"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4k",
+          "marks": [],
+          "text": "The bar is retrievability in minutes, not the storage format — a clean binder beats a bloated LMS export nobody can filter. The quiet advantage of scenario-based verification is that it documents itself: date, method, criteria, score, and transcript exist the moment the session ends, instead of being reconstructed the week before a survey. If a survey window is approaching, our "
+        },
+        {
+          "_type": "span",
+          "_key": "k4m",
+          "marks": [
+            "k4l"
+          ],
+          "text": "Joint Commission survey readiness"
+        },
+        {
+          "_type": "span",
+          "_key": "k4n",
+          "marks": [],
+          "text": " guide covers the tracer process this file will be tested against."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4q",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4p",
+          "marks": [],
+          "text": "When someone doesn't pass: remediation without theater"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4r",
+          "marks": [],
+          "text": "A failed verification is the program working. The response should be structured, boring, and documented:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4t",
+          "marks": [],
+          "text": "1. Name the gap specifically — which criterion, in which competency, under which conditions."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4v",
+          "marks": [],
+          "text": "2. Re-educate against that gap only — targeted practice or coaching, not a repeat of the full course."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4x",
+          "marks": [],
+          "text": "3. Re-verify with a different or stronger method than the one that failed."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k50",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4z",
+          "marks": [],
+          "text": "4. Restrict scope until re-verification if the competency is safety-critical, and write down the decision."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k52",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k51",
+          "marks": [],
+          "text": "One cultural rule holds the whole thing together: never punish disclosure. A nurse who says \"I haven't placed one of these in two years\" is handing you a risk report for free. Programs that treat honesty as a performance problem teach staff to hide gaps — which is how competency files end up perfect while units end up dangerous."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k58",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k57",
+          "marks": [],
+          "text": "Prove it, don't file it"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k59",
+          "marks": [],
+          "text": "Competency assessment done right is a small list of risk-chosen competencies, each verified by a method that matches what it is, each leaving an artifact you can pull in minutes. That's the whole program. The hardest rows on the matrix — the conversations — are the ones your staff will face this week, and the ones a surveyor will ask about."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5f",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k5c",
+          "href": "/solutions/senior-living"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k5b",
+          "marks": [],
+          "text": "Senior-living and long-term-care teams carry the sharpest version of this burden — F726, F838, and annual competencies on a lean education staff. See how "
+        },
+        {
+          "_type": "span",
+          "_key": "k5d",
+          "marks": [
+            "k5c"
+          ],
+          "text": "senior-living communities build the competency evidence layer"
+        },
+        {
+          "_type": "span",
+          "_key": "k5e",
+          "marks": [],
+          "text": ": practice, scoring, and records in one place."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k53",
+      "q": "What are the 5 levels of nursing competence?",
+      "a": "The five levels come from Patricia Benner's novice-to-expert model: novice, advanced beginner, competent, proficient, and expert. A nurse moves through them with experience in a specific setting — an expert ICU nurse can be an advanced beginner in home health. Competency assessments verify safe performance at a defined level; they don't expect expert-level practice from everyone."
+    },
+    {
+      "_type": "faq",
+      "_key": "k54",
+      "q": "What are the 6 C's of nursing competence?",
+      "a": "The 6 C's — care, compassion, competence, communication, courage, and commitment — come from NHS England's Compassion in Practice strategy. They describe professional values rather than assessable skills, so they're best used to shape culture and job expectations, while your competency assessment program verifies the specific observable skills underneath them."
+    },
+    {
+      "_type": "faq",
+      "_key": "k55",
+      "q": "How often should nursing competencies be assessed?",
+      "a": "At three points: initially during orientation before independent practice, on your defined cycle (most organizations run annual competencies on a risk-selected list), and whenever change triggers it — new equipment, a new protocol, an incident, or return from extended leave. The Joint Commission notes that assessment timeframes vary with skill level and task complexity — there's no single universal interval, so define your cadence in policy and follow it."
+    },
+    {
+      "_type": "faq",
+      "_key": "k56",
+      "q": "Who can perform a nursing competency assessment?",
+      "a": "Someone with the education, experience, or knowledge relevant to the specific skill being reviewed — a qualified assessor, per Joint Commission expectations. That can be an educator, a clinical nurse specialist, or a trained peer who holds the competency themselves. Define assessor qualifications in policy, because surveyors ask who verified the verifier."
+    }
+  ],
+  "cover": {
+    "_type": "image",
+    "alt": "A nurse educator with a competency checklist observing a nurse complete a skills return demonstration",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-a482ac45d8f67c33816359a719bbb4e04d824d79-2752x1536-jpg"
+    }
+  },
+  "thumbnail": {
+    "_type": "image",
+    "alt": "Nurse educator verifying a nursing competency with a checklist during a skills demonstration",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-3035c6b4dabbb91801f9fe34212a443724c3822e-1024x1024-jpg"
+    }
+  },
+  "howto": {
+    "name": "What to do when a nurse does not pass a competency assessment",
+    "steps": [
+      "Name the gap specifically — which criterion, in which competency, under which conditions.",
+      "Re-educate against that gap only — targeted practice or coaching, not a repeat of the full course.",
+      "Re-verify with a different or stronger method than the one that failed.",
+      "Restrict scope until re-verification if the competency is safety-critical, and document the decision."
+    ]
+  }
+}

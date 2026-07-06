@@ -1,0 +1,102 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#crx{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-500:#14804a;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;
+  --amber-50:#fdf6ec;--amber-100:#f6e6c8;--amber-700:#9a6a12;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:720px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#crx *{box-sizing:border-box}
+#crx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:crxIn .5s ease both}
+@keyframes crxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#crx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}
+#crx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}
+#crx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:crxPulse 2.6s infinite}
+@keyframes crxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#crx .count{font-size:.8125rem;color:var(--ink-500)}
+#crx .zone{padding:20px 24px 6px}
+#crx .chips{display:flex;flex-wrap:wrap;gap:8px}
+#crx .chip{font-family:inherit;font-size:.9375rem;font-weight:500;color:var(--ink-900);background:var(--surface);border:1px solid var(--border-strong);border-radius:999px;padding:8px 16px;cursor:pointer;transition:color .15s,background .15s,border-color .15s,box-shadow .15s,transform .15s}
+#crx .chip:hover{border-color:var(--brand-600);color:var(--brand-600);background:var(--brand-50);transform:translateY(-1px)}
+#crx .chip:focus-visible{outline:2px solid var(--brand-600);outline-offset:2px}
+#crx .chip.active{background:var(--brand-600);border-color:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.24)}
+#crx .dwrap{padding:6px 24px 24px}
+#crx .detail{position:relative;overflow:hidden;background:var(--subtle);border:1px solid var(--border);border-radius:var(--r-lg);padding:22px 24px;transition:opacity .22s ease,transform .22s ease}
+#crx .detail.swap{opacity:0;transform:translateY(6px)}
+#crx .axes{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}
+#crx .dname{font-size:1.5rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;color:var(--ink-900);margin:0 0 9px}
+#crx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 16px;max-width:58ch}
+#crx .rows{display:flex;flex-direction:column;gap:9px;margin-bottom:14px}
+#crx .row{border-radius:var(--r-md);padding:11px 14px}
+#crx .row .role{font-size:.6875rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;display:block;margin-bottom:3px}
+#crx .row .say{font-size:.9375rem;line-height:1.45}
+#crx .when{background:var(--brand-50);border:1px solid var(--brand-100)}
+#crx .when .role{color:var(--brand-600)}#crx .when .say{color:var(--brand-800)}
+#crx .risk{background:var(--amber-50);border:1px solid var(--amber-100)}
+#crx .risk .role{color:var(--amber-700)}#crx .risk .say{color:#5f4406}
+#crx .eg{font-size:.9375rem;line-height:1.5;color:var(--ink-500);border-left:3px solid var(--brand-200);padding:2px 0 2px 13px}
+#crx .eg b{color:var(--ink-700);font-weight:600}
+#crx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media(max-width:520px){#crx .dname{font-size:1.3rem}#crx .head,#crx .zone,#crx .dwrap{padding-left:16px;padding-right:16px}}
+</style>
+<div id="crx">
+<h2 class="sr">Interactive explorer of the five conflict resolution styles. Select a style to see what it is, when to use it in healthcare, the risk, and an example.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>Interactive · the five styles</span><span class="count">Tap a style</span></div>
+  <div class="zone"><div class="chips" id="crx-chips"></div></div>
+  <div class="dwrap"><div class="detail" id="crx-detail"></div></div>
+</div></div>
+<script>
+(function(){
+  var S=[
+    {n:'Avoiding',axes:'Unassertive · Uncooperative',
+      w:'Step back from the conflict instead of engaging it right now.',
+      when:'The issue is genuinely trivial, or emotions are too hot to talk productively yet.',
+      risk:'Real problems fester — "we’ll deal with it later" quietly becomes never.',
+      eg:'Let’s both cool down and pick this up after the shift.'},
+    {n:'Accommodating',axes:'Unassertive · Cooperative',
+      w:'Set your own position aside and give the other side what they want.',
+      when:'You’re wrong, the issue matters far more to them, or the relationship is worth more than this point.',
+      risk:'Resentment builds, and the same issue comes back next week.',
+      eg:'You take the admission — I’ll cover your rounds this once.'},
+    {n:'Competing',axes:'Assertive · Uncooperative',
+      w:'Push your position firmly and fast, even over objection.',
+      when:'A genuine patient-safety emergency or a clear ethical line, where there’s no time to debate.',
+      risk:'Used as a default it damages trust quickly and shuts the team down.',
+      eg:'Stop — that dose is unsafe. We are not giving it until we confirm the order.'},
+    {n:'Compromising',axes:'Moderate on both',
+      w:'Each side gives something up to reach a fast, workable middle.',
+      when:'Stakes are roughly equal, the relationship is fine, and you’re out of time.',
+      risk:'Nobody is fully satisfied, and it can paper over the real issue.',
+      eg:'I’ll take the two new admits if you handle the discharges.'},
+    {n:'Collaborating',axes:'Assertive · Cooperative',
+      w:'Work together until you reach a solution that actually meets both sides’ needs.',
+      when:'High stakes, an ongoing relationship, or care-planning decisions worth the time.',
+      risk:'It’s slow — overkill for small, one-off disagreements.',
+      eg:'Let’s map what each of us needs for a safe handoff and build a checklist together.'}
+  ];
+  var root=document.getElementById('crx'); if(!root) return;
+  var chipsEl=root.querySelector('#crx-chips'), detail=root.querySelector('#crx-detail');
+  var html=''; S.forEach(function(s,i){html+='<button class="chip" data-i="'+i+'" aria-pressed="false">'+s.n+'</button>';});
+  chipsEl.innerHTML=html;
+  var chips=Array.prototype.slice.call(root.querySelectorAll('.chip'));
+  function paint(i){
+    var s=S[i];
+    detail.innerHTML='<span class="axes">'+s.axes+'</span>'+
+      '<h3 class="dname">'+s.n+'</h3>'+
+      '<p class="dwhat">'+s.w+'</p>'+
+      '<div class="rows">'+
+        '<div class="row when"><span class="role">Best used when</span><span class="say">'+s.when+'</span></div>'+
+        '<div class="row risk"><span class="role">The risk</span><span class="say">'+s.risk+'</span></div>'+
+      '</div>'+
+      '<p class="eg"><b>Sounds like:</b> “'+s.eg+'”</p>';
+  }
+  function show(i,animate){
+    chips.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},130);}
+    else paint(i);
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

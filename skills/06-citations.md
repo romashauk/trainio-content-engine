@@ -14,7 +14,7 @@
 
 1. **Internal:** resolve every `[LINK: …]` marker from the draft using the 02 link plan. Apply anchor rules (descriptive, varied, partial-match; never "click here") and placement rules (point of need, first internal link in first 25%, one mention per target) from `engine/linking.md`. If targets are placeholders (no brand assets yet), keep `[INTERNAL-LINK: topic — direction]` markers — max 5.
 2. **External:** fetch every external link; confirm it loads AND says what we claim. Replace or cut failures.
-3. **Funnel compliance:** count internal directions and external links against the confirmed stage's rules in `engine/funnel.md` (TOFU 4–10 external, MOFU 3–6, BOFU 1–3; direction limits likewise). Over/under → add or cut, don't rationalize.
+3. **Funnel compliance (governing spec — `brand/guidelines/linking_strategy_guidelines.md`):** **2–4 external links, all stages**, DR-50+ only; internal caps TOFU 4–5 / MOFU 5–7 / BOFU 4–6; **TOFU never links /demo, /pricing, signup, or trial pages** (body links included, not just CTAs); no competitor/SaaS links except the BOFU competitor-homepage exception. Count and fix — over/under → add or cut, don't rationalize.
 
 ## Part C — Audit trail
 

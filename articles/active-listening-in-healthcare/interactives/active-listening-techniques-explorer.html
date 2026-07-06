@@ -1,0 +1,69 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#alx{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#alx *{box-sizing:border-box}
+#alx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:alxIn .5s ease both}
+@keyframes alxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#alx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}
+#alx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}
+#alx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:alxPulse 2.6s infinite}
+@keyframes alxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#alx .count{font-size:.8125rem;color:var(--ink-500)}
+#alx .body{display:grid;grid-template-columns:240px 1fr;gap:0}
+#alx .steps{border-right:1px solid var(--border);padding:10px}
+#alx .step{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font-family:inherit;font-size:.8125rem;font-weight:500;color:var(--ink-700);background:transparent;border:0;border-radius:var(--r-md);padding:9px 10px;cursor:pointer;transition:background .15s,color .15s}
+#alx .step:hover{background:var(--brand-50);color:var(--brand-700)}
+#alx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}
+#alx .step.active{background:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.2)}
+#alx .step .n{flex:none;width:23px;height:23px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+#alx .step.active .n{background:rgba(255,255,255,.2);color:#fff}
+#alx .step .lbl{line-height:1.25}
+#alx .detail{padding:22px 24px;animation:alxIn .4s ease both}
+#alx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}
+#alx .phase{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}
+#alx .dname{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}
+#alx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}
+#alx .note{font-size:.9375rem;line-height:1.55;color:var(--ink-700);background:var(--subtle);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}
+#alx .note b{color:var(--brand-700);font-weight:600}
+#alx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media(max-width:560px){#alx .body{grid-template-columns:1fr}#alx .steps{border-right:0;border-bottom:1px solid var(--border)}}
+</style>
+<div id="alx">
+<h2 class="sr">Interactive explorer of active listening techniques. Select a technique to see what it looks like at the bedside.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>Active listening · the techniques</span><span class="count">6 techniques</span></div>
+  <div class="body">
+    <div class="steps" id="alx-steps"></div>
+    <div class="detail" id="alx-detail"></div>
+  </div>
+</div></div>
+<script>
+(function(){
+  var S=[
+    {n:'Give full attention (SOLER)',p:'Presence',w:'Sit squarely facing the patient, keep an open posture, lean slightly in, hold natural eye contact, and relax — Egan\'s SOLER. In a hospital, add one move: put the screen down.',ex:'You pull up a chair and set the computer aside, facing the patient instead of charting while they talk.'},
+    {n:'Reflect and paraphrase',p:'Understand',w:'Say back what you heard in your own words. It proves you were listening and lets the patient correct you if you got it wrong.',ex:'"It sounds like the pain is worse at night — is that right?"'},
+    {n:'Ask open-ended questions',p:'Explore',w:'Trade yes/no questions for ones that open the conversation and surface detail you wouldn\'t have known to ask for.',ex:'"Tell me what the pain feels like and when it started" — instead of "Are you in pain?"'},
+    {n:'Don\'t interrupt (80/20 rule)',p:'Restraint',w:'Aim to listen about 80% of the time and talk 20%. Let the patient finish, and tolerate a few seconds of silence afterward.',ex:'You hold back from jumping in, and the patient finally mentions the symptom they were building up to.'},
+    {n:'Read nonverbal cues',p:'Observe',w:'Much of what a patient communicates isn\'t in the words. Watch tone, facial expression, and body language — and gently name what you notice.',ex:'"You seem a little anxious about going home — what\'s on your mind?"'},
+    {n:'Summarize and confirm',p:'Confirm',w:'Recap what you heard and what happens next, then check it landed. It\'s the listening version of teach-back.',ex:'"So we\'ll start the medication tonight and review it tomorrow — does that match your understanding?"'}
+  ];
+  var root=document.getElementById('alx'); if(!root) return;
+  var stepsEl=root.querySelector('#alx-steps'), detail=root.querySelector('#alx-detail');
+  var html=''; S.forEach(function(s,i){html+='<button class="step" data-i="'+i+'" aria-pressed="false"><span class="n">'+(i+1)+'</span><span class="lbl">'+s.n+'</span></button>';});
+  stepsEl.innerHTML=html;
+  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));
+  function paint(i){var s=S[i];
+    detail.innerHTML='<span class="phase">'+s.p+'</span><h3 class="dname">'+s.n+'</h3><p class="dwhat">'+s.w+'</p><p class="note"><b>At the bedside:</b> '+s.ex+'</p>';}
+  function show(i,animate){
+    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}
+    else paint(i);
+  }
+  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

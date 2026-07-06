@@ -1,0 +1,1569 @@
+{
+  "_id": "drafts.conflict-resolution-in-healthcare",
+  "_type": "post",
+  "title": "Conflict Resolution in Healthcare: Styles, Steps & Scripts",
+  "slug": {
+    "_type": "slug",
+    "current": "conflict-resolution-in-healthcare"
+  },
+  "headline": "Conflict Resolution in Healthcare: Types, Strategies, and Scripts That Work",
+  "description": "Conflict on care teams hurts patients and retention. Learn the types, the five conflict-resolution styles, a six-step process, and scripts that work.",
+  "funnelStage": "TOFU",
+  "cta": "library",
+  "tags": [
+    "conflict resolution in healthcare",
+    "conflict management in healthcare",
+    "conflict resolution in nursing",
+    "types of conflict in healthcare",
+    "conflict resolution strategies in healthcare",
+    "conflict management in nursing"
+  ],
+  "date": "2026-06-30",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "Two nurses stop speaking after an argument over a missed handoff, and the next shift inherits the gap. A physician overrules a nurse's concern, she backs off to keep the peace, and a medication question goes unasked. Most conflict in healthcare never looks dramatic. It looks like a stalled decision, a quiet resignation, or a complaint that began as a hallway disagreement — and left alone, it reaches the patient. This guide covers what conflict resolution in healthcare actually involves: the types and sources, the five styles every team uses, a six-step process, and word-for-word scripts for the conversations that go sideways most often."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kc",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "Conflict on care teams is normal and mostly structural — communication gaps, unclear roles, and resource pressure, not bad personalities."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Left unmanaged, it costs patient safety, retention, and the patient experience. The damage rarely stays between the two people involved."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "There are five conflict-resolution styles (the Thomas-Kilmann model). Collaboration isn't always right; you match the style to the moment."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "A repeatable six-step process plus a few rehearsed scripts handles the large majority of healthcare conflicts."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "Knowing the styles isn't the same as doing them under pressure. The skill is built by practice, not by reading."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ke",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "What is conflict resolution in healthcare?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "Conflict resolution in healthcare is the process care teams use to work through disagreements — between staff, or between staff and patients or families — so they reach a workable outcome without harming patient care, safety, or working relationships. It's a skill, not a personality trait, and it can be taught."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ki",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "The word \"conflict\" sounds bigger than the reality. Most of it is ordinary: a disagreement about a care plan, a clash over workload or scheduling, a tense moment with an upset family member. What makes it different in healthcare is the stakes. A disagreement that would be trivial in an office can change what happens to a patient. Resolution doesn't mean winning, and it doesn't mean smoothing everything over until it disappears. It means getting to a decision both sides can work with, fast enough that care doesn't suffer."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kk",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [],
+          "text": "Why does conflict resolution matter in healthcare?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "km",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": "Unresolved conflict doesn't stay interpersonal. It shows up in the chart."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ku",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ko",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/35188927/"
+        },
+        {
+          "_type": "link",
+          "_key": "kr",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11676306/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": "Start with patient safety. Communication failures sit behind a large share of preventable harm — according to a "
+        },
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [
+            "ko"
+          ],
+          "text": "2022 analysis of malpractice claims in the *Journal of Patient Safety*"
+        },
+        {
+          "_type": "span",
+          "_key": "kq",
+          "marks": [],
+          "text": ", communication failures were identified in 49% of cases, and 40% of those involved a failed handoff (CRICO Strategies data, 2001–2011). Conflict is one of the things that breaks communication down: when two clinicians aren't speaking, or a nurse won't challenge a decision she doubts, the information that keeps a patient safe stops moving. Unmanaged conflict also reduces team performance and drives absenteeism, burnout, and turnover, according to a "
+        },
+        {
+          "_type": "span",
+          "_key": "ks",
+          "marks": [
+            "kr"
+          ],
+          "text": "2024 review in *Nursing Reports*"
+        },
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [],
+          "text": ". In a field already short on staff, losing a good nurse to a workplace nobody bothered to fix is the most expensive outcome of all."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kz",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kw",
+          "href": "/blog/communication-in-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kv",
+          "marks": [],
+          "text": "There's a patient-experience cost too. Families read tension on a unit instantly, and a team visibly at odds erodes the trust that survey scores and reputations are built on. None of this is about harmony for its own sake. It's that the alternative gets paid for in errors, resignations, and lost confidence. For the bigger picture, see our hub guide on "
+        },
+        {
+          "_type": "span",
+          "_key": "kx",
+          "marks": [
+            "kw"
+          ],
+          "text": "how communication breaks down on care teams"
+        },
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k11",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k10",
+          "marks": [],
+          "text": "What are the common types and sources of conflict in healthcare?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": "Healthcare conflict falls into a few recognizable types and comes from a short list of predictable sources. Naming them is the first step, because the fix for a role dispute is nothing like the fix for a values clash."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k15",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [],
+          "text": "Types of conflict"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k18",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k16",
+          "marks": [
+            "strong"
+          ],
+          "text": "Staff-to-staff (interpersonal):"
+        },
+        {
+          "_type": "span",
+          "_key": "k17",
+          "marks": [],
+          "text": " two people — nurse and nurse, aide and charge nurse — clashing over workload, communication style, or a specific incident."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k19",
+          "marks": [
+            "strong"
+          ],
+          "text": "Interdisciplinary (intergroup):"
+        },
+        {
+          "_type": "span",
+          "_key": "k1a",
+          "marks": [],
+          "text": " disagreements across roles or units — nurse and physician over a treatment plan, the floor and administration over staffing, day shift and night shift over handoffs."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1c",
+          "marks": [
+            "strong"
+          ],
+          "text": "Staff-to-patient or family:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1d",
+          "marks": [],
+          "text": " an upset patient disputing a bill or a wait, or a family that disagrees with a care decision."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1f",
+          "marks": [],
+          "text": "A useful distinction sits underneath those. Some conflict is about the "
+        },
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [
+            "strong"
+          ],
+          "text": "task"
+        },
+        {
+          "_type": "span",
+          "_key": "k1h",
+          "marks": [],
+          "text": " (what's the right call for this patient?), some is about the "
+        },
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [
+            "strong"
+          ],
+          "text": "process"
+        },
+        {
+          "_type": "span",
+          "_key": "k1j",
+          "marks": [],
+          "text": " (who does what, and when?), and some is "
+        },
+        {
+          "_type": "span",
+          "_key": "k1k",
+          "marks": [
+            "strong"
+          ],
+          "text": "relational"
+        },
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [],
+          "text": " (history and personality). Task and process conflict, handled openly, can actually improve care. Relational conflict rarely does."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1o",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1n",
+          "marks": [],
+          "text": "Where healthcare conflict comes from"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1r",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1p",
+          "marks": [
+            "strong"
+          ],
+          "text": "Communication breakdowns"
+        },
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [],
+          "text": " — the most common source: missed handoffs, assumptions, tone read the wrong way."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [
+            "strong"
+          ],
+          "text": "Role and scope-of-practice ambiguity"
+        },
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": " — overlapping duties and unclear ownership."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1x",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [
+            "strong"
+          ],
+          "text": "Resource and staffing pressure"
+        },
+        {
+          "_type": "span",
+          "_key": "k1w",
+          "marks": [],
+          "text": " — too few people, too little time, contested equipment or beds."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k20",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1y",
+          "marks": [
+            "strong"
+          ],
+          "text": "Competing priorities and values"
+        },
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [],
+          "text": " — especially ethical conflict around end-of-life care, autonomy, and resource allocation."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k23",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [
+            "strong"
+          ],
+          "text": "Hierarchy and power gradients"
+        },
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [],
+          "text": " — the steep authority distance in medicine that makes junior staff hesitate to speak up."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k25",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k24",
+          "marks": [],
+          "text": "The five conflict resolution styles (and when to use each)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2a",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k27",
+          "href": "https://kilmanndiagnostics.com/overview-thomas-kilmann-conflict-mode-instrument-tki/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [],
+          "text": "The most widely used framework for handling conflict is the "
+        },
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [
+            "k27"
+          ],
+          "text": "Thomas-Kilmann model"
+        },
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [],
+          "text": ", developed by Kenneth Thomas and Ralph Kilmann in 1974, which describes five styles that vary on two axes: how assertive you are about your own needs, and how cooperative you are about the other person's. No single style is \"best.\" Skilled people switch styles based on the stakes, the relationship, and how much time they have."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": "One caveat for healthcare specifically. Research on nurses finds that accommodating and avoiding are the most common defaults, according to that 2024 "
+        },
+        {
+          "_type": "span",
+          "_key": "k2c",
+          "marks": [
+            "em"
+          ],
+          "text": "Nursing Reports"
+        },
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": " review. Those keep the peace on a busy shift, but used reflexively they let the same problems come back next week. The growth edge for most teams is using collaboration on purpose, when it counts."
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k2f",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k2g",
+          "cells": [
+            "Style",
+            "What it is",
+            "Best used in healthcare when…",
+            "The risk"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2h",
+          "cells": [
+            "Avoiding",
+            "Sidestep the conflict, for now",
+            "The issue is trivial, or emotions are too hot to talk yet",
+            "Real problems fester; \"later\" becomes never"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2i",
+          "cells": [
+            "Accommodating",
+            "Give the other side what they want",
+            "You're wrong, or the relationship matters more than this point",
+            "Resentment builds; the same issue recurs"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2j",
+          "cells": [
+            "Competing",
+            "Push your position hard",
+            "A genuine patient-safety emergency or an ethical line — no time to debate",
+            "Damages trust fast if used as a default"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2k",
+          "cells": [
+            "Compromising",
+            "Each side gives something up",
+            "Stakes are roughly equal and you're out of time",
+            "Nobody's fully satisfied; can paper over the real issue"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k2l",
+          "cells": [
+            "Collaborating",
+            "Work to a solution that meets both needs",
+            "High stakes, an ongoing relationship, care-planning decisions",
+            "Slow; overkill for small stuff"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k2m",
+      "mode": "inline",
+      "title": "Conflict resolution styles explorer",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#crx{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-500:#14804a;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;\n  --amber-50:#fdf6ec;--amber-100:#f6e6c8;--amber-700:#9a6a12;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:720px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#crx *{box-sizing:border-box}\n#crx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:crxIn .5s ease both}\n@keyframes crxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#crx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}\n#crx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}\n#crx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:crxPulse 2.6s infinite}\n@keyframes crxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#crx .count{font-size:.8125rem;color:var(--ink-500)}\n#crx .zone{padding:20px 24px 6px}\n#crx .chips{display:flex;flex-wrap:wrap;gap:8px}\n#crx .chip{font-family:inherit;font-size:.9375rem;font-weight:500;color:var(--ink-900);background:var(--surface);border:1px solid var(--border-strong);border-radius:999px;padding:8px 16px;cursor:pointer;transition:color .15s,background .15s,border-color .15s,box-shadow .15s,transform .15s}\n#crx .chip:hover{border-color:var(--brand-600);color:var(--brand-600);background:var(--brand-50);transform:translateY(-1px)}\n#crx .chip:focus-visible{outline:2px solid var(--brand-600);outline-offset:2px}\n#crx .chip.active{background:var(--brand-600);border-color:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.24)}\n#crx .dwrap{padding:6px 24px 24px}\n#crx .detail{position:relative;overflow:hidden;background:var(--subtle);border:1px solid var(--border);border-radius:var(--r-lg);padding:22px 24px;transition:opacity .22s ease,transform .22s ease}\n#crx .detail.swap{opacity:0;transform:translateY(6px)}\n#crx .axes{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#crx .dname{font-size:1.5rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;color:var(--ink-900);margin:0 0 9px}\n#crx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 16px;max-width:58ch}\n#crx .rows{display:flex;flex-direction:column;gap:9px;margin-bottom:14px}\n#crx .row{border-radius:var(--r-md);padding:11px 14px}\n#crx .row .role{font-size:.6875rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;display:block;margin-bottom:3px}\n#crx .row .say{font-size:.9375rem;line-height:1.45}\n#crx .when{background:var(--brand-50);border:1px solid var(--brand-100)}\n#crx .when .role{color:var(--brand-600)}#crx .when .say{color:var(--brand-800)}\n#crx .risk{background:var(--amber-50);border:1px solid var(--amber-100)}\n#crx .risk .role{color:var(--amber-700)}#crx .risk .say{color:#5f4406}\n#crx .eg{font-size:.9375rem;line-height:1.5;color:var(--ink-500);border-left:3px solid var(--brand-200);padding:2px 0 2px 13px}\n#crx .eg b{color:var(--ink-700);font-weight:600}\n#crx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}\n@media(max-width:520px){#crx .dname{font-size:1.3rem}#crx .head,#crx .zone,#crx .dwrap{padding-left:16px;padding-right:16px}}\n</style>\n<div id=\"crx\">\n<h2 class=\"sr\">Interactive explorer of the five conflict resolution styles. Select a style to see what it is, when to use it in healthcare, the risk, and an example.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Interactive · the five styles</span><span class=\"count\">Tap a style</span></div>\n  <div class=\"zone\"><div class=\"chips\" id=\"crx-chips\"></div></div>\n  <div class=\"dwrap\"><div class=\"detail\" id=\"crx-detail\"></div></div>\n</div></div>\n<script>\n(function(){\n  var S=[\n    {n:'Avoiding',axes:'Unassertive · Uncooperative',\n      w:'Step back from the conflict instead of engaging it right now.',\n      when:'The issue is genuinely trivial, or emotions are too hot to talk productively yet.',\n      risk:'Real problems fester — \"we’ll deal with it later\" quietly becomes never.',\n      eg:'Let’s both cool down and pick this up after the shift.'},\n    {n:'Accommodating',axes:'Unassertive · Cooperative',\n      w:'Set your own position aside and give the other side what they want.',\n      when:'You’re wrong, the issue matters far more to them, or the relationship is worth more than this point.',\n      risk:'Resentment builds, and the same issue comes back next week.',\n      eg:'You take the admission — I’ll cover your rounds this once.'},\n    {n:'Competing',axes:'Assertive · Uncooperative',\n      w:'Push your position firmly and fast, even over objection.',\n      when:'A genuine patient-safety emergency or a clear ethical line, where there’s no time to debate.',\n      risk:'Used as a default it damages trust quickly and shuts the team down.',\n      eg:'Stop — that dose is unsafe. We are not giving it until we confirm the order.'},\n    {n:'Compromising',axes:'Moderate on both',\n      w:'Each side gives something up to reach a fast, workable middle.',\n      when:'Stakes are roughly equal, the relationship is fine, and you’re out of time.',\n      risk:'Nobody is fully satisfied, and it can paper over the real issue.',\n      eg:'I’ll take the two new admits if you handle the discharges.'},\n    {n:'Collaborating',axes:'Assertive · Cooperative',\n      w:'Work together until you reach a solution that actually meets both sides’ needs.',\n      when:'High stakes, an ongoing relationship, or care-planning decisions worth the time.',\n      risk:'It’s slow — overkill for small, one-off disagreements.',\n      eg:'Let’s map what each of us needs for a safe handoff and build a checklist together.'}\n  ];\n  var root=document.getElementById('crx'); if(!root) return;\n  var chipsEl=root.querySelector('#crx-chips'), detail=root.querySelector('#crx-detail');\n  var html=''; S.forEach(function(s,i){html+='<button class=\"chip\" data-i=\"'+i+'\" aria-pressed=\"false\">'+s.n+'</button>';});\n  chipsEl.innerHTML=html;\n  var chips=Array.prototype.slice.call(root.querySelectorAll('.chip'));\n  function paint(i){\n    var s=S[i];\n    detail.innerHTML='<span class=\"axes\">'+s.axes+'</span>'+\n      '<h3 class=\"dname\">'+s.n+'</h3>'+\n      '<p class=\"dwhat\">'+s.w+'</p>'+\n      '<div class=\"rows\">'+\n        '<div class=\"row when\"><span class=\"role\">Best used when</span><span class=\"say\">'+s.when+'</span></div>'+\n        '<div class=\"row risk\"><span class=\"role\">The risk</span><span class=\"say\">'+s.risk+'</span></div>'+\n      '</div>'+\n      '<p class=\"eg\"><b>Sounds like:</b> “'+s.eg+'”</p>';\n  }\n  function show(i,animate){\n    chips.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},130);}\n    else paint(i);\n  }\n  chips.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "_fallbackFile": "inline-2-styles.png",
+      "_fallbackAlt": "the five conflict resolution styles and when to use each"
+    },
+    {
+      "_type": "block",
+      "_key": "k2o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": "The point isn't to find your one \"type.\" It's to notice which style you reach for automatically, then build the range to choose a different one when the moment calls for it."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": "How to resolve a conflict on a care team, step by step"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2v",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2s",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK470432/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [],
+          "text": "Most healthcare conflicts can be worked through with the same six steps, which mirror the process in the "
+        },
+        {
+          "_type": "span",
+          "_key": "k2t",
+          "marks": [
+            "k2s"
+          ],
+          "text": "StatPearls reference on conflict management in healthcare"
+        },
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [],
+          "text": ". The order matters more than people expect. Skipping straight to solutions is the single most common reason these conversations fail."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2x",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [],
+          "text": "1. Make it safe and pick the moment"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k32",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2z",
+          "href": "/blog/de-escalation-techniques-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [],
+          "text": "Address conflict privately, never in front of patients or in an open hallway. If the situation is still heated, deal with that first — a person flooded with adrenaline can't problem-solve. Make sure patient safety is covered before anyone steps away to talk. When emotions are running high, "
+        },
+        {
+          "_type": "span",
+          "_key": "k30",
+          "marks": [
+            "k2z"
+          ],
+          "text": "de-escalation techniques"
+        },
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [],
+          "text": " come before resolution."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k34",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k33",
+          "marks": [],
+          "text": "2. Name the real issue, not the person"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k39",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k36",
+          "href": "https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/desc.html"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": "Open on the specific behavior and its impact, not on character. A clean structure for this is the DESC script taught in "
+        },
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [
+            "k36"
+          ],
+          "text": "AHRQ's TeamSTEPPS program"
+        },
+        {
+          "_type": "span",
+          "_key": "k38",
+          "marks": [],
+          "text": ": Describe the specific situation, Express how it affects the work, Suggest an alternative, and state the Consequences for the team or patient. \"When the 2 p.m. handoff gets skipped, I start the shift without knowing who's unstable\" lands very differently than \"you never update me.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3b",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [],
+          "text": "3. Listen to understand"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3g",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3d",
+          "href": "/blog/therapeutic-communication"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3c",
+          "marks": [],
+          "text": "Let the other person explain without interrupting, then restate what you heard before you respond. This isn't a courtesy. It surfaces the information you're missing, and it's often where the conflict quietly dissolves — because one of you was working from a wrong assumption. The same "
+        },
+        {
+          "_type": "span",
+          "_key": "k3e",
+          "marks": [
+            "k3d"
+          ],
+          "text": "therapeutic communication"
+        },
+        {
+          "_type": "span",
+          "_key": "k3f",
+          "marks": [],
+          "text": " micro-skills that work with patients work here."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3i",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3h",
+          "marks": [],
+          "text": "4. Anchor on the shared goal"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [],
+          "text": "Almost everyone on a care team wants the same underlying thing: a good outcome for the patient. Name it out loud. Moving the conversation from positions (\"I want X\") to interests (\"we both want this resident safe overnight\") is what turns a standoff into a shared problem."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3m",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3l",
+          "marks": [],
+          "text": "5. Build the solution together"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3n",
+          "marks": [],
+          "text": "Generate options jointly rather than defending the one you walked in with. Then agree on something specific: who does what, by when. A vague \"we'll communicate better\" isn't a solution. \"We do a 30-second verbal handoff at every shift change\" is."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3q",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3p",
+          "marks": [],
+          "text": "6. Close the loop"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3r",
+          "marks": [],
+          "text": "Confirm the agreement, document it if policy or patient safety requires, and follow up to check it held. When a conflict can't be resolved peer-to-peer, escalate it the right way — charge nurse, then manager, then HR or the ethics committee — rather than letting it smolder or going around the person involved."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3u",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3t",
+          "marks": [],
+          "text": "Conflict resolution scenarios and scripts"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3v",
+          "marks": [],
+          "text": "Frameworks are easy to nod along to and hard to use at 2 a.m. Here's what the moves actually sound like in four situations healthcare teams hit constantly. Each one: the situation, the tempting wrong move, and a better line."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3y",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3x",
+          "marks": [],
+          "text": "Nurse-to-nurse: workload and delegation"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k45",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3z",
+          "marks": [
+            "strong"
+          ],
+          "text": "Situation:"
+        },
+        {
+          "_type": "span",
+          "_key": "k40",
+          "marks": [],
+          "text": " you're consistently picking up tasks a colleague leaves unfinished. "
+        },
+        {
+          "_type": "span",
+          "_key": "k41",
+          "marks": [
+            "strong"
+          ],
+          "text": "Tempting wrong move:"
+        },
+        {
+          "_type": "span",
+          "_key": "k42",
+          "marks": [],
+          "text": " venting to everyone except her, or one sharp comment at the desk. "
+        },
+        {
+          "_type": "span",
+          "_key": "k43",
+          "marks": [
+            "strong"
+          ],
+          "text": "Better:"
+        },
+        {
+          "_type": "span",
+          "_key": "k44",
+          "marks": [],
+          "text": " name it privately and specifically — \"The last three shifts I've finished your charting after handoff. I want to figure out what's getting in the way, because it's leaving me behind on my own patients.\" You're describing a pattern and inviting a fix, not filing a charge."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k47",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k46",
+          "marks": [],
+          "text": "Physician-to-nurse: disagreeing about a care plan"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k48",
+          "marks": [
+            "strong"
+          ],
+          "text": "Situation:"
+        },
+        {
+          "_type": "span",
+          "_key": "k49",
+          "marks": [],
+          "text": " an order looks wrong or unsafe to you, but the physician outranks you. "
+        },
+        {
+          "_type": "span",
+          "_key": "k4a",
+          "marks": [
+            "strong"
+          ],
+          "text": "Tempting wrong move:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4b",
+          "marks": [],
+          "text": " staying quiet to avoid friction. "
+        },
+        {
+          "_type": "span",
+          "_key": "k4c",
+          "marks": [
+            "strong"
+          ],
+          "text": "Better:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4d",
+          "marks": [],
+          "text": " use the two-challenge rule and CUS language from TeamSTEPPS — state your concern clearly, twice if needed, with the words \"I'm Concerned, I'm Uncomfortable, this is a Safety issue.\" Speaking up for safety is part of the job, not insubordination, and a good team treats it that way."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4g",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4f",
+          "marks": [],
+          "text": "Front desk to patient: a bill, a wait, or a policy"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4t",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k4n",
+          "href": "/solutions/patient-access"
+        },
+        {
+          "_type": "link",
+          "_key": "k4q",
+          "href": "/blog/how-to-deal-with-angry-patients"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4h",
+          "marks": [
+            "strong"
+          ],
+          "text": "Situation:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4i",
+          "marks": [],
+          "text": " a patient is angry at the counter about something you didn't cause. "
+        },
+        {
+          "_type": "span",
+          "_key": "k4j",
+          "marks": [
+            "strong"
+          ],
+          "text": "Tempting wrong move:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4k",
+          "marks": [],
+          "text": " defending the policy line by line. "
+        },
+        {
+          "_type": "span",
+          "_key": "k4l",
+          "marks": [
+            "strong"
+          ],
+          "text": "Better:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4m",
+          "marks": [],
+          "text": " acknowledge first, then redirect — \"I can see how frustrating this wait is, and I want to help. Let me find out exactly where things stand.\" Front-desk and "
+        },
+        {
+          "_type": "span",
+          "_key": "k4o",
+          "marks": [
+            "k4n"
+          ],
+          "text": "patient-access teams"
+        },
+        {
+          "_type": "span",
+          "_key": "k4p",
+          "marks": [],
+          "text": " live this daily; the deeper playbook is in our guide on "
+        },
+        {
+          "_type": "span",
+          "_key": "k4r",
+          "marks": [
+            "k4q"
+          ],
+          "text": "dealing with angry patients"
+        },
+        {
+          "_type": "span",
+          "_key": "k4s",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4v",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4u",
+          "marks": [],
+          "text": "Family to staff: a care or end-of-life decision"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k52",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4w",
+          "marks": [
+            "strong"
+          ],
+          "text": "Situation:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4x",
+          "marks": [],
+          "text": " a family disagrees with the plan and emotions are raw. "
+        },
+        {
+          "_type": "span",
+          "_key": "k4y",
+          "marks": [
+            "strong"
+          ],
+          "text": "Tempting wrong move:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4z",
+          "marks": [],
+          "text": " leading with clinical facts to win the point. "
+        },
+        {
+          "_type": "span",
+          "_key": "k50",
+          "marks": [
+            "strong"
+          ],
+          "text": "Better:"
+        },
+        {
+          "_type": "span",
+          "_key": "k51",
+          "marks": [],
+          "text": " lead with the relationship and the shared goal — \"We all want what's best for your mother. Help me understand what matters most to your family right now, and let's talk through the options together.\" Facts land only after people feel heard."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k54",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k53",
+          "marks": [],
+          "text": "Conflict resolution in nursing"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k59",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k56",
+          "href": "https://www.nursingworld.org/content-hub/resources/nursing-leadership/conflict-resolution-in-nursing/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k55",
+          "marks": [],
+          "text": "Conflict resolution in nursing deserves its own note, because nurses sit at the center of nearly every care-team conflict — between physicians and patients, between shifts, between the floor and administration. The most common nursing conflicts involve workload and staffing, delegation, interdisciplinary care decisions, and ethical questions about a patient's care, as the "
+        },
+        {
+          "_type": "span",
+          "_key": "k57",
+          "marks": [
+            "k56"
+          ],
+          "text": "American Nurses Association"
+        },
+        {
+          "_type": "span",
+          "_key": "k58",
+          "marks": [],
+          "text": " lays out for nurse leaders."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k5a",
+          "marks": [],
+          "text": "Nurses are trained to keep things running, which is exactly why so many default to accommodating or avoiding — the styles that keep a shift moving but leave the underlying problem in place. The move experienced nurse leaders make is toward collaboration on the issues that recur, and toward speaking up early on anything that affects safety. The micro-skills behind that — therapeutic communication and de-escalation — are learnable, and they're what separate a charge nurse who calms a unit from one who absorbs its stress until burnout."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5d",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k5c",
+          "marks": [],
+          "text": "How to build conflict-resolution skills on your team"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k5e",
+          "marks": [],
+          "text": "Here's the uncomfortable part: reading this article won't make anyone better at conflict. Knowing the five styles is not the same as staying calm and structured while an angry family member is in your face. That gap between knowing and doing only closes with practice."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5h",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k5g",
+          "marks": [],
+          "text": "The teams that get good at conflict treat it like any other clinical skill. They rehearse it in low-stakes reps before the real thing, debrief the hard conversations that do happen, and have managers model the behavior instead of assigning a slide deck. Skills decay, too — a single workshop in onboarding fades within months without repetition."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5m",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k5j",
+          "href": "/library"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k5i",
+          "marks": [],
+          "text": "This is the problem Trainio was built for. Staff rehearse the hardest conversations — a furious family member, a tense handoff, a patient escalating at the desk — with AI, not on real patients, and get rubric-based feedback on what they did well and what to fix. You can "
+        },
+        {
+          "_type": "span",
+          "_key": "k5k",
+          "marks": [
+            "k5j"
+          ],
+          "text": "practice a scenario live"
+        },
+        {
+          "_type": "span",
+          "_key": "k5l",
+          "marks": [],
+          "text": " by care setting and role, so a behavioral-health tech and a front-desk rep work the situations they actually face."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5r",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k5o",
+          "href": "/blog/de-escalation-training-healthcare-workers"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k5n",
+          "marks": [],
+          "text": "If you're weighing a more structured program, our guide on "
+        },
+        {
+          "_type": "span",
+          "_key": "k5p",
+          "marks": [
+            "k5o"
+          ],
+          "text": "how to choose a conflict and de-escalation training program"
+        },
+        {
+          "_type": "span",
+          "_key": "k5q",
+          "marks": [],
+          "text": " walks through the options and what actually moves the needle."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k5s",
+      "q": "What is conflict resolution in healthcare?",
+      "a": "Conflict resolution in healthcare is the process care teams use to address disagreements — between staff, or between staff and patients or families — so they reach a workable outcome without harming patient care, safety, or working relationships. It's a learnable skill built on communication, a clear process, and choosing the right approach for the moment."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5t",
+      "q": "What are the most common types of conflict in healthcare?",
+      "a": "The most common types are staff-to-staff (interpersonal) conflict over workload or communication, interdisciplinary conflict across roles and units such as nurse-physician disagreements, and staff-to-patient or family conflict. Underneath, conflict is usually about the task, the process, or the relationship — and most of it traces back to communication gaps, unclear roles, or resource pressure."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5u",
+      "q": "What are the five conflict resolution styles?",
+      "a": "The five conflict resolution styles, from the Thomas-Kilmann model, are avoiding, accommodating, competing, compromising, and collaborating. They differ in how assertive and how cooperative each one is. No style is best in every case — skilled clinicians match the style to the stakes, the relationship, and the time available."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5v",
+      "q": "What are the steps to resolve a conflict on a healthcare team?",
+      "a": "Resolve conflict on a care team in six steps: make it safe and pick a private moment, name the specific issue rather than attacking the person, listen and restate to understand, anchor on the shared goal of good patient care, build a concrete solution together, and close the loop by confirming, documenting, and following up. Escalate appropriately when peer-to-peer resolution isn't possible."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5w",
+      "q": "Why is conflict resolution important in healthcare?",
+      "a": "Conflict resolution matters because unresolved conflict reaches the patient. Communication failures are a leading contributor to serious patient-safety events, and ongoing conflict drives burnout, absenteeism, and turnover on already short-staffed teams. Resolving conflict well protects patient safety, staff retention, and the patient experience."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5x",
+      "q": "How do nurses handle conflict?",
+      "a": "Nurses most often default to accommodating or avoiding conflict to keep a shift moving, but those styles leave recurring problems unresolved. Stronger nursing practice uses collaboration for issues that keep coming back and clear, early communication for anything affecting patient safety — skills that improve with deliberate practice and feedback. Conflict on a care team is inevitable; handling it well is a trainable skill, not a personality you're born with. Give your team a structured way to practice the conversations that matter most."
+    }
+  ]
+}

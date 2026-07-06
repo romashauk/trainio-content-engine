@@ -9,8 +9,8 @@ Every article gets a funnel stage: hypothesized at intake (00), **confirmed by t
 - **Job of the article:** teach one thing completely. Build trust and topical authority. Become the definition that answer engines quote.
 - **Reader-value test:** could they explain the concept to a colleague after reading?
 - **Formats:** definitive guides, explainers, how-tos, glossary pieces
-- **Internal linking:** lateral to sibling TOFU spokes + one early link to the cluster hub; 1–2 *down-funnel* links max, framed as "next step" (e.g., to a MOFU comparison). Goal: keep the reader inside the cluster, feed hub authority.
-- **External linking:** generous — **4–10** links to primary research, data, canonical definitions. Outbound generosity is an E-E-A-T and citability signal here, not a leak.
+- **Internal linking:** lateral to sibling TOFU spokes + one early link to the cluster hub; 1–2 *down-funnel* links max, framed as "next step" (e.g., to a MOFU comparison). **Cap 4–5 internal total.** **Never link /demo, /pricing, signup, or trial pages — anywhere, including body links** (not just the CTA). Goal: keep the reader inside the cluster, feed hub authority.
+- **External linking:** **2–4** links to DR-50+ primary research, data, and canonical definitions (governing spec: `brand/guidelines/linking_strategy_guidelines.md`). High-authority outbound is an E-E-A-T/citability signal — but stay within 2–4.
 - **CTA depth:** soft only — newsletter, free tool, related guide. Never demo/pricing.
 - **KPI:** rankings, snippet & AI-citation wins, pages-per-session.
 
@@ -21,8 +21,8 @@ Every article gets a funnel stage: hypothesized at intake (00), **confirmed by t
 - **Job:** give an honest evaluation framework. Help them build a defensible shortlist.
 - **Reader-value test:** can they shortlist and justify it after reading?
 - **Formats:** comparisons, criteria-driven listicles, buyer's guides, use-case pieces
-- **Internal linking:** both directions, routed by readiness — *up-funnel* to TOFU explainers for readers missing concepts; *down-funnel* to BOFU proof (case studies, product how-tos, pricing) for ready readers. Goal: route each reader to their next step.
-- **External linking:** moderate — **3–6** links: third-party benchmarks, reviews, pricing sources. Honest mention/links of alternatives builds the trust that makes the recommendation land.
+- **Internal linking:** both directions, routed by readiness — *up-funnel* to TOFU explainers for readers missing concepts; *down-funnel* to BOFU proof (case studies, product how-tos, pricing) for ready readers. **Cap 5–7 internal total.** Goal: route each reader to their next step.
+- **External linking:** **2–4** links to DR-50+ sources: third-party benchmarks, reviews, standards bodies. Never link competitor/SaaS blogs. (Governing spec: `brand/guidelines/linking_strategy_guidelines.md`.)
 - **CTA depth:** medium — free trial, comparison checklist, template.
 - **KPI:** down-funnel click-through, assisted conversions.
 
@@ -33,8 +33,8 @@ Every article gets a funnel stage: hypothesized at intake (00), **confirmed by t
 - **Job:** remove the last objections with specifics — numbers, steps, screenshots, proof.
 - **Reader-value test:** could they start doing it today after reading?
 - **Formats:** product-led how-tos, case studies, implementation guides, calculators
-- **Internal linking:** *down* to conversion pages (signup, pricing, demo) prominently; near-zero up-funnel links — don't send a ready buyer back to school. Goal: shortest path to action.
-- **External linking:** minimal but high-trust — **1–3** links to independent proof only. Don't leak ready-to-act readers.
+- **Internal linking:** *down* to conversion pages (signup, pricing, demo) prominently; near-zero up-funnel links — don't send a ready buyer back to school. **Cap 4–6 internal total.** Goal: shortest path to action.
+- **External linking:** **2–4** links to independent, DR-50+ proof. BOFU may link a competitor's official homepage/pricing (one per competitor, `rel=nofollow`) per the guideline's BOFU exception — never a competitor blog. Don't leak ready-to-act readers.
 - **CTA depth:** direct — trial, demo, pricing. Early placement (first third) is fine.
 - **KPI:** conversions from page.
 
@@ -42,4 +42,4 @@ Every article gets a funnel stage: hypothesized at intake (00), **confirmed by t
 
 1. One article = one funnel stage. A piece trying to serve all three serves none — split the keyword instead.
 2. Funnel stage is recorded in `00-brief.md`, confirmed in `01-research.md`, and stamped into `article-final.md` front-matter.
-3. Link counts/directions above are enforced by stage 06 and audited at stage 09.
+3. Link counts/directions follow the governing spec `brand/guidelines/linking_strategy_guidelines.md` (2–4 external DR-50+ all stages; internal caps above; TOFU never links /demo or /pricing). Enforced at stage 06, **auto-checked at compile (08 — `compile-article.js` prints a `links:`/`COMPLIANCE` line)**, and audited at stage 09.

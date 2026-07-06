@@ -1,0 +1,1014 @@
+{
+  "_id": "drafts.patient-experience-vs-patient-satisfaction",
+  "_type": "post",
+  "title": "Patient Experience vs. Patient Satisfaction: What's the Difference?",
+  "slug": {
+    "_type": "slug",
+    "current": "patient-experience-vs-patient-satisfaction"
+  },
+  "headline": "Patient Experience vs. Patient Satisfaction: What's the Difference?",
+  "description": "Patient experience vs. patient satisfaction: experience is what actually happened during care; satisfaction is whether it met expectations. Here's why it matters.",
+  "funnelStage": "TOFU",
+  "cta": "library",
+  "tags": [
+    "patient experience vs patient satisfaction",
+    "patient satisfaction vs patient experience",
+    "what is patient experience",
+    "patient satisfaction definition",
+    "patient experience examples"
+  ],
+  "date": "2026-06-29",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "Patient experience and patient satisfaction sound interchangeable, but they measure two different things. Patient experience is whether specific things actually happened during care — did a clinician explain your medication, was your call light answered promptly. Patient satisfaction is whether the care met your expectations — how you felt about it. The distinction matters more than it sounds: two patients who get identical care can report very different satisfaction because they walked in with different expectations, while experience captures what objectively occurred. This guide explains both terms, how they're measured, why the difference shapes how you improve, and what good patient experience actually looks like."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kc",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "Patient experience measures whether specific aspects of care happened; patient satisfaction measures whether care met the patient's expectations."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Experience is objective and process-based; satisfaction is subjective and expectation-based — so two patients with the same care can rate satisfaction differently."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "HCAHPS and other CAHPS surveys measure experience, which is why experience is the more standardized, comparable, and actionable target."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "You can have satisfied patients with a mediocre experience, or unhappy patients despite excellent care — which is why you should track both but improve experience."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "Both improve through the same lever: consistent, skilled communication at every touchpoint."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ke",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "What is patient satisfaction?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "Patient satisfaction is a measure of whether a patient's expectations about their care were met. It's inherently subjective: it reflects how a patient feels about the care they received, filtered through what they expected going in. Ask a patient to rate their stay from 1 to 10, or whether they were \"satisfied,\" and you're measuring satisfaction."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ki",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "The catch is that expectations vary enormously. One patient expects a private room, frequent updates, and short waits; another expects none of that. Give them the exact same care and they'll often report different satisfaction scores — not because the care differed, but because their yardsticks did. That makes satisfaction useful for gauging sentiment, but unreliable as a measure of what your organization actually did. It's typically captured through post-visit surveys and rating scales — star ratings, vendor satisfaction scores, or a simple \"how satisfied were you?\" — and it still has real value as a fast read on loyalty and how likely a patient is to return or recommend you. It just answers a different question than experience does."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kk",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [],
+          "text": "What is patient experience?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kr",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "km",
+          "href": "https://www.ahrq.gov/cahps/about-cahps/patient-experience/index.html"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": "Patient experience is the range of interactions a patient has with the health care system — with health plans, doctors, nurses, and staff across hospitals, practices, and other settings. Crucially, as "
+        },
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [
+            "km"
+          ],
+          "text": "AHRQ"
+        },
+        {
+          "_type": "span",
+          "_key": "ko",
+          "marks": [],
+          "text": " frames it, measuring experience means finding out whether something that "
+        },
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [
+            "em"
+          ],
+          "text": "should"
+        },
+        {
+          "_type": "span",
+          "_key": "kq",
+          "marks": [],
+          "text": " happen during care — clear communication with a provider, timely appointments, easy access to information — actually happened, or how often it did."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kt",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ks",
+          "marks": [],
+          "text": "That shift from \"how did you feel?\" to \"what happened?\" is the whole point. Experience focuses on observable, repeatable elements of care that the organization controls: Did the nurse explain the new medication and its side effects? Was the call light answered quickly? Did the discharge instructions make sense? Those are things you can define, measure, and fix."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kv",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ku",
+          "marks": [],
+          "text": "How patient experience is measured"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kx",
+          "href": "/blog/how-to-improve-hcahps-scores"
+        },
+        {
+          "_type": "link",
+          "_key": "k10",
+          "href": "https://www.cms.gov/medicare/quality/initiatives/hospital-quality-initiative/hcahps-patients-perspectives-care-survey"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": "Patient experience is measured with standardized surveys, the best known being the CAHPS family — and in hospitals, "
+        },
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [
+            "kx"
+          ],
+          "text": "HCAHPS"
+        },
+        {
+          "_type": "span",
+          "_key": "kz",
+          "marks": [],
+          "text": ". Rather than asking for a global \"satisfaction\" rating, these surveys ask about specific behaviors: how often nurses listened carefully and explained things clearly, how quickly staff responded, whether medicines were explained. Because the questions are standardized and behavior-based, results are comparable across hospitals and are publicly reported and "
+        },
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [
+            "k10"
+          ],
+          "text": "tied to Medicare payment"
+        },
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": ". That standardization is exactly why experience, not satisfaction, became the industry's measure of record."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k15",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [],
+          "text": "Patient experience vs. patient satisfaction: the difference"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k19",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k16",
+          "marks": [],
+          "text": "The simplest way to hold the two apart: "
+        },
+        {
+          "_type": "span",
+          "_key": "k17",
+          "marks": [
+            "strong"
+          ],
+          "text": "experience is what happened; satisfaction is how the patient felt about it."
+        },
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [],
+          "text": " Experience is objective and process-based; satisfaction is subjective and expectation-based. Here's the side-by-side."
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k1a",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k1b",
+          "cells": [
+            "",
+            "Patient experience",
+            "Patient satisfaction"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1c",
+          "cells": [
+            "What it answers",
+            "Did specific things happen during care?",
+            "Did the care meet the patient's expectations?"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1d",
+          "cells": [
+            "Nature",
+            "Objective, behavior-based",
+            "Subjective, perception-based"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1e",
+          "cells": [
+            "Example question",
+            "\"How often did nurses explain things clearly?\"",
+            "\"How satisfied were you with your stay?\""
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1f",
+          "cells": [
+            "How it's measured",
+            "Standardized surveys (HCAHPS/CAHPS)",
+            "Satisfaction ratings and scores"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1g",
+          "cells": [
+            "Comparable across orgs?",
+            "Yes — standardized questions",
+            "Less so — depends on expectations"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1h",
+          "cells": [
+            "How actionable",
+            "High — points to specific fixes",
+            "Lower — sentiment, not cause"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k1i",
+      "mode": "inline",
+      "title": "Patient experience examples explorer",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#pxe{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#pxe *{box-sizing:border-box}\n#pxe .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:pxeIn .5s ease both}\n@keyframes pxeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#pxe .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}\n#pxe .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}\n#pxe .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:pxePulse 2.6s infinite}\n@keyframes pxePulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#pxe .count{font-size:.8125rem;color:var(--ink-500)}\n#pxe .body{display:grid;grid-template-columns:230px 1fr;gap:0}\n#pxe .steps{border-right:1px solid var(--border);padding:10px}\n#pxe .step{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font-family:inherit;font-size:.8125rem;font-weight:500;color:var(--ink-700);background:transparent;border:0;border-radius:var(--r-md);padding:9px 10px;cursor:pointer;transition:background .15s,color .15s}\n#pxe .step:hover{background:var(--brand-50);color:var(--brand-700)}\n#pxe .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}\n#pxe .step.active{background:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.2)}\n#pxe .step .n{flex:none;width:23px;height:23px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}\n#pxe .step.active .n{background:rgba(255,255,255,.2);color:#fff}\n#pxe .step .lbl{line-height:1.25}\n#pxe .detail{padding:22px 24px;animation:pxeIn .4s ease both}\n#pxe .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}\n#pxe .phase{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#pxe .dname{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}\n#pxe .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}\n#pxe .note{font-size:.875rem;line-height:1.55;color:var(--ink-500);border-left:3px solid var(--brand-200);padding:4px 0 4px 13px}\n#pxe .note b{color:var(--brand-700);font-weight:600}\n#pxe .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}\n@media(max-width:560px){#pxe .body{grid-template-columns:1fr}#pxe .steps{border-right:0;border-bottom:1px solid var(--border)}}\n</style>\n<div id=\"pxe\">\n<h2 class=\"sr\">Interactive explorer of patient experience examples across care touchpoints. Select a touchpoint to see what a good experience looks like.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Patient experience · by touchpoint</span><span class=\"count\">6 touchpoints</span></div>\n  <div class=\"body\">\n    <div class=\"steps\" id=\"pxe-steps\"></div>\n    <div class=\"detail\" id=\"pxe-detail\"></div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var S=[\n    {n:'Access & scheduling',w:'Getting a timely appointment, with clear instructions on where to go, when to arrive, and what to bring.'},\n    {n:'Communication',w:'A nurse or doctor who listens, explains the plan in plain language, and checks that you actually understood it.'},\n    {n:'Responsiveness',w:'Call lights and requests answered promptly, so a patient never feels stranded or forgotten.'},\n    {n:'Care coordination',w:'The team shares information, so the patient doesn\\'t have to repeat their story or hear two conflicting plans.'},\n    {n:'Discharge',w:'Leaving with clear, written instructions and knowing exactly who to call with a question.'},\n    {n:'Follow-up & billing',w:'A clear, predictable bill and a follow-up call or message that shows the relationship didn\\'t end at the door.'}\n  ];\n  var root=document.getElementById('pxe'); if(!root) return;\n  var stepsEl=root.querySelector('#pxe-steps'), detail=root.querySelector('#pxe-detail');\n  var html=''; S.forEach(function(s,i){html+='<button class=\"step\" data-i=\"'+i+'\" aria-pressed=\"false\"><span class=\"n\">'+(i+1)+'</span><span class=\"lbl\">'+s.n+'</span></button>';});\n  stepsEl.innerHTML=html;\n  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));\n  function paint(i){var s=S[i];\n    detail.innerHTML='<span class=\"phase\">Touchpoint</span><h3 class=\"dname\">'+s.n+'</h3><p class=\"dwhat\">'+s.w+'</p><p class=\"note\"><b>Experience asks:</b> did this actually happen? — a concrete, observable, fixable thing, unlike a global satisfaction rating.</p>';}\n  function show(i,animate){\n    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}\n    else paint(i);\n  }\n  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "fallbackImage": {
+        "_type": "image",
+        "alt": "an interactive explorer of patient experience examples across care touchpoints",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-9fa1c59bee9431accd7f652fcddae30d24d3e15f-2000x1100-png"
+        }
+      },
+      "height": 560
+    },
+    {
+      "_type": "block",
+      "_key": "k1k",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1j",
+          "marks": [],
+          "text": "Why you can be satisfied but have a poor experience"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [],
+          "text": "Because the two measure different things, they don't always move together. A patient with low expectations can report high satisfaction even when key things were missed — no one explained the medication, but they didn't expect anyone to, so they're \"satisfied.\" Conversely, a patient with high expectations can rate satisfaction low despite excellent, by-the-book care. This is why chasing satisfaction scores alone can mislead you: a high number can mask real gaps. Experience data points to the specific behavior that needs fixing, which is why it's the more actionable of the two."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1o",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1n",
+          "marks": [],
+          "text": "Examples of patient experience"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1p",
+          "marks": [],
+          "text": "Patient experience plays out at every touchpoint, not just the bedside. A few concrete examples of what \"good experience\" looks like:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1r",
+          "marks": [
+            "strong"
+          ],
+          "text": "Access and scheduling:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [],
+          "text": " getting a timely appointment and clear instructions on where to go and what to bring."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1u",
+          "marks": [
+            "strong"
+          ],
+          "text": "Communication with clinicians:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [],
+          "text": " a nurse or doctor who listens, explains the plan in plain language, and checks that the patient understood."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k1z",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [
+            "strong"
+          ],
+          "text": "Responsiveness:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1y",
+          "marks": [],
+          "text": " call lights and requests answered promptly, so patients don't feel stranded."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k22",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k20",
+          "marks": [
+            "strong"
+          ],
+          "text": "Care coordination:"
+        },
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [],
+          "text": " the team sharing information so the patient doesn't have to repeat their story or hear conflicting plans."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k25",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [
+            "strong"
+          ],
+          "text": "Discharge:"
+        },
+        {
+          "_type": "span",
+          "_key": "k24",
+          "marks": [],
+          "text": " leaving with clear, written instructions and knowing who to call with questions."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k28",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [
+            "strong"
+          ],
+          "text": "Follow-up and billing:"
+        },
+        {
+          "_type": "span",
+          "_key": "k27",
+          "marks": [],
+          "text": " a clear, predictable bill and a follow-up call or message that shows the relationship didn't end when the patient walked out the door."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k2a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [],
+          "text": "Each of these is something you can observe, measure, and train for — which is what makes experience improvable in a way that a global satisfaction score isn't."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2c",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": "Why the difference matters in practice"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2h",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2e",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6653815/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": "Getting this distinction right changes two things: what you measure and how you improve. If you only track satisfaction, you learn that patients are happy or unhappy, but not why — and you can't fix a feeling. When you track experience, you learn which specific behaviors are slipping, on which unit, and you can act. That's also why regulators and payers built reimbursement around experience measures like HCAHPS rather than raw satisfaction: experience is standardized and comparable, so it can be benchmarked fairly. Health-services "
+        },
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [
+            "k2e"
+          ],
+          "text": "research on measuring experience and satisfaction"
+        },
+        {
+          "_type": "span",
+          "_key": "k2g",
+          "marks": [],
+          "text": " makes the same point — the two capture distinct information, and treating them as one muddies improvement work. Picture a unit with a 92% satisfaction score that still posts low marks on \"nurses explained things clearly\": satisfaction says everything's fine, while the experience data names the gap. Chase the satisfaction number and you'd change nothing; the experience item tells you exactly what to coach."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2m",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2j",
+          "href": "/blog/how-to-improve-patient-experience"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2i",
+          "marks": [],
+          "text": "For leaders, the practical move is to treat satisfaction as a sentiment signal and experience as your improvement roadmap. Watch satisfaction to catch how patients feel, but drive change against experience data, because it names the behaviors you can actually coach. For the full playbook on the latter, see our guide to "
+        },
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [
+            "k2j"
+          ],
+          "text": "improving patient experience"
+        },
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2o",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": "Common mistakes to avoid"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": "A few traps catch even experienced teams:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [
+            "strong"
+          ],
+          "text": "Treating the two as interchangeable."
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [],
+          "text": " Using the terms loosely leads to muddled goals. Decide which you mean — what happened, or how patients felt — before you set a target or read a report."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k2w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [
+            "strong"
+          ],
+          "text": "Chasing the satisfaction score."
+        },
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [],
+          "text": " A rising satisfaction number feels like progress, but it can climb for reasons you don't control — a nicer waiting room, lower expectations — while real care gaps persist. Improve experience and satisfaction tends to follow; optimize for satisfaction alone and you may just be managing perceptions."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k2z",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2x",
+          "marks": [
+            "strong"
+          ],
+          "text": "Surveying without acting."
+        },
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [],
+          "text": " Both measures are only as useful as the changes they drive. Collecting scores that no one reviews at the unit level, or reviewing them without assigning a specific behavior to fix, wastes the signal. Tie every metric to an owner and a concrete action."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k32",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k30",
+          "marks": [
+            "strong"
+          ],
+          "text": "Treating it as a reporting problem."
+        },
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [],
+          "text": " Both numbers ultimately reflect thousands of individual interactions. If you manage experience from the dashboard instead of the bedside, you'll keep measuring the same gaps — the fix lives in how staff communicate, not in the report."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k34",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k33",
+          "marks": [],
+          "text": "How to improve both"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k36",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": "Here's the good news: the lever that moves both is the same. Underneath nearly every experience and satisfaction measure is an interaction between a patient and a staff member — being listened to, having things explained, feeling like someone cared. Improve the quality and consistency of those interactions and both numbers rise, because you're simultaneously doing the right things (experience) and making patients feel cared for (satisfaction)."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3e",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k38",
+          "href": "/blog/communication-in-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k3b",
+          "href": "/library"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [],
+          "text": "That comes down to "
+        },
+        {
+          "_type": "span",
+          "_key": "k39",
+          "marks": [
+            "k38"
+          ],
+          "text": "communication"
+        },
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [],
+          "text": ", and communication is a skill built by practice, not by a memo. Trainio helps healthcare teams rehearse the real conversations — explaining a diagnosis, calming an anxious patient, running a clear discharge — so the behaviors that drive experience become consistent across every shift. Browse the "
+        },
+        {
+          "_type": "span",
+          "_key": "k3c",
+          "marks": [
+            "k3b"
+          ],
+          "text": "scenario library"
+        },
+        {
+          "_type": "span",
+          "_key": "k3d",
+          "marks": [],
+          "text": " to see what that practice looks like."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3f",
+          "marks": [],
+          "text": "Whatever you choose, close the loop. Pick one or two experience behaviors to focus on — explaining medications, answering call lights faster — coach and practice them until they're consistent, then watch both the experience items and the satisfaction scores to confirm the change actually landed. Do it over several survey cycles rather than one, since these measures move gradually. Track both numbers, but remember what each is telling you: satisfaction is the patient's verdict, and experience is the work that earns it."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k3h",
+      "q": "What is the difference between patient experience and patient satisfaction?",
+      "a": "Patient experience measures whether specific things happened during care — like clear communication or prompt responses — while patient satisfaction measures whether the care met the patient's expectations. Experience is objective and behavior-based; satisfaction is subjective and varies with each patient's expectations, so two people with identical care can report different satisfaction."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3i",
+      "q": "What is patient experience?",
+      "a": "Patient experience is the sum of interactions a patient has with the health care system — with providers, nurses, staff, and the broader system. It's measured by whether things that should happen during care actually happened, such as getting timely appointments, clear communication, and easy access to information. Surveys like HCAHPS measure it."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3j",
+      "q": "What is patient satisfaction?",
+      "a": "Patient satisfaction is whether care met a patient's expectations — essentially, how happy they were with their experience. It's subjective and shaped by what each patient expected, which makes it useful for reading sentiment but less reliable for comparing organizations or pinpointing what to fix."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3k",
+      "q": "What are the 4 P's of patient experience?",
+      "a": "The \"4 P's\" usually refers to a nurse hourly-rounding framework — Pain, Position, Personal needs, and Possessions — used to proactively check on patients. It's a practical rounding tool that supports a good experience, rather than a formal definition of patient experience itself."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3l",
+      "q": "What are the 5 pillars of patient experience?",
+      "a": "There's no single official list — different organizations define the \"pillars\" of patient experience differently. Commonly cited themes include communication, responsiveness and access, coordination of care, emotional support, and clear information. Treat any \"5 pillars\" framing as one organization's model rather than a universal standard, and anchor your work in the standardized survey domains (like HCAHPS) instead."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3m",
+      "q": "What are examples of patient experience?",
+      "a": "Examples include getting a timely appointment, a clinician who listens and explains clearly, prompt responses to call lights, coordinated care so you don't repeat your story, and clear discharge instructions. Each is a specific, observable interaction — which is what makes experience measurable and improvable."
+    }
+  ],
+  "cover": {
+    "_type": "image",
+    "alt": "A nurse and an older patient sharing a warm moment in a hospital room",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-18a2a993cbba9fc0eb617b78107edbaac17a7593-2752x1536-jpg"
+    }
+  },
+  "thumbnail": {
+    "_type": "image",
+    "alt": "A hospital patient completing a feedback survey on a tablet",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-4049a6017e234845c4fb535e7b710041743b6f66-2048x2048-jpg"
+    }
+  }
+}

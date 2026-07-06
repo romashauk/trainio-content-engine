@@ -1,4 +1,8 @@
-# SKILL 08: Preview
+# SKILL 08: Preview — ⛔ DEPRECATED 2026-06-12
+
+> Per user directive, the pipeline no longer produces `08-preview.html`. Deliverables are `article-final.md` + `07-seo.md` only (see `engine/config.md`). Skip this stage entirely. The file is kept for reference in case previews are reinstated.
+
+# SKILL 08: Preview (inactive)
 
 **Input:** `07-seo.md` (the "Final SEO text" section), `brand/preview.css` if present
 **Output:** `articles/<slug>/08-preview.html`

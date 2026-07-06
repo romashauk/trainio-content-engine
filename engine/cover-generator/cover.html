@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  #cover { position: relative; width: 100vw; height: 100vh; overflow: hidden;
+           font-family: 'Poppins', system-ui, sans-serif; }
+  #c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .overlay { position: absolute; inset: 0; box-sizing: border-box;
+             display: flex; flex-direction: column; justify-content: space-between;
+             padding: 3.4%; pointer-events: none; }
+  .eyebrow { align-self: flex-start; display: inline-flex; align-items: center; gap: .5em;
+             border-radius: 999px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .wm { display: inline-flex; align-items: center; gap: .45em; font-weight: 600; }
+  .wm .dot { display: inline-block; border-radius: 50%; }
+  .hide { display: none !important; }
+</style>
+</head>
+<body>
+<div id="cover">
+  <canvas id="c"></canvas>
+  <div class="overlay" id="ov">
+    <span class="eyebrow" id="eyebrow"></span>
+    <span class="wm" id="wm"><span class="dot"></span><span id="wmtext">Trainio</span></span>
+  </div>
+</div>
+<script>
+const Q = new URLSearchParams(location.search);
+const W = Math.round(+Q.get('w') || window.innerWidth);
+const H = Math.round(+Q.get('h') || window.innerHeight);
+const THEME = (Q.get('theme') || 'dark').toLowerCase();
+const SEED = Q.get('seed') || 'trainio';
+const EYEBROW = Q.get('eyebrow') || '';
+const WORD = Q.get('wordmark') || 'Trainio';
+let VARIANT = (Q.get('variant') || 'auto').toLowerCase();
+const CHROME = (Q.get('chrome') || 'on').toLowerCase();
+function hash(s){let h=1779033703^s.length;for(let i=0;i<s.length;i++){h=Math.imul(h^s.charCodeAt(i),3432918353);h=h<<13|h>>>19;}return (h>>>0);}
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+const rng = mulberry32(hash(SEED));
+const rand=(a=1,b)=> b===undefined ? a*rng() : a+(b-a)*rng();
+const pick=arr=>arr[Math.floor(rng()*arr.length)];
+if (VARIANT === 'auto') VARIANT = pick(['flow','orbits','network']);
+const PAL = THEME === 'light' ? {
+  bgA:'#ffffff', bgB:'#e9f5ee', glow:'#a8d7bc',
+  strokes:['#056631','#14804a','#3f9e6c','#74bd97'], accent:'#056631', dim:'#74bd97',
+  eyeBg:'#056631', eyeFg:'#ffffff', wmFg:'#045427', dotFg:'#14804a'
+} : {
+  bgA:'#03361a', bgB:'#045427', glow:'#0c7a44',
+  strokes:['#74bd97','#a8d7bc','#3f9e6c','#d3ebdd'], accent:'#d3ebdd', dim:'#3f9e6c',
+  eyeBg:'rgba(255,255,255,.12)', eyeFg:'#d3ebdd', wmFg:'#ffffff', dotFg:'#74bd97'
+};
+const cv=document.getElementById('c'); cv.width=W; cv.height=H;
+const ctx=cv.getContext('2d'); const min=Math.min(W,H), max=Math.max(W,H);
+function background(){
+  const g=ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,PAL.bgA); g.addColorStop(1,PAL.bgB);
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  const gx=rand(0.15,0.85)*W, gy=rand(0.1,0.5)*H, gr=max*(THEME==='light'?rand(0.35,0.55):rand(0.45,0.8));
+  const rg=ctx.createRadialGradient(gx,gy,0,gx,gy,gr); rg.addColorStop(0,PAL.glow); rg.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.globalAlpha=THEME==='light'?0.20:0.45; ctx.fillStyle=rg; ctx.fillRect(0,0,W,H); ctx.globalAlpha=1;
+  const v=ctx.createRadialGradient(W/2,H/2,min*0.2,W/2,H/2,max*0.75);
+  v.addColorStop(0,'rgba(0,0,0,0)'); v.addColorStop(1,THEME==='light'?'rgba(3,54,26,0.06)':'rgba(0,0,0,0.45)');
+  ctx.fillStyle=v; ctx.fillRect(0,0,W,H);
+}
+function flow(){
+  const rows=Math.round(H/(min/16)); const amp=H*rand(0.05,0.09);
+  const f1=rand(1,3)*Math.PI*2/W, f2=rand(1,3)*Math.PI*2/W, ph1=rand(0,6.28), ph2=rand(0,6.28);
+  ctx.lineCap='round';
+  for(let i=0;i<=rows;i++){
+    const baseY=(i/rows)*H; ctx.beginPath();
+    for(let x=-30;x<=W+30;x+=4){const y=baseY+amp*Math.sin(x*f1+ph1+baseY*0.012)+amp*0.5*Math.sin(x*f2+ph2); x===-30?ctx.moveTo(x,y):ctx.lineTo(x,y);}
+    const accent=rng()<0.14; ctx.strokeStyle=accent?PAL.accent:pick(PAL.strokes);
+    ctx.globalAlpha=accent?rand(0.55,0.85):rand(0.10,0.34); ctx.lineWidth=(accent?1.8:1.1)*(max/1600); ctx.stroke();
+  } ctx.globalAlpha=1;
+}
+function orbits(){
+  const fx=rand(0.32,0.7)*W, fy=rand(0.32,0.6)*H, rings=Math.round(rand(5,8));
+  for(let i=0;i<rings;i++){const r=(i+1)/rings*max*rand(0.5,0.72);
+    ctx.beginPath(); ctx.arc(fx+rand(-1,1)*max*0.02, fy+rand(-1,1)*max*0.02, r,0,Math.PI*2);
+    ctx.strokeStyle=pick(PAL.strokes); ctx.globalAlpha=rand(0.12,0.32); ctx.lineWidth=1.2*(max/1600); ctx.stroke();}
+  const by=H*0.84; ctx.globalAlpha=THEME==='light'?0.5:0.6; ctx.strokeStyle=PAL.dim; ctx.lineWidth=1.3*(max/1600);
+  ctx.beginPath(); ctx.moveTo(W*0.06,by); ctx.lineTo(W*0.94,by); ctx.stroke();
+  const ticks=Math.round(rand(7,12));
+  for(let i=0;i<=ticks;i++){const x=W*0.06+(W*0.88)*(i/ticks); const tall=rng()<0.3;
+    ctx.beginPath(); ctx.moveTo(x,by); ctx.lineTo(x,by-(tall?max*0.04:max*0.018)); ctx.stroke();}
+  const ax=fx, ay=fy; ctx.globalAlpha=1;
+  const dg=ctx.createRadialGradient(ax,ay,0,ax,ay,max*0.09); dg.addColorStop(0,PAL.accent); dg.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=dg; ctx.globalAlpha=0.5; ctx.beginPath(); ctx.arc(ax,ay,max*0.09,0,6.28); ctx.fill();
+  ctx.globalAlpha=1; ctx.fillStyle=PAL.accent; ctx.beginPath(); ctx.arc(ax,ay,max*0.012,0,6.28); ctx.fill();
+}
+function network(){
+  const clusters=Math.round(rand(3,5));
+  const centers=Array.from({length:clusters},()=>({x:rand(0.12,0.88)*W,y:rand(0.14,0.86)*H}));
+  const N=Math.max(26,Math.min(90,Math.round((W*H)/(min*min/9)))); const pts=[];
+  for(let i=0;i<N;i++){const c=pick(centers); const a=rand(0,6.28), rr=Math.pow(rng(),0.6)*max*rand(0.10,0.3);
+    pts.push({x:Math.max(0,Math.min(W,c.x+Math.cos(a)*rr)),y:Math.max(0,Math.min(H,c.y+Math.sin(a)*rr))});}
+  const D=min*0.26;
+  for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.hypot(dx,dy);
+    if(d<D){ctx.beginPath(); ctx.moveTo(pts[i].x,pts[i].y); ctx.lineTo(pts[j].x,pts[j].y);
+      ctx.strokeStyle=THEME==='light'?'#14804a':PAL.dim; ctx.globalAlpha=(1-d/D)*(THEME==='light'?0.5:0.34); ctx.lineWidth=(THEME==='light'?1.1:0.9)*(max/1600); ctx.stroke();}}
+  const hi=new Set(); while(hi.size<3) hi.add(Math.floor(rng()*N));
+  pts.forEach((p,i)=>{const big=hi.has(i);
+    if(big){const gg=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,max*0.06); gg.addColorStop(0,PAL.accent); gg.addColorStop(1,'rgba(0,0,0,0)');
+      const gr2=max*(THEME==='light'?0.04:0.06); ctx.fillStyle=gg; ctx.globalAlpha=THEME==='light'?0.35:0.5; ctx.beginPath(); ctx.arc(p.x,p.y,gr2,0,6.28); ctx.fill();}
+    ctx.globalAlpha=big?1:rand(0.6,0.95); ctx.fillStyle=big?(THEME==='light'?'#056631':PAL.accent):(THEME==='light'?['#056631','#14804a','#3f9e6c'][Math.floor(rng()*3)]:pick(PAL.strokes));
+    ctx.beginPath(); ctx.arc(p.x,p.y,(big?3.6:2.2)*(max/1600)+1,0,6.28); ctx.fill();});
+  ctx.globalAlpha=1;
+}
+background();
+({flow,orbits,network}[VARIANT]||flow)();
+const ov=document.getElementById('ov');
+if(CHROME==='off' || min<300){ ov.classList.add('hide'); } else {
+  const f=max/1600; const eye=document.getElementById('eyebrow');
+  if(EYEBROW){eye.textContent=EYEBROW; eye.style.background=PAL.eyeBg; eye.style.color=PAL.eyeFg; eye.style.fontSize=(15*f)+'px'; eye.style.padding=(8*f)+'px '+(16*f)+'px';}
+  else eye.style.display='none';
+  const wm=document.getElementById('wm'), wmt=document.getElementById('wmtext');
+  wm.style.color=PAL.wmFg; wm.style.fontSize=(26*f)+'px'; wmt.textContent=WORD;
+  const dot=wm.querySelector('.dot'); dot.style.background=PAL.dotFg; dot.style.width=(16*f)+'px'; dot.style.height=(16*f)+'px';
+}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(()=>{window.__ready=true;});} else {window.__ready=true;}
+setTimeout(()=>{window.__ready=true;},400);
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#cpx{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#cpx *{box-sizing:border-box}
+#cpx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:cpxIn .5s ease both}
+@keyframes cpxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#cpx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}
+#cpx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}
+#cpx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:cpxPulse 2.6s infinite}
+@keyframes cpxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#cpx .count{font-size:.8125rem;color:var(--ink-500)}
+#cpx .body{display:grid;grid-template-columns:230px 1fr;gap:0}
+#cpx .steps{border-right:1px solid var(--border);padding:10px;max-height:none}
+#cpx .step{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font-family:inherit;font-size:.875rem;font-weight:500;color:var(--ink-700);background:transparent;border:0;border-radius:var(--r-md);padding:9px 10px;cursor:pointer;transition:background .15s,color .15s}
+#cpx .step:hover{background:var(--brand-50);color:var(--brand-700)}
+#cpx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}
+#cpx .step.active{background:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.2)}
+#cpx .step .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:.8125rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+#cpx .step.active .n{background:rgba(255,255,255,.2);color:#fff}
+#cpx .detail{padding:22px 24px;animation:cpxIn .4s ease both}
+#cpx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}
+#cpx .phase{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}
+#cpx .dname{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}
+#cpx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}
+#cpx .note{font-size:.875rem;line-height:1.5;color:var(--ink-500);border-left:3px solid var(--brand-200);padding:4px 0 4px 13px}
+#cpx .note b{color:var(--brand-700);font-weight:600}
+#cpx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media(max-width:560px){#cpx .body{grid-template-columns:1fr}#cpx .steps{border-right:0;border-bottom:1px solid var(--border);display:flex;flex-wrap:wrap;gap:4px}#cpx .step{width:auto}#cpx .step .lbl{display:none}}
+</style>
+<div id="cpx">
+<h2 class="sr">Interactive explorer of the CARF accreditation process. Select a step to see what happens.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>CARF accreditation · the process</span><span class="count">9 steps</span></div>
+  <div class="body">
+    <div class="steps" id="cpx-steps"></div>
+    <div class="detail" id="cpx-detail"></div>
+  </div>
+</div></div>
+<script>
+(function(){
+  var S=[
+    {n:'Contact CARF',p:'Step 1 · Get started',w:'Submit a New Organization Questionnaire and connect with a CARF resource specialist who guides you through the rest.'},
+    {n:'Self-evaluation',p:'Step 2 · Prepare',w:'Assess your conformance to the applicable standards for your programs and close the gaps before you apply.'},
+    {n:'Submit application',p:'Step 3 · Apply',w:'Provide leadership details, the programs and services to be surveyed, and your preferred survey timeframe.'},
+    {n:'Invoice & scheduling',p:'Step 4 · Schedule',w:'Receive your survey fee calculation and begin scheduling the on-site survey.'},
+    {n:'Survey team selection',p:'Step 5 · Match',w:'CARF assigns peer surveyors matched to your program type and characteristics.'},
+    {n:'On-site survey',p:'Step 6 · The survey',w:'Surveyors observe services, review documentation, and interview staff and persons served. This is where staff readiness shows.'},
+    {n:'Accreditation decision',p:'Step 7 · Decision',w:'About six to eight weeks after the survey, CARF issues one of five outcomes.',note:'Five-Year (CCRCs) · <b>Three-Year</b> (standard top outcome) · One-Year · Provisional · Nonaccreditation. Certificate within ~60 days.'},
+    {n:'Quality Improvement Plan',p:'Step 8 · Respond',w:'Submit a QIP addressing any recommendations within 90 days of the decision.'},
+    {n:'Annual Conformance Report',p:'Step 9 · Maintain',w:'File the Annual Conformance Report (ACQR) each year to maintain your accreditation between surveys.'}
+  ];
+  var root=document.getElementById('cpx'); if(!root) return;
+  var stepsEl=root.querySelector('#cpx-steps'), detail=root.querySelector('#cpx-detail');
+  var html=''; S.forEach(function(s,i){html+='<button class="step" data-i="'+i+'" aria-pressed="false"><span class="n">'+(i+1)+'</span><span class="lbl">'+s.n+'</span></button>';});
+  stepsEl.innerHTML=html;
+  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));
+  function paint(i){var s=S[i];
+    detail.innerHTML='<span class="phase">'+s.p+'</span><h3 class="dname">'+s.n+'</h3><p class="dwhat">'+s.w+'</p>'+(s.note?'<p class="note">'+s.note+'</p>':'');}
+  function show(i,animate){
+    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}
+    else paint(i);
+  }
+  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

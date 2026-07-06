@@ -1,0 +1,1165 @@
+{
+  "_id": "drafts.therapeutic-communication",
+  "_type": "post",
+  "title": "Therapeutic communication: techniques and examples",
+  "slug": {
+    "_type": "slug",
+    "current": "therapeutic-communication"
+  },
+  "headline": "Therapeutic communication: techniques, examples, and how to get good at it",
+  "description": "What therapeutic communication is, the core techniques with real examples, the non-therapeutic responses to avoid, and how to actually get good at it.",
+  "funnelStage": "TOFU",
+  "cta": "library",
+  "tags": [
+    "therapeutic communication",
+    "therapeutic communication techniques",
+    "therapeutic communication examples",
+    "non therapeutic communication",
+    "what is therapeutic communication",
+    "types of therapeutic communication"
+  ],
+  "date": "2026-06-30",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "A patient who feels heard tells you what's actually wrong. A patient who feels processed tells you what they think you want to hear — and the detail that mattered comes out hours later, or in a complaint. The difference is rarely time or kindness. It's technique."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2",
+          "marks": [
+            "strong"
+          ],
+          "text": "Therapeutic communication is a purposeful way of talking with patients that uses specific verbal and nonverbal techniques to build trust, understand what a person is really experiencing, and support their care."
+        },
+        {
+          "_type": "span",
+          "_key": "k3",
+          "marks": [],
+          "text": " It's the difference between a conversation that happens to be friendly and one that's deliberately structured to help. This guide covers what it is, the techniques that define it (with examples you can actually use), the non-therapeutic habits that quietly undo it, and the part most articles skip — how you get good at it."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kd",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k6",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5",
+              "marks": [],
+              "text": "Therapeutic communication is a set of deliberate techniques — not a personality trait — so it can be learned and practiced."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k8",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7",
+              "marks": [],
+              "text": "The core moves are mostly about listening and reflecting: silence, open-ended questions, restating, reflecting, and clarifying do most of the work."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "ka",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k9",
+              "marks": [],
+              "text": "The fastest way to improve is to cut non-therapeutic reflexes — false reassurance, advice, and \"why\" questions — that feel helpful but shut patients down."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kc",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kb",
+              "marks": [],
+              "text": "Knowing the techniques isn't the same as using them under pressure; the skill comes from rehearsal with feedback, not from reading a list once."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kf",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ke",
+          "marks": [],
+          "text": "What is therapeutic communication?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kh",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kg",
+          "marks": [],
+          "text": "Therapeutic communication is the use of specific verbal and nonverbal techniques to build a trusting relationship with a patient, draw out accurate information, and support their emotional and clinical needs. Unlike social conversation, every move has a purpose: to understand the patient's experience rather than to fill silence or steer them toward a conclusion."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ko",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kj",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK567775/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ki",
+          "marks": [],
+          "text": "The framework most clinicians learn traces back to a taxonomy of techniques first catalogued by "
+        },
+        {
+          "_type": "span",
+          "_key": "kk",
+          "marks": [
+            "kj"
+          ],
+          "text": "Hays and Larson in 1963"
+        },
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": " and still taught today through references like NCBI's StatPearls. The underlying idea is the "
+        },
+        {
+          "_type": "span",
+          "_key": "km",
+          "marks": [
+            "em"
+          ],
+          "text": "nurse–client relationship"
+        },
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": " (it applies just as well to any provider and patient): communication is the instrument through which care is actually delivered. A correct diagnosis, a safe handoff, and an adhered-to plan all depend on whether the conversation worked."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kq",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [],
+          "text": "Why therapeutic communication matters"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k11",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ks",
+          "href": "https://www.cms.gov/medicare/quality/initiatives/hospital-quality-initiative/hcahps-patients-perspectives-care-survey"
+        },
+        {
+          "_type": "link",
+          "_key": "kv",
+          "href": "https://www.trainio.ai/blog/de-escalation-techniques-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "ky",
+          "href": "https://www.trainio.ai/blog/how-to-deal-with-angry-patients"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [],
+          "text": "The payoff isn't abstract. Patients who trust their clinician disclose more and disclose sooner, which means more accurate histories and fewer missed problems. It shows up in formal measures, too: the "
+        },
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [
+            "ks"
+          ],
+          "text": "HCAHPS patient-experience survey"
+        },
+        {
+          "_type": "span",
+          "_key": "ku",
+          "marks": [],
+          "text": " asks patients directly how well doctors and nurses communicated, and those scores feed hospital payment programs. Strong communication also defuses conflict before it escalates — the same skills sit underneath "
+        },
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [
+            "kv"
+          ],
+          "text": "de-escalation techniques"
+        },
+        {
+          "_type": "span",
+          "_key": "kx",
+          "marks": [],
+          "text": " and handling "
+        },
+        {
+          "_type": "span",
+          "_key": "kz",
+          "marks": [
+            "ky"
+          ],
+          "text": "angry patients"
+        },
+        {
+          "_type": "span",
+          "_key": "k10",
+          "marks": [],
+          "text": ". Weak communication runs the other way: it's a recurring root cause in complaints, and a documented contributor to errors during handoffs."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": "Therapeutic communication techniques (with examples)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k15",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [],
+          "text": "Most of these are about getting out of the patient's way. They're grouped here from \"create space\" to \"guide gently.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k17",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k16",
+          "marks": [],
+          "text": "1. Active listening"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [],
+          "text": "Give the patient your full attention — verbally and nonverbally — and signal that you're following. It's the foundation every other technique sits on. "
+        },
+        {
+          "_type": "span",
+          "_key": "k19",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: turning toward the patient, putting the chart down, and saying, \"I'm listening — go on.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1c",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1b",
+          "marks": [],
+          "text": "2. Using silence"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1d",
+          "marks": [],
+          "text": "Let pauses sit instead of rushing to fill them. Silence gives the patient room to gather a hard thought and signals you're not in a hurry. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1e",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: after a patient hesitates, you wait three seconds rather than jumping in — and they say the thing they were holding back."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1h",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [],
+          "text": "3. Offering self"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [],
+          "text": "Make your presence available without conditions or an agenda. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1j",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"I'll sit with you for a few minutes.\" It offers support without promising to fix anything."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1m",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [],
+          "text": "4. Giving broad openings and open-ended questions"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1n",
+          "marks": [],
+          "text": "Invite the patient to set the direction rather than answering yes/no. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1o",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"What's been on your mind today?\" instead of \"Are you feeling okay?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1r",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [],
+          "text": "5. Restating"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [],
+          "text": "Repeat the patient's words back to confirm you heard them and to invite more. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: Patient: \"I just can't sleep at all.\" You: \"You can't sleep at all.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1w",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [],
+          "text": "6. Reflecting"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1z",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": "Name the feeling under the words, turning the question back so the patient explores it. "
+        },
+        {
+          "_type": "span",
+          "_key": "k1y",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: Patient: \"Should I even bother with this surgery?\" You: \"You sound unsure whether it's worth it.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k21",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k20",
+          "marks": [],
+          "text": "7. Seeking clarification"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k24",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [],
+          "text": "Admit when something isn't clear and ask the patient to help you understand — never pretend. "
+        },
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"I'm not sure I follow what you mean by 'off.' Can you describe it?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k26",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k25",
+          "marks": [],
+          "text": "8. Making observations"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k29",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k27",
+          "marks": [],
+          "text": "State what you notice out loud, gently, to open a door. "
+        },
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"You seem tense this morning.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2b",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2a",
+          "marks": [],
+          "text": "9. Giving recognition"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2c",
+          "marks": [],
+          "text": "Acknowledge the patient and their effort without flattering or judging. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"I noticed you walked the full hallway today.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2g",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": "10. Focusing"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2j",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": "Guide a rambling or anxious conversation back to the point that matters most. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2i",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"Let's stay with the chest pain for a moment — tell me more about that.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2l",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [],
+          "text": "11. Exploring"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2m",
+          "marks": [],
+          "text": "Go deeper on a topic the patient raises, without interrogating. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"Tell me more about what happens when the dizziness starts.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": "12. Summarizing"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [],
+          "text": "Pull the conversation together so you both confirm the same understanding. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"So the pain started Tuesday, it's worse at night, and the new pill isn't helping — did I get that right?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2v",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [],
+          "text": "13. Presenting reality and voicing doubt"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [],
+          "text": "Offer your perception calmly when a patient's view is distorted, without arguing. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2x",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"I understand it feels that way. What I see is that the test came back normal.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k30",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2z",
+          "marks": [],
+          "text": "14. Encouraging collaboration"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k33",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [],
+          "text": "Frame the next step as something you do together, which supports adherence. "
+        },
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [
+            "em"
+          ],
+          "text": "Example: \"Let's figure out a plan that fits your schedule.\""
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k34",
+      "mode": "inline",
+      "title": "Explore the techniques",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#tcx{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-500:#14804a;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;--border-strong:#dcdcdc;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:720px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#tcx *{box-sizing:border-box}\n#tcx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:tcxIn .5s ease both}\n@keyframes tcxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#tcx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}\n#tcx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}\n#tcx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:tcxPulse 2.6s infinite}\n@keyframes tcxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#tcx .count{font-size:.8125rem;color:var(--ink-500)}\n#tcx .zone{padding:20px 24px 6px}\n#tcx .grp{margin-bottom:16px;animation:tcxIn .5s ease both}\n#tcx .grp:nth-child(2){animation-delay:.06s}#tcx .grp:nth-child(3){animation-delay:.12s}\n#tcx .glabel{font-size:.6875rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-400);margin:0 0 9px}\n#tcx .chips{display:flex;flex-wrap:wrap;gap:8px}\n#tcx .chip{font-family:inherit;font-size:.9375rem;font-weight:500;color:var(--ink-900);background:var(--surface);border:1px solid var(--border-strong);border-radius:999px;padding:8px 16px;cursor:pointer;transition:color .15s,background .15s,border-color .15s,box-shadow .15s,transform .15s}\n#tcx .chip:hover{border-color:var(--brand-600);color:var(--brand-600);background:var(--brand-50);transform:translateY(-1px)}\n#tcx .chip:focus-visible{outline:2px solid var(--brand-600);outline-offset:2px}\n#tcx .chip.active{background:var(--brand-600);border-color:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.24)}\n#tcx .dwrap{padding:6px 24px 24px}\n#tcx .detail{position:relative;overflow:hidden;background:var(--subtle);border:1px solid var(--border);border-radius:var(--r-lg);padding:22px 24px;transition:opacity .22s ease,transform .22s ease}\n#tcx .detail.swap{opacity:0;transform:translateY(6px)}\n#tcx .quote{position:absolute;top:-14px;right:14px;font-size:104px;line-height:1;color:var(--brand-100);user-select:none;pointer-events:none}\n#tcx .tag{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#tcx .dname{font-size:1.5rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;color:var(--ink-900);margin:0 0 9px;position:relative}\n#tcx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 18px;max-width:56ch;position:relative}\n#tcx .turn{display:flex;flex-direction:column;gap:9px;position:relative}\n#tcx .line{border-radius:var(--r-md);padding:12px 15px}\n#tcx .line .role{font-size:.6875rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;display:block;margin-bottom:3px}\n#tcx .line .say{font-size:.9375rem;line-height:1.45}\n#tcx .pt{background:var(--surface);border:1px solid var(--border)}\n#tcx .pt .role{color:var(--ink-500)}#tcx .pt .say{color:var(--ink-500)}\n#tcx .you{background:var(--brand-50);border:1px solid var(--brand-100)}\n#tcx .you .role{color:var(--brand-600)}#tcx .you .say{color:var(--brand-800)}\n#tcx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}\n@media(max-width:520px){#tcx .dname{font-size:1.3rem}#tcx .head,#tcx .zone,#tcx .dwrap{padding-left:16px;padding-right:16px}}\n</style>\n<div id=\"tcx\">\n<h2 class=\"sr\">Interactive explorer of therapeutic communication techniques. Select a technique to see what it is and an example exchange.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Interactive</span><span class=\"count\">14 techniques</span></div>\n  <div class=\"zone\" id=\"tcx-chips\"></div>\n  <div class=\"dwrap\"><div class=\"detail\" id=\"tcx-detail\"></div></div>\n</div></div>\n<script>\n(function(){\n  var T=[\n    {g:'Create space',n:'Active listening',w:'Give the patient your full attention — verbally and nonverbally — and signal that you’re following.',you:'(turns toward the patient, sets the chart down) “I’m listening — go on.”'},\n    {g:'Create space',n:'Using silence',w:'Let pauses sit instead of rushing to fill them, so the patient can gather a hard thought.',you:'(waits a few seconds rather than jumping in)'},\n    {g:'Create space',n:'Offering self',w:'Make your presence available without conditions or an agenda.',you:'“I’ll sit with you for a few minutes.”'},\n    {g:'Create space',n:'Broad openings',w:'Invite the patient to set the direction rather than answering yes or no.',you:'“What’s been on your mind today?”'},\n    {g:'Reflect back',n:'Restating',w:'Repeat the patient’s words back to confirm you heard them and invite more.',pt:'“I just can’t sleep at all.”',you:'“You can’t sleep at all.”'},\n    {g:'Reflect back',n:'Reflecting',w:'Name the feeling under the words, turning it back so the patient explores it.',pt:'“Should I even bother with this surgery?”',you:'“You sound unsure whether it’s worth it.”'},\n    {g:'Reflect back',n:'Seeking clarification',w:'Admit when something isn’t clear and ask the patient to help you understand.',you:'“I’m not sure I follow what you mean by ‘off.’ Can you describe it?”'},\n    {g:'Reflect back',n:'Making observations',w:'State what you notice out loud, gently, to open a door.',you:'“You seem tense this morning.”'},\n    {g:'Guide gently',n:'Giving recognition',w:'Acknowledge the patient and their effort without flattering or judging.',you:'“I noticed you walked the full hallway today.”'},\n    {g:'Guide gently',n:'Focusing',w:'Guide a rambling or anxious conversation back to the point that matters most.',you:'“Let’s stay with the chest pain for a moment — tell me more about that.”'},\n    {g:'Guide gently',n:'Exploring',w:'Go deeper on a topic the patient raises, without interrogating.',you:'“Tell me more about what happens when the dizziness starts.”'},\n    {g:'Guide gently',n:'Summarizing',w:'Pull the conversation together so you both confirm the same understanding.',you:'“So the pain started Tuesday, it’s worse at night, and the new pill isn’t helping — did I get that right?”'},\n    {g:'Guide gently',n:'Presenting reality',w:'Offer your perception calmly when a patient’s view is distorted, without arguing.',you:'“I understand it feels that way. What I see is that the test came back normal.”'},\n    {g:'Guide gently',n:'Encouraging collaboration',w:'Frame the next step as something you do together, which supports adherence.',you:'“Let’s figure out a plan that fits your schedule.”'}\n  ];\n  var root=document.getElementById('tcx'); if(!root) return;\n  var chipsEl=root.querySelector('#tcx-chips'), detail=root.querySelector('#tcx-detail');\n  var groups=[]; T.forEach(function(t,i){var g=groups.find(function(x){return x.g===t.g;}); if(!g){g={g:t.g,items:[]};groups.push(g);} g.items.push(i);});\n  var html=''; groups.forEach(function(gr){\n    html+='<div class=\"grp\"><p class=\"glabel\">'+gr.g+'</p><div class=\"chips\">';\n    gr.items.forEach(function(i){html+='<button class=\"chip\" data-i=\"'+i+'\" aria-pressed=\"false\">'+T[i].n+'</button>';});\n    html+='</div></div>';\n  });\n  chipsEl.innerHTML=html;\n  var chips=Array.prototype.slice.call(root.querySelectorAll('.chip'));\n  function paint(i){\n    var t=T[i], turn='<div class=\"turn\">';\n    if(t.pt) turn+='<div class=\"line pt\"><span class=\"role\">Patient</span><span class=\"say\">'+t.pt+'</span></div>';\n    turn+='<div class=\"line you\"><span class=\"role\">You</span><span class=\"say\">'+t.you+'</span></div></div>';\n    detail.innerHTML='<span class=\"quote\" aria-hidden=\"true\">“</span><span class=\"tag\">'+t.g+'</span><h3 class=\"dname\">'+t.n+'</h3><p class=\"dwhat\">'+t.w+'</p>'+turn;\n  }\n  function show(i,animate){\n    chips.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},130);}\n    else paint(i);\n  }\n  chips.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "_fallbackFile": "inline-2-explorer.png",
+      "_fallbackAlt": "Interactive explorer of the therapeutic communication techniques, with an example exchange for each"
+    },
+    {
+      "_type": "block",
+      "_key": "k36",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": "Non-therapeutic communication: what to avoid"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k38",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [],
+          "text": "Just as important as the techniques are the reflexes that undo them. Non-therapeutic communication is the set of well-intentioned responses that shut a patient down — usually by rushing to comfort, judge, or solve. The most common ones:"
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k39",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k3a",
+          "cells": [
+            "Non-therapeutic habit",
+            "Why it backfires",
+            "Therapeutic alternative"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3b",
+          "cells": [
+            "False reassurance (\"Don't worry, you'll be fine\")",
+            "Dismisses the fear and ends the conversation",
+            "Acknowledge it: \"This is frightening. Tell me what worries you most.\""
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3c",
+          "cells": [
+            "Giving advice (\"If I were you, I'd…\")",
+            "Takes ownership away from the patient",
+            "Explore: \"What options have you been weighing?\""
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3d",
+          "cells": [
+            "Asking \"why\" (\"Why didn't you take it?\")",
+            "Sounds like an accusation; triggers defensiveness",
+            "Ask how: \"What got in the way of taking it?\""
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3e",
+          "cells": [
+            "Approving / disapproving (\"That's the right choice\")",
+            "Sets you up as judge; makes future honesty costly",
+            "Stay neutral: \"Tell me how you reached that decision.\""
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3f",
+          "cells": [
+            "Changing the subject",
+            "Signals their concern doesn't matter",
+            "Stay with it: \"You mentioned feeling alone — say more about that.\""
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k3g",
+          "cells": [
+            "Minimizing (\"Everyone feels that way\")",
+            "Erases the individual's experience",
+            "Validate: \"That sounds really hard for you.\""
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3i",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3h",
+          "marks": [],
+          "text": "Therapeutic communication in practice"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3y",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3o",
+          "href": "https://www.trainio.ai/blog/de-escalation-techniques-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k3v",
+          "href": "https://www.trainio.ai/blog/communication-in-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [],
+          "text": "The techniques shift with the moment. With an "
+        },
+        {
+          "_type": "span",
+          "_key": "k3k",
+          "marks": [
+            "strong"
+          ],
+          "text": "anxious patient"
+        },
+        {
+          "_type": "span",
+          "_key": "k3l",
+          "marks": [],
+          "text": ", silence and reflecting do the heavy lifting. With an "
+        },
+        {
+          "_type": "span",
+          "_key": "k3m",
+          "marks": [
+            "strong"
+          ],
+          "text": "angry patient or a tense family member"
+        },
+        {
+          "_type": "span",
+          "_key": "k3n",
+          "marks": [],
+          "text": ", you acknowledge the emotion before any explanation — the core of "
+        },
+        {
+          "_type": "span",
+          "_key": "k3p",
+          "marks": [
+            "k3o"
+          ],
+          "text": "de-escalation"
+        },
+        {
+          "_type": "span",
+          "_key": "k3q",
+          "marks": [],
+          "text": ". When "
+        },
+        {
+          "_type": "span",
+          "_key": "k3r",
+          "marks": [
+            "strong"
+          ],
+          "text": "delivering bad news"
+        },
+        {
+          "_type": "span",
+          "_key": "k3s",
+          "marks": [],
+          "text": ", broad openings and silence give the person room to react before you continue. With a "
+        },
+        {
+          "_type": "span",
+          "_key": "k3t",
+          "marks": [
+            "strong"
+          ],
+          "text": "patient living with dementia"
+        },
+        {
+          "_type": "span",
+          "_key": "k3u",
+          "marks": [],
+          "text": ", simple language, a calm presence, and not arguing with their reality matter more than any single phrase. The common thread is the same one running through all good "
+        },
+        {
+          "_type": "span",
+          "_key": "k3w",
+          "marks": [
+            "k3v"
+          ],
+          "text": "communication in healthcare"
+        },
+        {
+          "_type": "span",
+          "_key": "k3x",
+          "marks": [],
+          "text": ": emotion first, information second."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k40",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3z",
+          "marks": [],
+          "text": "How to actually get good at therapeutic communication"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k42",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k41",
+          "marks": [],
+          "text": "Here's the part the listicles leave out: knowing these techniques and using them at a heart rate of 110 are different skills. You can recite \"reflecting\" on an exam and still default to false reassurance the moment a patient cries. Communication is a motor skill, and motor skills come from reps, not readings — and they decay without use."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k46",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k43",
+          "marks": [],
+          "text": "That's why classroom training alone rarely changes behavior at the bedside. What works is "
+        },
+        {
+          "_type": "span",
+          "_key": "k44",
+          "marks": [
+            "strong"
+          ],
+          "text": "deliberate practice"
+        },
+        {
+          "_type": "span",
+          "_key": "k45",
+          "marks": [],
+          "text": ": rehearsing real scenarios out loud, getting specific feedback (\"you advised when you could have explored\"), and repeating until the therapeutic response is the automatic one. A few minutes of realistic practice a week beats an annual workshop, because the skill lives in the doing."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k48",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k47",
+          "marks": [],
+          "text": "If you want to practice these techniques on realistic patient scenarios rather than just read about them, that's exactly the gap rehearsal closes."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k49",
+      "q": "What is therapeutic communication?",
+      "a": "Therapeutic communication is the use of specific verbal and nonverbal techniques — like active listening, silence, open-ended questions, and reflecting — to build trust with a patient, understand their experience accurately, and support their care. Unlike ordinary conversation, each technique has a deliberate purpose."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4a",
+      "q": "What are the main therapeutic communication techniques?",
+      "a": "The core techniques include active listening, using silence, offering self, broad openings and open-ended questions, restating, reflecting, seeking clarification, making observations, giving recognition, focusing, exploring, summarizing, presenting reality, and encouraging collaboration. Most of them are forms of listening and reflecting rather than talking."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4b",
+      "q": "What is the difference between therapeutic and non-therapeutic communication?",
+      "a": "Therapeutic communication opens a patient up and builds trust; non-therapeutic communication shuts them down. Non-therapeutic responses — false reassurance, giving advice, asking \"why,\" approving or disapproving, changing the subject, or minimizing feelings — usually come from good intentions but signal that the patient's concern isn't safe to share."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4c",
+      "q": "What is the purpose of therapeutic communication?",
+      "a": "Its purpose is to build a trusting relationship that produces accurate information and supports the patient emotionally and clinically. That trust leads to fuller histories, better adherence, fewer errors, and a better patient experience."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4d",
+      "q": "Can therapeutic communication be learned?",
+      "a": "Yes. Because it's a set of defined techniques rather than a personality trait, anyone can learn it — but reading about it isn't enough. The skill comes from deliberate practice: rehearsing real conversations, getting feedback, and repeating until the therapeutic response becomes automatic."
+    }
+  ]
+}
