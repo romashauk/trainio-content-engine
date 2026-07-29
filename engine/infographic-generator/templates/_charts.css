@@ -1,0 +1,358 @@
+/* ============================================================================
+   _charts.css — Trainio CHART PRIMITIVES.  Load AFTER _brand.css:
+     <link rel="stylesheet" href="_brand.css">
+     <link rel="stylesheet" href="_charts.css">
+
+   WHAT THIS IS
+   One confident hero visualization per image. Not six mini-charts. Everything
+   here lives inside the existing 800px #chart canvas (740px of content width
+   after the 30px side padding), Bricolage Grotesque only, green family only, all text
+   >= 11px at design size.
+
+   THEMING — the only vars you touch are the --c-* surface tokens below.
+   They are declared on #chart (light) and re-declared inside .dark, so every
+   primitive inverts for free. Never redefine the _brand.css :root tokens.
+
+   THE PRIMITIVES
+     .ring        donut/ring stat with a big centred value  (SVG, pathLength=100)
+     .bars        horizontal bar rows: label | track+fill | value
+     .trend       line/area chart: grid, axes, curve, area, marks, baseline
+     .pyramid     stacked tiers, value + label, widest at the base
+     .split       two comparison bands, icon disc + heading + line items
+     .orbit       labelled pills positioned around a central element
+     .legend      swatch + label rows
+     .callout     small pointer annotation that attaches to any element
+     .panel       the generic soft borderless block everything sits on
+     .dark        invert #chart (or any single .panel) to the deep-green hero look
+
+   COMPOSITION RECIPES
+     ring + sentence   <div class="viz-row"><div class="ring">…</div>
+                       <p class="lede">…<b>59 of 100</b>…</p></div>
+     bars + callout    put .callout.abs inside a position:relative .bars wrapper
+     trend + marks     one .curve path, one .area path, N <circle class="mark">
+     dark hero         <div id="chart" class="dark"> … </div>
+
+   HARD RULES CARRIED OVER
+     - every label states a COMPLETE fact on its own ("1 in 3 buyers: turn our
+       SOPs into courses"), never a fragment
+     - exactly ONE dark accent per image (.pin or .callout.solid or .tier.s0)
+     - keep #chart height <= ~440px; the chart is the story, not decoration
+   ============================================================================ */
+
+/* ---------------------------------------------------------------- tokens ---
+   Light is the default. Anything inside .dark reads the inverted set. */
+#chart, .ch-light{
+  --c-surface:#fff;                 /* floating block background            */
+  --c-surface-2:var(--tint);        /* tinted block background              */
+  --c-text:var(--ink);              /* primary type                         */
+  --c-sub:var(--mut);               /* secondary type / axis labels         */
+  --c-line:var(--bd);               /* hairlines, grid lines, dashed rings  */
+  --c-accent:var(--g600);           /* the data colour                      */
+  --c-accent-2:var(--g500);         /* second series / non-hero bars        */
+  --c-accent-3:var(--g300);         /* third series / de-emphasised         */
+  --c-track:var(--track);           /* empty part of a bar or ring          */
+  --c-dash:#cbe6d7;                 /* dashed orbit ring + connector spokes */
+  --c-pill-bg:var(--tint);
+  --c-pill-tx:var(--g600);
+  --c-soft:0 6px 16px rgba(5,102,49,.08),0 1px 2px rgba(18,18,18,.04);
+  --c-lift:0 10px 24px rgba(5,102,49,.12),0 1px 3px rgba(18,18,18,.05);
+}
+
+/* --------------------------------------------------------- dark variant ---
+   Put .dark on #chart for a full inverted hero, or on a single .panel to
+   invert one block. Overrides the _brand.css chrome (eyebrow/h1/foot/brand).
+   The tokens live here; the actual paint is the last rule in this file so it
+   wins over .panel's own background. */
+#chart.dark, .dark{
+  --c-surface:rgba(255,255,255,.07);
+  --c-surface-2:rgba(168,215,188,.13);
+  --c-text:#fff;
+  --c-sub:#a9cbb8;
+  --c-line:rgba(168,215,188,.22);
+  --c-accent:var(--g300);
+  --c-accent-2:rgba(168,215,188,.62);
+  --c-accent-3:rgba(168,215,188,.34);
+  --c-track:rgba(255,255,255,.13);
+  --c-dash:rgba(168,215,188,.32);
+  --c-pill-bg:rgba(168,215,188,.16);
+  --c-pill-tx:#d6ece0;
+  --c-soft:none;
+  --c-lift:none;
+}
+.dark h1{color:#fff}
+.dark .eyebrow{color:var(--g300)}
+.dark .eyebrow i{background:var(--g300)}
+.dark .foot{border-top-color:rgba(168,215,188,.22)}
+.dark .note{color:#a9cbb8}
+.dark .brand{color:#fff}
+.dark .brand .dot{background:var(--g300)}
+.dark .panel{box-shadow:none;border:1px solid rgba(168,215,188,.16)}
+.brand-logo{height:17px;display:block}          /* logo-white.png, dark only  */
+.brandmark{display:flex;align-items:center;gap:9px}
+
+/* ---------------------------------------------------------- layout bits ---
+   Minimal helpers so a hero chart can be laid out without bespoke CSS. */
+.panel{background:var(--c-surface);border-radius:14px;padding:14px 16px;box-shadow:var(--c-soft)}
+.panel.tint{background:var(--c-surface-2);box-shadow:none}
+.viz-row{display:flex;align-items:center;gap:var(--gap,26px)}
+.viz-col{display:flex;flex-direction:column;gap:var(--gap,12px)}
+.grow{flex:1;min-width:0}
+.lede{font-size:15px;font-weight:500;color:var(--c-sub);line-height:1.45}
+.lede b{font-weight:700;color:var(--c-text)}
+.lede em{font-style:normal;font-weight:600;color:var(--c-accent)}
+/* the ONE dark accent per image (inline sibling of .badge, which is absolute) */
+.pin{display:inline-flex;align-items:center;gap:7px;background:var(--dark);color:#fff;
+     font-size:11.5px;font-weight:600;border-radius:99px;padding:6px 13px;white-space:nowrap;
+     box-shadow:0 6px 14px rgba(3,63,32,.28)}
+.dark .pin{background:var(--g300);color:#022615;box-shadow:none}
+
+/* ================================================================== RING ===
+   <div class="ring" style="--pct:59">
+     <svg viewBox="0 0 100 100">
+       <circle class="ring-track" cx="50" cy="50" r="42" pathLength="100"/>
+       <circle class="ring-fill"  cx="50" cy="50" r="42" pathLength="100"/>
+     </svg>
+     <div class="ring-center"><div class="ring-val">59<s>/100</s></div>
+       <div class="ring-cap">demos where the buyer raised AI first</div></div>
+   </div>
+   pathLength="100" makes --pct a literal percentage. .ring.sm for a 104px ring.
+
+   The cap is butt, NOT round, on purpose: a round cap on a 13-unit stroke adds
+   ~2.5% of the circumference at each end, so --pct:59 would paint as ~64%. The
+   arc must be geometrically equal to the number. Add .ring.capped only for a
+   decorative ring whose arc encodes nothing.
+   ------------------------------------------------------------------------ */
+.ring{position:relative;flex:none;width:var(--size,152px);height:var(--size,152px)}
+.ring > svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:var(--sw,13);stroke-linecap:butt}
+.ring.capped circle{stroke-linecap:round}
+.ring-track{stroke:var(--c-track)}
+.ring-fill{stroke:var(--c-accent);stroke-dasharray:var(--pct,50) 100}
+.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;
+             align-items:center;justify-content:center;gap:3px;text-align:center}
+.ring-val{font-size:var(--val,33px);font-weight:700;color:var(--c-text);line-height:1;letter-spacing:-.02em}
+.ring-val s{font-size:.48em;font-weight:700;color:var(--c-accent);text-decoration:none;vertical-align:.28em}
+.ring-cap{font-size:11px;font-weight:600;color:var(--c-sub);line-height:1.25;max-width:var(--cap-w,76%)}
+.ring.sm{--size:104px;--sw:10;--val:23px;--cap-w:66%}   /* .sm caption: 1-2 SHORT words */
+.ring.lg{--size:186px;--sw:15;--val:40px;--cap-w:72%}
+
+/* ================================================================== BARS ===
+   <div class="bars">
+     <div class="bar-row hero" style="--v:33">
+       <div class="bar-label">Turn our SOPs and decks into courses</div>
+       <div class="bar-track"><div class="bar-fill"></div></div>
+       <div class="bar-val">1 in 3</div>
+     </div>
+     <div class="bar-row" style="--v:25">…</div>
+     <div class="bar-row soft" style="--v:10">…</div>
+   </div>
+   --v is the fill percentage. .hero = the largest row (thicker, green 600,
+   darker label, bigger value). .soft = de-emphasised tail rows.
+   Tune --bar-label-w / --bar-val-w on .bars when copy is long.
+   ------------------------------------------------------------------------ */
+.bars{display:flex;flex-direction:column;gap:var(--bar-gap,11px)}
+.bar-row{display:grid;grid-template-columns:var(--bar-label-w,250px) 1fr var(--bar-val-w,66px);
+         align-items:center;column-gap:14px}
+.bar-label{font-size:12px;font-weight:500;color:var(--c-sub);line-height:1.25}
+.bar-track{height:var(--bar-h,14px);border-radius:99px;background:var(--c-track);overflow:hidden}
+.bar-fill{height:100%;width:calc(var(--v,50) * 1%);min-width:var(--bar-h,14px);
+          border-radius:99px;background:var(--c-accent-2)}
+.bar-val{font-size:13px;font-weight:700;color:var(--c-text);text-align:right;white-space:nowrap;line-height:1.1}
+.bar-row.hero{--bar-h:20px}
+.bar-row.hero .bar-label{font-size:12.5px;font-weight:600;color:var(--c-text)}
+.bar-row.hero .bar-fill{background:var(--c-accent);box-shadow:0 3px 9px rgba(5,102,49,.26)}
+.bar-row.hero .bar-val{font-size:16px;color:var(--c-accent)}
+.dark .bar-row.hero .bar-fill{box-shadow:none}
+.bar-row.soft .bar-fill{background:var(--c-accent-3)}
+.bar-row.soft .bar-val{color:var(--c-sub)}
+.bar-note{grid-column:2/4;font-size:11px;font-weight:500;color:var(--c-sub);margin-top:-3px}
+
+/* ================================================================= TREND ===
+   <div class="trend" style="--plot-h:150px">
+     <div class="trend-y"><span class="tick">60%</span>…<span class="tick">0</span></div>
+     <div class="trend-plot">
+       <svg class="trend-svg" viewBox="0 0 690 150">   <!-- viewBox in REAL px -->
+         <defs><linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+           <stop offset="0"   stop-color="#056631" stop-opacity=".26"/>
+           <stop offset="1"   stop-color="#056631" stop-opacity="0"/>
+         </linearGradient></defs>
+         <line class="grid-line" x1="0" y1="40" x2="690" y2="40"/>
+         <path class="area grad" d="…Z"/>
+         <path class="curve" d="…"/>
+         <line class="baseline" x1="0" y1="112" x2="690" y2="112"/>
+         <circle class="mark" cx="180" cy="88" r="5.5"/>
+       </svg>
+     </div>
+     <div class="trend-x"><span class="tick">Jan</span>…</div>
+   </div>
+   Give the svg a viewBox equal to its real pixel box so strokes keep their
+   true weight. .area (flat 12% accent) works without a gradient; add .grad to
+   use the #areaGrad def. On dark, swap the gradient stop-color to #a8d7bc.
+   ------------------------------------------------------------------------ */
+.trend{display:grid;grid-template-columns:var(--y-w,40px) 1fr;
+       grid-template-rows:auto auto;column-gap:10px;row-gap:7px}
+.trend-y{grid-area:1/1;display:flex;flex-direction:column;justify-content:space-between;
+         align-items:flex-end;height:var(--plot-h,150px)}
+.trend-plot{grid-area:1/2;position:relative;height:var(--plot-h,150px)}
+.trend-x{grid-area:2/2;display:flex;justify-content:space-between}
+.trend-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tick{font-size:11px;font-weight:500;color:var(--c-sub);line-height:1;white-space:nowrap}
+.tick.on{color:var(--c-text);font-weight:600}
+.grid-line{stroke:var(--c-line);stroke-width:1}
+.baseline{stroke:var(--c-accent);stroke-width:1.5;stroke-dasharray:5 5;opacity:.5}
+.curve{fill:none;stroke:var(--c-accent);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.curve.thin{stroke-width:2;stroke:var(--c-accent-3)}
+.curve.dashed{stroke-dasharray:6 5}
+.area{fill:var(--c-accent);opacity:.12}
+.area.grad{fill:url(#areaGrad);opacity:1}
+.area.grad2{fill:url(#areaGrad2);opacity:1}   /* 2nd def — e.g. the dark-mode ramp */
+.mark{fill:var(--c-surface);stroke:var(--c-accent);stroke-width:3}
+.dark .mark{fill:#022615}
+.mark.solid{fill:var(--c-accent);stroke:none}
+.mark-halo{fill:var(--c-accent);opacity:.16}
+
+/* =============================================================== PYRAMID ===
+   <div class="pyramid">
+     <div class="tier s0" style="--w:44"><span class="tv">1 in 10</span>
+       <span class="tl">true cost of AI usage</span></div>
+     <div class="tier s2" style="--w:66">…</div>
+     <div class="tier s3" style="--w:88">…</div>
+   </div>
+   --w is the tier width as a % of the container. Ascending --w = pyramid,
+   descending --w = funnel. s0 is the ONE dark accent tier (use at most once
+   per image); s1 -> s4 go green 600 -> tint. Value left, label right.
+   ------------------------------------------------------------------------ */
+.pyramid{display:flex;flex-direction:column;align-items:center;gap:var(--tier-gap,7px)}
+.tier{width:calc(var(--w,60) * 1%);min-height:var(--tier-h,42px);border-radius:11px;
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+      padding:0 16px;background:var(--tier-bg,var(--g600));color:var(--tier-tx,#fff)}
+.tier .tv{font-size:15px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;line-height:1.1}
+.tier .tl{font-size:11.5px;font-weight:600;text-align:right;line-height:1.25;opacity:.94}
+.tier.s0{--tier-bg:var(--dark)}
+.tier.s1{--tier-bg:var(--g600)}
+.tier.s2{--tier-bg:var(--g500)}
+.tier.s3{--tier-bg:var(--g300);--tier-tx:var(--ink)}
+.tier.s4{--tier-bg:var(--tint);--tier-tx:var(--ink)}
+.dark .tier.s0{--tier-bg:var(--g300);--tier-tx:#022615}
+.dark .tier.s1{--tier-bg:rgba(168,215,188,.72);--tier-tx:#022615}
+.dark .tier.s2{--tier-bg:rgba(168,215,188,.44)}
+.dark .tier.s3{--tier-bg:rgba(168,215,188,.26);--tier-tx:#fff}
+.dark .tier.s4{--tier-bg:rgba(168,215,188,.14);--tier-tx:#fff}
+
+/* ================================================================= SPLIT ===
+   <div class="split">
+     <div class="band"><div class="disc">1</div><div class="grow">
+       <div class="band-h">What they used to ask</div>
+       <ul class="band-list"><li>…</li><li>…</li></ul></div></div>
+     <div class="band tinted"><div class="disc solid">…</div>…</div>
+   </div>
+   Two stacked horizontal bands by default; add .side for two columns.
+   The disc holds a numeral, an arrow glyph, or a 20px inline SVG — geometry
+   and type only, never clip-art.
+   ------------------------------------------------------------------------ */
+.split{display:flex;flex-direction:column;gap:10px}
+.split.side{flex-direction:row}
+.split.side > .band{flex:1;min-width:0}
+.band{display:flex;align-items:flex-start;gap:13px;background:var(--c-surface);
+      border-radius:14px;padding:13px 16px;box-shadow:var(--c-soft)}
+.band.tinted{background:var(--c-surface-2);box-shadow:none}
+.dark .band{border:1px solid rgba(168,215,188,.16)}
+.disc{flex:none;width:42px;height:42px;border-radius:50%;background:var(--c-track);
+      color:var(--c-accent);display:flex;align-items:center;justify-content:center;
+      font-size:16px;font-weight:700;line-height:1}
+.disc.solid{background:var(--c-accent);color:#fff}
+.dark .disc.solid{color:#022615}
+.disc svg{width:20px;height:20px;display:block}
+.band-h{font-size:13.5px;font-weight:700;color:var(--c-text);line-height:1.25;margin-bottom:6px}
+.band-list{list-style:none;display:flex;flex-direction:column;gap:4px}
+.band-list li{position:relative;padding-left:13px;font-size:11.5px;font-weight:500;
+              color:var(--c-sub);line-height:1.35}
+.band-list li::before{content:"";position:absolute;left:0;top:5.5px;width:5px;height:5px;
+                      border-radius:50%;background:var(--c-accent);opacity:.6}
+
+/* ================================================================= ORBIT ===
+   <div class="orbit" style="--orbit-h:222px">
+     <div class="orbit-ring"></div>
+     <div class="orbit-core"><span class="oc-v">59</span>
+       <span class="oc-l">of 100 demos</span></div>
+     <span class="opill e" style="--x:0;--y:16%">1 in 3: convert our SOPs</span>
+     <span class="opill w" style="--x:100%;--y:16%">1 in 4: roleplay our scripts</span>
+   </div>
+   --x/--y position the pill's ANCHOR POINT inside the orbit box. Default the
+   pill is centred on it; .e grows to the right of it, .w to the left.
+   Optional dashed spokes: <svg class="orbit-links" viewBox="0 0 740 222">
+   with <line class="orbit-link" …/>.
+   ------------------------------------------------------------------------ */
+.orbit{position:relative;height:var(--orbit-h,224px)}
+.orbit-links{position:absolute;inset:0;width:100%;height:100%}
+.orbit-link{stroke:var(--c-dash);stroke-width:1.5;stroke-dasharray:3 4;stroke-linecap:round}
+.orbit-ring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+            width:var(--ring-d,206px);height:var(--ring-d,206px);border-radius:50%;
+            border:1.5px dashed var(--c-dash)}
+.orbit-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+            width:var(--core-d,146px);height:var(--core-d,146px);border-radius:50%;
+            background:var(--c-surface);box-shadow:var(--c-lift);
+            display:flex;flex-direction:column;align-items:center;justify-content:center;
+            gap:3px;text-align:center}
+.dark .orbit-core{background:var(--c-surface-2)}
+.orbit-core .oc-v{font-size:30px;font-weight:700;color:var(--c-accent);line-height:1;letter-spacing:-.02em}
+.orbit-core .oc-l{font-size:11px;font-weight:600;color:var(--c-sub);line-height:1.25;max-width:80%}
+.opill{position:absolute;left:var(--x,50%);top:var(--y,50%);transform:translate(-50%,-50%);
+       white-space:nowrap;font-size:11.5px;font-weight:600;line-height:1.2;
+       color:var(--c-pill-tx);background:var(--c-pill-bg);border-radius:99px;padding:7px 13px}
+.opill.e{transform:translate(0,-50%)}
+.opill.w{transform:translate(-100%,-50%)}
+.opill.solid{background:var(--c-accent);color:#fff}
+.dark .opill.solid{color:#022615}
+.opill.lift{background:var(--c-surface);box-shadow:var(--c-soft);color:var(--c-text)}
+
+/* ================================================================ LEGEND ===
+   <div class="legend"><span class="lg"><i class="sw"></i>2026 demos</span>
+     <span class="lg"><i class="sw s3"></i>2025 demos</span>
+     <span class="lg"><i class="sw line dash"></i>company average</span></div>
+   ------------------------------------------------------------------------ */
+.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lg{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:500;color:var(--c-sub)}
+.sw{flex:none;width:10px;height:10px;border-radius:3px;background:var(--c-accent);display:inline-block}
+.sw.s2{background:var(--c-accent-2)}
+.sw.s3{background:var(--c-accent-3)}
+.sw.track{background:var(--c-track)}
+.sw.line{width:16px;height:3px;border-radius:2px}
+.sw.dash{height:0;border-radius:0;background:none;border-top:2px dashed var(--c-accent)}
+.sw.ring{background:var(--c-surface);border:3px solid var(--c-accent);border-radius:50%;width:11px;height:11px}
+
+/* =============================================================== CALLOUT ===
+   <span class="callout down">59 of 100 — and climbing</span>
+   Direction class points the tail: .down (sits above the target), .up, .left,
+   .right. --px / --py slide the tail along the edge. .abs + --x/--y pins it
+   inside any position:relative parent. .solid is the ONE dark accent.
+   ------------------------------------------------------------------------ */
+.callout{position:relative;display:inline-flex;align-items:center;gap:7px;
+         background:var(--c-surface);color:var(--c-text);font-size:11px;font-weight:600;
+         line-height:1.25;border-radius:9px;padding:6px 10px;box-shadow:var(--c-soft);white-space:nowrap}
+.dark .callout{border:1px solid rgba(168,215,188,.2)}
+/* the tail only exists when a direction class is present — a bare .callout is
+   a plain label, not a pointer */
+.callout.down::after,.callout.up::after,.callout.left::after,.callout.right::after{
+  content:"";position:absolute;width:9px;height:9px;background:inherit;transform:rotate(45deg)}
+.callout.down::after{bottom:-4px;left:var(--px,15px);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.callout.up::after{top:-4px;left:var(--px,15px);clip-path:polygon(0 0,100% 0,0 100%)}
+.callout.left::after{left:-4px;top:var(--py,50%);margin-top:-4.5px;clip-path:polygon(0 0,0 100%,100% 100%)}
+.callout.right::after{right:-4px;top:var(--py,50%);margin-top:-4.5px;clip-path:polygon(100% 0,0 0,100% 100%)}
+.callout.tint{background:var(--c-pill-bg);color:var(--c-pill-tx);box-shadow:none}
+.callout.solid{background:var(--dark);color:#fff;box-shadow:0 6px 14px rgba(3,63,32,.28)}
+.dark .callout.solid{background:var(--g300);color:#022615;border:none;box-shadow:none}
+.callout.abs{position:absolute;left:var(--x,0);top:var(--y,0)}
+.callout i{width:6px;height:6px;border-radius:50%;background:var(--c-accent);flex:none}
+.callout.solid i{background:#fff}
+.dark .callout.solid i{background:#022615}
+
+/* ---------------------------------------------------------- dark, paint ---
+   LAST RULE IN THE FILE ON PURPOSE. .panel and .dark have equal specificity,
+   so the dark background must come after .panel to win on a .panel.dark. */
+#chart.dark, .panel.dark, .dark{
+  background:#022615;
+  border:1px solid rgba(168,215,188,.16);
+  color:#fff;
+}
+.dark.alt{background:var(--dark)}   /* the lighter #033f20 navy, same tokens */

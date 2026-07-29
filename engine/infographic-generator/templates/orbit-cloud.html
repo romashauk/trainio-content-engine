@@ -1,0 +1,162 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="_brand.css">
+<link rel="stylesheet" href="_charts.css">
+
+<!-- ===========================================================================
+     ARCHETYPE: orbit-cloud
+     One central subject (the core fact) with 6 labelled asks orbiting it on a
+     dashed ring, each joined by a radial dashed spoke.
+
+     TO REUSE THIS TEMPLATE FOR ANOTHER ARTICLE, CHANGE ONLY THE TEXT IN:
+       1. .eyebrow / h1 / .foot .note
+       2. .ring-cap   — 2-3 words naming what the six pills are, <= 20 chars
+       3. the CORE    — .core-cap (label) + .core-v (the stat) + .core-l (the
+                        fact). Together they must read as one complete sentence:
+                        "THE CORE SKILL / 1 in 3 / name de-escalation as the
+                        hardest part". .core-l is <= 2 lines, forced with <br>.
+       4. the SIX PILLS — each is <b>the item</b> then the specific. <b> renders
+                        as a BLOCK, so every pill is exactly two lines:
+                          bold line  <= 34 chars (.wide) / 30 chars (.narrow)
+                          tail line  <= 36 chars (.wide) / 31 chars (.narrow)
+                        Over budget = a third line = the pill cuts the ring.
+     DO NOT touch the --x/--y numbers, the pill widths, or the SVG coordinates
+     unless you redo the geometry below. Fewer/more than 6 pills = new angles.
+     =========================================================================== -->
+
+<!-- ---------------------------------------------------------------------------
+     GEOMETRY MATH  (all values in px, inside the 740 x 274 .orbit box)
+
+       centre        C  = (370, 137)          740/2 , orbit-h/2
+       core disc     r0 =  81                 --core-d:162px
+       dashed ring   r1 = 124                 --ring-d:248px  (43px orbit band)
+       spoke start   rA =  87                 6px clear of the core disc
+       spoke end     rB = 142                 4px short of the pill edge
+       pill anchor   rP = 146                 pill inner edge sits here
+
+       six angles, mirrored L/R: 0 and +-36 degrees off the horizontal each side.
+       36 (not 42) keeps the ring wide while the three rows stay inside the box.
+         cos36 = 0.80902   sin36 = 0.58779
+         dx(rP) = 146 * 0.80902 = 118.1       dy(rP) = 146 * 0.58779 = 85.8
+         dx(rB) = 142 * 0.80902 = 114.9       dy(rB) = 142 * 0.58779 = 83.5
+         dx(rA) =  87 * 0.80902 =  70.4       dy(rA) =  87 * 0.58779 = 51.1
+         dx(r1) = 124 * 0.80902 = 100.3       dy(r1) = 124 * 0.58779 = 72.9
+
+       PILL ANCHORS (--x/--y). .w = anchor is the pill's RIGHT edge,
+                               .e = anchor is the pill's LEFT edge.
+         top-left    (370-118.1, 137-85.8) = (251.9,  51.2) -> rounded to 252
+         left        (370-146  , 137     ) = (224  , 137  )
+         bottom-left (370-118.1, 137+85.8) = (251.9, 222.8) -> rounded to 252
+         top-right   (370+118.1, 137-85.8) = (488.1,  51.2) -> rounded to 488
+         right       (370+146  , 137     ) = (516  , 137  )
+         bottom-right(370+118.1, 137+85.8) = (488.1, 222.8) -> rounded to 488
+       (the 0.1px rounding keeps the pill widths whole; the spokes still use
+        the exact values, and 0.1px is invisible even at 3x)
+
+       PILL WIDTHS chosen so both outer edges land flush on the #chart content
+       grid — same left/right margin as the h1 and the footer note:
+         corner pills 252px  -> 252-252 = 0  |  488+252 = 740
+         side   pills 224px  -> 224-224 = 0  |  516+224 = 740
+
+       RING CAPTION rides the ring's top point (370, 137-124 = 13), so the
+       dashed arc runs behind it. It spans x 293..447, clear of both top pills
+       (which end at x=251.9 / start at x=488.1).
+
+       CLEARANCE CHECK (the thing that actually breaks this layout).
+       Every pill is exactly 2 lines = ~50px tall, so the top-left pill's inner
+       edge is the segment x=251.9, y=26..76. Its worst point is the bottom
+       corner (251.9, 76), where the ring sits at
+         x = 370 - sqrt(124^2 - 61^2) = 370 - 108 = 262  ->  10px clear.
+       Side pill inner edge x=224, y=112..162; ring at y=162 is x=248.6 -> 24px.
+       Do NOT raise r1 above ~126, drop rP below ~144, or let a pill run to a
+       third line — any of the three makes the corner pills cut the ring.
+     --------------------------------------------------------------------------- -->
+
+<style>
+#chart{--c-dash:#bcdfcb}
+/* h1/foot spacing is tuned so the air above the ring caption (14px) and below
+   the ring's bottom arc (13px box + 12px) read as the same optical gap. */
+h1{margin-bottom:14px;line-height:1.28}
+.foot{margin-top:12px}
+
+/* --- the orbiting ask pills: two-line white cards, not nowrap chips --------
+   <b> is a BLOCK, so line 1 is always the ask and line 2 always the specific.
+   Keep each to ONE line: bold <= 34 chars (wide) / 30 chars (narrow),
+   tail <= 36 chars (wide) / 31 chars (narrow). A third line breaks the ring
+   clearance computed above. */
+.opill.ask{white-space:normal;text-align:left;border-radius:13px;padding:9px 15px;
+           font-size:11.5px;font-weight:500;color:var(--mut);line-height:1.3;
+           background:#fff;box-shadow:0 6px 16px rgba(5,102,49,.09),0 1px 2px rgba(18,18,18,.04)}
+.opill.ask b{display:block;font-weight:700;color:var(--ink);margin-bottom:2px}
+.opill.ask.wide{width:252px}
+.opill.ask.narrow{width:224px}
+
+/* --- the ONE dark accent in this image: the deep-green core disc ---------------- */
+.orbit-core.navy{background:var(--dark);box-shadow:0 14px 30px rgba(3,63,32,.28)}
+.core-cap{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--g300);line-height:1}
+.core-v{font-size:27px;font-weight:700;color:#fff;line-height:1;letter-spacing:-.02em;margin-top:5px}
+.core-l{font-size:11px;font-weight:600;color:rgba(255,255,255,.84);line-height:1.34;
+        max-width:138px;margin-top:4px}
+
+/* --- spoke detail: a solid node where each spoke crosses the dashed ring --- */
+.spoke-node{fill:var(--g300)}
+
+/* --- caption riding the top of the ring: names what the six pills are ------
+   Centred on the ring's top point (370, 13), so the dashed arc runs behind it
+   and the circle reads as an orbit path, not a decorative outline. */
+.ring-cap{position:absolute;left:370px;top:13px;transform:translate(-50%,-50%);
+          white-space:nowrap;font-size:11px;font-weight:600;letter-spacing:.09em;
+          color:var(--g600);background:var(--tint);border-radius:99px;padding:6px 14px}
+</style></head><body><div id="chart">
+
+<!-- SAMPLE CONTENT — placeholder shape, not a Trainio finding. Swap the core
+     stat and all six pills for the article's own verified content. -->
+<div class="eyebrow"><i></i>SAMPLE DATA &middot; SWAP BEFORE SHIPPING</div>
+<h1>One conversation everyone names &mdash; and the six circling it</h1>
+
+<div class="orbit" style="--orbit-h:274px;--ring-d:248px;--core-d:162px">
+
+  <!-- dashed orbit ring: r1 = 124 -->
+  <div class="orbit-ring"></div>
+
+  <!-- dashed spokes rA=87 -> rB=142, plus a node where each crosses r1=124 -->
+  <svg class="orbit-links" viewBox="0 0 740 274">
+    <!-- left   (180deg) --><line class="orbit-link" x1="283"   y1="137"   x2="228"   y2="137"/>
+    <!-- right    (0deg) --><line class="orbit-link" x1="457"   y1="137"   x2="512"   y2="137"/>
+    <!-- top-left       --><line class="orbit-link" x1="299.6" y1="85.9"  x2="255.1" y2="53.5"/>
+    <!-- top-right      --><line class="orbit-link" x1="440.4" y1="85.9"  x2="484.9" y2="53.5"/>
+    <!-- bottom-left    --><line class="orbit-link" x1="299.6" y1="188.1" x2="255.1" y2="220.5"/>
+    <!-- bottom-right   --><line class="orbit-link" x1="440.4" y1="188.1" x2="484.9" y2="220.5"/>
+    <circle class="spoke-node" cx="246"   cy="137"   r="3.2"/>
+    <circle class="spoke-node" cx="494"   cy="137"   r="3.2"/>
+    <circle class="spoke-node" cx="269.7" cy="64.1"  r="3.2"/>
+    <circle class="spoke-node" cx="470.3" cy="64.1"  r="3.2"/>
+    <circle class="spoke-node" cx="269.7" cy="209.9" r="3.2"/>
+    <circle class="spoke-node" cx="470.3" cy="209.9" r="3.2"/>
+  </svg>
+
+  <!-- ===== CORE: the one stat everything orbits ===== -->
+  <div class="orbit-core navy">
+    <span class="core-cap">THE CORE SKILL</span>
+    <span class="core-v">1 in 3</span>
+    <span class="core-l">name de-escalation<br>as the hardest part</span>
+  </div>
+
+  <!-- caption on the ring -->
+  <span class="ring-cap">THE QUIETER ONES</span>
+
+  <!-- ===== THE SIX QUIETER ASKS (left column top->bottom, then right) ===== -->
+  <span class="opill ask wide   w" style="--x:252px;--y:51.2px"><b>Explaining a bill</b>to someone already upset</span>
+  <span class="opill ask narrow w" style="--x:224px;--y:137px"><b>Saying no</b>to a request you can&rsquo;t grant</span>
+  <span class="opill ask wide   w" style="--x:252px;--y:222.8px"><b>Redirecting a resident</b>who asks the same thing again</span>
+
+  <span class="opill ask wide   e" style="--x:488px;--y:51.2px"><b>Answering &ldquo;how long?&rdquo;</b>when you genuinely don&rsquo;t know</span>
+  <span class="opill ask narrow e" style="--x:516px;--y:137px"><b>Handing off</b>without losing the context</span>
+  <span class="opill ask wide   e" style="--x:488px;--y:222.8px"><b>Calming a caller</b>who has already been transferred twice</span>
+
+</div>
+
+<div class="foot">
+  <div class="note">Sample shape only &mdash; replace with the article&rsquo;s own sourced set.</div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
+</div></body></html>

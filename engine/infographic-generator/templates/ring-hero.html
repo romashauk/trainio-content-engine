@@ -1,0 +1,141 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="_brand.css">
+<link rel="stylesheet" href="_charts.css">
+
+<!-- ============================================================================
+     RING-HERO  —  one big proportional donut + the sentence that explains it.
+
+     WHEN TO USE
+       A single share-of-a-whole number that IS the story ("59 of our last 100
+       demos"). One ring, one sentence, the split spelled out, 2-3 supporting
+       facts. Never two rings, never a ring used as decoration.
+
+     TO SWAP THE DATA, edit only the six blocks marked [DATA n] below:
+       [DATA 1]  --pct on .ring          the arc length, 0-100 (must equal the
+                                         real percentage — see RING MATH)
+       [DATA 2]  .ring-val / .ring-cap   the centre number + 1 short line naming
+                                         what the denominator is
+       [DATA 3]  .hed                    the one sentence beside the ring
+       [DATA 4]  .split-legend           the filled part and the remainder, both
+                                         as complete facts (they must sum to the
+                                         whole: 59 + 41 = 100)
+       [DATA 5]  .tp pills               2 supporting facts, complete sentences
+       [DATA 6]  .pin                    the ONE dark accent — one short fact
+     Plus the chrome: .eyebrow, h1, .foot .note.
+
+     RING MATH  (hand-computed — read before changing the geometry)
+       viewBox is 0 0 100 100, the circle is r=42, and pathLength="100".
+       pathLength renormalises the path so that 1 dash unit == 1% of the
+       circumference. stroke-dasharray:59 100 therefore draws EXACTLY 59% and
+       no arc trigonometry is needed — --pct IS the percentage.
+         59% of 360deg = 212.4deg of sweep. _charts.css rotates the svg -90deg,
+         so the arc starts at 12 o'clock and ends 212.4deg clockwise from it
+         (i.e. at the 122.4deg position, lower-left).
+       LINECAP IS FORCED TO BUTT here, overriding the rounded default in
+       _charts.css. A round cap adds sw/2 of arc length at EACH end:
+         12 user units / (2*pi*42 = 263.9 user units) = 4.55% of the circle.
+       A 59% arc would paint as a visually 63.5% arc. Butt caps are honest.
+       STROKE WIDTH: --sw is in user units, so painted px = sw/100 * size
+         = 12/100 * 240px = 28.8px.
+       CLIPPING: outer radius = 42 + sw/2 = 48 < 50, so the ring never touches
+       the viewBox edge.
+       CENTRE HOLE: (2*42 - 12)/100 * 240 = 172.8px across. The centre stack
+       (one 58px number + one 12px caption line) must stay under ~150px wide
+       (--cap-w 62% of 240 = 148.8px), which is why the caption is ONE short
+       line — a 2-line caption would push past the curve of the hole.
+     ============================================================================ -->
+
+<style>
+/* ---- layout: ring left, story right ---- */
+.hero{display:flex;align-items:center;gap:34px}
+.hero .ring{--size:240px;--sw:12;--val:58px;--cap-w:62%}
+.story{flex:1;min-width:0}
+
+/* ---- ring refinements (see RING MATH above) ----
+   NOTE the `.ring circle` selector: _charts.css sets stroke-linecap:round with
+   that exact selector (specificity 0-1-1), so a bare `.ring-fill` (0-1-0) would
+   lose. Match the specificity and win on source order. No drop-shadow filter on
+   the arc — the filter region paints a visible rectangle on the #fafafa canvas. */
+.ring circle{stroke-linecap:butt}
+.ring-track{stroke:#e4efe9}
+.ring-val{letter-spacing:-.03em}
+.ring-val s{font-size:.44em;vertical-align:.42em;margin-left:1px}
+.ring-cap{font-size:12px;color:var(--ink5);letter-spacing:.01em}
+
+/* ---- the one sentence ---- */
+.hed{font-size:20px;font-weight:500;color:var(--ink5);line-height:1.42;letter-spacing:-.005em}
+.hed b{font-weight:700;color:var(--ink)}
+.hed em{font-style:normal;font-weight:700;color:var(--g600)}
+
+/* ---- the split, doubling as the ring's legend ---- */
+.split-legend{display:flex;flex-direction:column;gap:7px;margin-top:14px}
+.split-legend .lg{font-size:12.5px;font-weight:500;color:var(--ink5)}
+/* min-width turns the values into a column so the em-dashes line up exactly.
+   Widen it if a value is longer than "41 demos". */
+.split-legend .lg b{display:inline-block;min-width:66px;font-weight:700;color:var(--ink)}
+.split-legend .sw{width:11px;height:11px;border-radius:3.5px}
+.split-legend .sw.track{background:#e4efe9;box-shadow:inset 0 0 0 1px #cfe3d7}
+
+/* ---- supporting facts ---- */
+.pills{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:15px}
+.tp{display:inline-flex;align-items:center;gap:9px;background:var(--tint);color:var(--g600);
+    border-radius:99px;padding:7px 16px;font-size:12.5px;font-weight:600;line-height:1.2;white-space:nowrap}
+.tp i{width:5px;height:5px;border-radius:50%;background:var(--g500);flex:none}
+
+/* ---- the ONE dark accent ---- */
+.pin{margin-top:15px;font-size:12.5px;padding:8px 16px}
+.pin svg{display:block;flex:none}
+</style></head><body><div id="chart">
+
+<!-- SAMPLE CONTENT — every number and label below is placeholder shape, not a
+     Trainio finding. Swap all of it for the article's own verified data. -->
+<div class="eyebrow"><i></i>SAMPLE DATA &middot; SWAP BEFORE SHIPPING</div>
+<h1>Where the conversation actually breaks down</h1>
+
+<div class="hero">
+
+  <!-- [DATA 1] --pct is the percentage, 0-100. [DATA 2] centre number + caption. -->
+  <div class="ring" style="--pct:59">
+    <svg viewBox="0 0 100 100">
+      <circle class="ring-track" cx="50" cy="50" r="42" pathLength="100"/>
+      <circle class="ring-fill"  cx="50" cy="50" r="42" pathLength="100"/>
+    </svg>
+    <div class="ring-center">
+      <div class="ring-val">62<s>/100</s></div>
+      <div class="ring-cap">escalations</div>
+    </div>
+  </div>
+
+  <div class="story">
+
+    <!-- [DATA 3] the one sentence. The <br> is deliberate: it breaks the line on
+         the clause, not mid-phrase. Re-check it if you change the wording. -->
+    <p class="hed">In <b>62 of 100 reviewed escalations</b>,<br>the trigger came
+      <em>before the visit</em>.</p>
+
+    <!-- [DATA 4] the split — these two must add up to the whole -->
+    <div class="split-legend">
+      <span class="lg"><i class="sw"></i><b>62 escalations</b> &mdash; started at check-in, scheduling, or billing</span>
+      <span class="lg"><i class="sw track"></i><b>38 escalations</b> &mdash; started during the clinical encounter itself</span>
+    </div>
+
+    <!-- [DATA 5] supporting facts, each complete on its own -->
+    <div class="pills">
+      <span class="tp"><i></i>Front-desk staff get the first version of every complaint</span>
+      <span class="tp"><i></i>Most had no scripted response for the opening line</span>
+    </div>
+
+    <!-- [DATA 6] the ONE dark accent in the image -->
+    <span class="pin">
+      <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2 9 9 2M4 2h5v5" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Front desk is the leverage point
+    </span>
+
+  </div>
+</div>
+
+<div class="foot">
+  <div class="note">Sample shape only &mdash; replace with the article&rsquo;s own sourced figure.</div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
+</div></body></html>

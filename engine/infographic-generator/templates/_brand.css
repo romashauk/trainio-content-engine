@@ -1,0 +1,58 @@
+/* Trainio infographic design system — the approved visual language (2026-07-16),
+   retinted to Trainio brand (green + Bricolage Grotesque).
+   Chrome only: canvas, type, eyebrow, h1, chips, stage cards, badge, foot.
+   The chart primitives (ring, bars, trend, pyramid, split, orbit, .dark) live in
+   _charts.css — load it AFTER this file.
+   Canvas 800px wide, target ≤ ~440px tall. Render at 3x. All text ≥ 11px.
+   Dashed connector/arrow strokes in templates use #a8d7bc (brand-200). */
+
+/* Fonts are VENDORED (assets/fonts/), not fetched from Google — renders must be
+   deterministic and offline-safe, and render.js hard-fails on a font that never
+   loaded rather than shipping a silently wrong fallback face. */
+@font-face{font-family:'Bricolage Grotesque';font-weight:500;src:url('../assets/fonts/BricolageGrotesque-Medium.ttf')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:600;src:url('../assets/fonts/BricolageGrotesque-SemiBold.ttf')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:700;src:url('../assets/fonts/BricolageGrotesque-Bold.ttf')}
+:root{--g600:#056631;--g500:#3f9e6c;--g300:#a8d7bc;--tint:#e9f5ee;--track:#d3ebdd;--ink:#121212;--ink5:#555;--mut:#6b6b6b;--bd:#ececec;--bg:#fafafa;--dark:#033f20}
+*{margin:0;box-sizing:border-box;font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif}
+
+/* canvas */
+#chart{width:800px;background:var(--bg);border:1px solid var(--bd);border-radius:16px;padding:24px 30px 16px}
+.eyebrow{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--g600);margin-bottom:6px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--g600)}
+h1{font-size:24px;font-weight:700;color:var(--ink);letter-spacing:-.01em;margin-bottom:16px}
+
+/* chip row — each chip must state a COMPLETE fact: value + label (+ optional fix pill) */
+.chips{display:flex;gap:8px;margin-bottom:6px}
+.chip{flex:1;background:#fff;border-radius:11px;box-shadow:0 4px 12px rgba(5,102,49,.07),0 1px 2px rgba(18,18,18,.03);padding:11px 6px 10px;text-align:center}
+.chip .v{font-size:15px;font-weight:700;color:var(--g600);line-height:1.1}
+.chip .l{font-size:11px;font-weight:500;color:var(--mut);margin-top:2px;white-space:nowrap}
+.chip .m{display:inline-block;font-size:11px;font-weight:600;color:var(--ink5);background:#eef6f1;border-radius:7px;padding:3px 8px;margin-top:8px;white-space:nowrap}
+.chip.hot{background:var(--tint);box-shadow:inset 0 0 0 1.5px var(--g600),0 4px 12px rgba(5,102,49,.12)}
+
+/* connectors */
+.drop{height:26px;margin-left:48px;display:flex;align-items:center;gap:9px}
+.dlb{font-size:11px;font-weight:500;color:var(--mut)}
+.arrow{display:flex;align-items:center;justify-content:center}
+
+/* stage cards (soft floating blocks) */
+.stage{background:#fff;border-radius:13px;box-shadow:0 8px 20px rgba(5,102,49,.09),0 1px 3px rgba(18,18,18,.04);padding:12px 14px 13px;position:relative;display:flex;flex-direction:column}
+.tag{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--mut);margin-bottom:7px}
+.st{font-size:13px;font-weight:600;color:var(--ink);line-height:1.3}
+.ss{font-size:11.5px;font-weight:500;color:var(--mut);line-height:1.35;margin-top:4px}
+.num{font-size:26px;font-weight:700;color:var(--ink);line-height:1;margin:2px 0 10px}
+.num s{font-size:16px;font-weight:700;color:var(--g600);text-decoration:none;vertical-align:3px;margin-left:2px}
+.tpill{display:inline-block;font-size:11px;font-weight:600;color:var(--g600);background:var(--tint);border-radius:99px;padding:3px 9px;margin-top:auto;align-self:flex-start}
+
+/* people */
+.owner{display:flex;align-items:center;gap:7px;margin-top:auto;padding-top:8px}
+.av{width:22px;height:22px;border-radius:50%;background:var(--g500);color:#fff;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;letter-spacing:.02em}
+.ow{font-size:11px;font-weight:500;color:var(--mut)}
+
+/* the ONE dark accent badge per image */
+.badge{position:absolute;right:-8px;bottom:-10px;background:var(--dark);color:#fff;font-size:11.5px;font-weight:600;border-radius:99px;padding:5px 12px;box-shadow:0 6px 14px rgba(3,63,32,.35)}
+
+/* footer */
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:11px;border-top:1px solid var(--bd)}
+.note{font-size:12.5px;font-weight:500;color:var(--ink5)}
+.brand{font-size:13px;font-weight:600;color:var(--g600)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--g600);margin-right:6px;vertical-align:1px}

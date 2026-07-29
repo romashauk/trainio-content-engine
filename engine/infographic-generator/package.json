@@ -1,3 +1,17 @@
-{ "name": "trainio-infographic-generator", "private": true, "version": "1.0.0",
-  "description": "Branded blog infographics (HTML/CSS -> PNG via Playwright), readable at blog display size.",
-  "dependencies": { "playwright": "^1.61.0" } }
+{
+  "name": "trainio-infographic-generator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Branded blog infographics (HTML/CSS -> PNG via Playwright, 3x). CLI: render.js (--all, --data, --width, --scale, --out). Design system in templates/_brand.css, rules in README.md.",
+  "bin": {
+    "trainio-infographic": "render.js"
+  },
+  "scripts": {
+    "render": "NODE_PATH=../cover-generator/node_modules node render.js",
+    "render:all": "NODE_PATH=../cover-generator/node_modules node render.js --all",
+    "check": "NODE_PATH=../cover-generator/node_modules node render.js --all --out ./out --strict --quiet"
+  },
+  "dependencies": {
+    "playwright": "^1.61.0"
+  }
+}

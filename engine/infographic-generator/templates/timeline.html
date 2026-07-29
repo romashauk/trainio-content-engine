@@ -1,23 +1,36 @@
-<!doctype html><html><head><meta charset="utf-8"><style>
-:root{--g600:#056631;--g500:#14804a;--g300:#74bd97;--ink:#121212;--ink5:#5a5a5a;--bd:#ececec;--bg:#fafafa}
-*{margin:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-#chart{width:820px;height:500px;background:var(--bg);border-radius:16px;border:1px solid var(--bd);overflow:hidden;padding:40px 38px;display:flex;flex-direction:column;justify-content:center}
-h1{font-size:32px;font-weight:700;color:var(--ink);margin-bottom:40px;line-height:1.15}
-.line{position:relative;display:flex;justify-content:space-between;gap:18px}
-.line:before{content:"";position:absolute;top:13px;left:2%;right:2%;height:3px;background:linear-gradient(90deg,var(--g300),var(--g600))}
-.wk{flex:1;position:relative;text-align:left}
-.dot{width:26px;height:26px;border-radius:50%;background:#fff;border:6px solid var(--g600);margin-bottom:20px}
-.wn{color:var(--g600);font-weight:700;font-size:17px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:7px}
-.wt{font-size:20px;font-weight:700;color:var(--ink);margin-bottom:7px;line-height:1.2}
-.wd{font-size:15.5px;color:var(--ink5);line-height:1.35}
-.brand{margin-top:34px;font-size:15px;font-weight:600;color:var(--g600)}
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_brand.css"><style>
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.wk{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--g600);background:var(--tint);border-radius:99px;padding:3px 10px;align-self:flex-start;margin-bottom:8px}
 </style></head><body><div id="chart">
-<h1>The 30-day rollout plan</h1>
-<div class="line">
-<div class="wk"><div class="dot"></div><div class="wn">Week 1</div><div class="wt">Scenarios &amp; pilot</div><div class="wd">10 scenarios set, rubrics written, pilot team invited</div></div>
-<div class="wk"><div class="dot"></div><div class="wn">Week 2</div><div class="wt">Pilot reps &amp; tuning</div><div class="wd">15&ndash;30 reps run, rubrics adjusted</div></div>
-<div class="wk"><div class="dot"></div><div class="wn">Week 3</div><div class="wt">Expand by role</div><div class="wd">Every target role gets a set and a deadline</div></div>
-<div class="wk"><div class="dot"></div><div class="wn">Week 4</div><div class="wt">Baseline &amp; cadence</div><div class="wd">A baseline, a recurring weekly cadence</div></div>
+<div class="eyebrow"><i></i>THE ROLLOUT</div>
+<h1>The 30-day practice rollout</h1>
+
+<div class="weeks">
+  <div class="stage">
+    <div class="wk">WEEK 1</div>
+    <div class="st">Scenarios &amp; pilot</div>
+    <div class="ss">Top incident drivers picked, rubrics written, pilot unit invited.</div>
+  </div>
+  <div class="stage">
+    <div class="wk">WEEK 2</div>
+    <div class="st">Pilot reps &amp; tuning</div>
+    <div class="ss">15&ndash;30 reps run, rubrics adjusted.</div>
+  </div>
+  <div class="stage">
+    <div class="wk">WEEK 3</div>
+    <div class="st">Expand by role</div>
+    <div class="ss">Front desk, nurses, aides &mdash; each role gets a set and a deadline.</div>
+  </div>
+  <div class="stage">
+    <div class="wk">WEEK 4</div>
+    <div class="st">Baseline &amp; cadence</div>
+    <div class="ss">A readiness baseline, a recurring weekly cadence.</div>
+    <div class="badge">Live &#10003;</div>
+  </div>
 </div>
-<div class="brand">&#9679; Trainio</div>
+
+<div class="foot">
+  <div class="note">A rollout ends with a baseline and a cadence &mdash; not a launch email.</div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
 </div></body></html>

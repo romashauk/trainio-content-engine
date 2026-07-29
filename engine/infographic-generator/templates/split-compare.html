@@ -1,0 +1,213 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="_brand.css">
+<link rel="stylesheet" href="_charts.css">
+
+<!-- ============================================================================
+     ARCHETYPE: split-compare  —  "then vs now", two horizontal bands.
+
+     TO REUSE THIS TEMPLATE FOR ANOTHER ARTICLE, EDIT ONLY THESE 8 THINGS.
+     They are each marked with an [EDIT n] comment in the body below.
+
+       [EDIT 1] .eyebrow      — the source line (small caps)
+       [EDIT 2] h1            — the one-sentence story
+       [EDIT 3] band A .era   — the "then" period chip
+       [EDIT 4] band A .band-h + 4 <li> — the OLD criteria (no numbers)
+       [EDIT 5] .pin          — the ONE dark badge: the thesis. Keep it < 46 chars.
+       [EDIT 6] band B .era   — the "now" period chip
+       [EDIT 7] band B .band-h + 4 <li> — the NEW criteria. Each <li> opens with a
+                                <b>frequency</b>, then an em-dash, then a complete fact.
+       [EDIT 8] .foot .note   — the evidence line
+
+     RULES THAT MAKE IT KEEP WORKING
+       - exactly 4 <li> per band (the list is a 2x2 grid; 2/4/6 also balance,
+         odd counts leave a hole in the bottom-right cell)
+       - keep each <li> under ~46 characters or it wraps to a 2nd line and the
+         canvas grows past 440px (see the width math below)
+       - the SECOND band is the emphasised one: .band.tinted + .disc.solid
+       - one dark accent per image = the .pin in the middle. Never a second one.
+     ============================================================================ -->
+
+<!-- ============================================================================
+     HAND-COMPUTED GEOMETRY  (change these only if you change the layout)
+
+     A. HORIZONTAL BUDGET
+        canvas                        800
+        - #chart border 1 x 2        -  2
+        - #chart padding 30 x 2      - 60   -> content            = 738
+        - .band padding 16 x 2       - 32
+        - .disc                      - 46
+        - .band gap                  - 14   -> list block         = 646
+        - column-gap                 - 22
+        /2                                  -> one list column    = 312 px  (measured: 312)
+        11.5px Bricolage Grotesque Medium averages ~6.05 px/char, and each <li> reserves
+        13px for the bullet, so one line holds (312 - 13) / 6.05 = 49 chars.
+        Budget 46 to be safe.
+
+     B. VERTICAL BUDGET (target <= 440)                     measured
+        #chart padding-top + border                   24  |
+        .eyebrow 17 + margin 6                        23  |
+        h1 24px / 1.35 = 32 + margin 14               46  |
+        band A                                        94  |  91.9 -> min-height
+        .turn   = 10 + 29(pin) + 10                   49  |  49
+        band B                                        94  |  93.9 -> min-height
+        .foot   = 20 + 11 + 19 + 1                    51  |
+        #chart padding-bottom + border                17  |
+                                                total 398 |  398
+        The 12px value in band B makes its line boxes 1px taller than band A's,
+        so the two bands would differ by 2px. .band{min-height:94px} pins them
+        equal; with align-items:center the shorter one just centres its content.
+
+     C. ICON 1 — "spec sheet", viewBox 0 0 20 20, stroke 1.8, all symmetric:
+        box side 5.4, inset 1.9 -> right edge 20 - 1.9 = 18.1
+        row 1 box y = 3.1  (bottom 8.5), row 2 box y = 11.5 (bottom 16.9)
+        16.9 = 20 - 3.1 so the pair is vertically centred; inter-row gap 3.0
+        rules sit on each box's centre line: y = 3.1 + 2.7 = 5.8 and 11.5 + 2.7 = 14.2
+
+     D. ICON 2 — 4-point sparkle, viewBox 0 0 20 20, centre (10,10):
+        outer radius R = 8.5 -> tips at (10,1.5) (18.5,10) (10,18.5) (1.5,10)
+        each quadrant is ONE quadratic Bezier whose control point IS the centre.
+        Waist point at t=0.5 is 0.25*P0 + 0.5*C + 0.25*P2
+          = 0.25(10,1.5) + 0.5(10,10) + 0.25(18.5,10) = (12.125, 7.875)
+        waist radius = sqrt(2.125^2 + 2.125^2) = 3.005  ->  waist/outer = 0.354
+        i.e. a mathematically exact concave 4-point star, no eyeballed handles.
+
+     E. THE FREQUENCIES in band B are shares of one sample set:
+        1 in 3 = 33, 1 in 4 = 25, 1 in 10 = 10, 1 in 10 = 10. They are printed
+        as ratios, not drawn, so no bar widths depend on them. If you ever add
+        bars here, use --v:33 / 25 / 10 / 10 with the .bars primitive.
+     ============================================================================ -->
+
+<style>
+/* --- header ------------------------------------------------------------- */
+h1{line-height:1.35;margin-bottom:14px}
+
+/* --- bands: a touch larger than the _charts.css default, and the list runs
+       as a 2-column grid so four facts stay two rows tall ------------------ */
+.split{gap:0}
+/* min-height pins the two bands to the same height so the pair reads balanced
+   (band B's 12px values otherwise make it 2px taller) */
+.band{gap:14px;padding:14px 16px;align-items:center;min-height:94px}
+.disc{width:46px;height:46px}
+.disc svg{width:22px;height:22px}
+.band-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:7px}
+.band-top .band-h{margin-bottom:0}
+.era{flex:none;font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--mut);
+     background:#eef6f1;border-radius:99px;padding:3px 10px;line-height:1.35;white-space:nowrap}
+/* the UA gives every <ul> a 40px inline-start padding; kill it or the columns
+   are 20px narrower than the width math above and the list detaches from the
+   heading above it */
+.band-list{padding:0}
+.band-list.two{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;row-gap:5px}
+.band-list li b{font-weight:700;color:var(--g600)}
+
+/* the "now" band carries the emphasis: tint + solid disc + darker copy */
+.band.now{box-shadow:0 8px 22px rgba(5,102,49,.10)}
+.band.now .era{background:#fff;color:var(--g600)}
+.band.now .band-list li{color:var(--ink5)}
+.band.now .band-list li::before{opacity:1}
+/* the frequency leads each fact inline, one notch larger than the label so it
+   carries weight. Do NOT give it a fixed width to column-align the four values:
+   "1 in 3" is 16px narrower than "1 in 10", so a fixed cell opens a dead gap
+   before the em-dash on half the rows. Inline + em-dash keeps every row tight. */
+.band.now .band-list li b{font-size:12px}
+
+/* --- the turn: dashed rule with the ONE dark badge sitting on it ----------
+   A CSS `border:dashed` always starts its pattern at the element's LEFT edge,
+   so the left rule would end on a half dash against the badge. Painted as a
+   gradient instead: dash 5 / gap 5 (period 10, same rhythm as .baseline), and
+   the LEFT rule anchors its pattern to the right so a full dash lands exactly
+   on the badge. The outer ends fall at the canvas edge where clipping is
+   invisible. Result: both rules meet the badge symmetrically. */
+.turn{display:flex;align-items:center;gap:14px;margin:10px 0}
+.turn-rule{flex:1;height:1.5px;border-radius:1px;
+           background-image:linear-gradient(90deg,var(--c-dash) 0 5px,transparent 5px 10px);
+           background-size:10px 1.5px;background-repeat:repeat-x}
+.turn-rule.l{background-position:right center}
+.pin svg{flex:none}
+</style></head><body><div id="chart">
+
+<!-- [EDIT 1] -->
+<!-- SAMPLE CONTENT — placeholder shape, not a Trainio finding. Swap both bands
+     and every list item for the article's own verified content. -->
+<div class="eyebrow"><i></i>SAMPLE DATA &middot; SWAP BEFORE SHIPPING</div>
+<!-- [EDIT 2] -->
+<h1>How soft-skills training changed</h1>
+
+<div class="split">
+
+  <!-- ======================= BAND A — THEN (white, quiet) ================= -->
+  <div class="band">
+    <div class="disc">
+      <!-- spec-sheet icon, geometry C above -->
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <rect x="1.9" y="3.1" width="5.4" height="5.4" rx="1.6"/>
+        <path d="M10.4 5.8h7.7"/>
+        <rect x="1.9" y="11.5" width="5.4" height="5.4" rx="1.6"/>
+        <path d="M10.4 14.2h7.7"/>
+      </svg>
+    </div>
+    <div class="grow">
+      <div class="band-top">
+        <!-- [EDIT 4a] -->
+        <div class="band-h">How staff were trained before</div>
+        <!-- [EDIT 3] -->
+        <span class="era">THE OLD WAY</span>
+      </div>
+      <!-- [EDIT 4b] — 4 items, each a complete criterion -->
+      <ul class="band-list two">
+        <li>Annual module: watch, click, mark complete</li>
+        <li>Proof of completion, not proof of skill</li>
+        <li>Role-play only when a trainer is free</li>
+        <li>Feedback arrives after the real incident</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ======================= THE TURN — one dark badge ==================== -->
+  <div class="turn">
+    <span class="turn-rule l"></span>
+    <!-- [EDIT 5] -->
+    <span class="pin">
+      <svg width="11" height="12" viewBox="0 0 11 12" fill="none" stroke="currentColor"
+           stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5.5 1v8.6"/><path d="m1.9 6.4 3.6 3.7 3.6-3.7"/>
+      </svg>
+      Practice moved before the real conversation
+    </span>
+    <span class="turn-rule"></span>
+  </div>
+
+  <!-- ======================= BAND B — NOW (tinted, loud) ================== -->
+  <div class="band tinted now">
+    <div class="disc solid">
+      <!-- 4-point sparkle, geometry D above -->
+      <svg viewBox="0 0 20 20" fill="currentColor">
+        <path d="M10 1.5Q10 10 18.5 10Q10 10 10 18.5Q10 10 1.5 10Q10 10 10 1.5Z"/>
+      </svg>
+    </div>
+    <div class="grow">
+      <div class="band-top">
+        <!-- [EDIT 7a] -->
+        <div class="band-h">How the same teams train now</div>
+        <!-- [EDIT 6] -->
+        <span class="era">THE NEW WAY</span>
+      </div>
+      <!-- [EDIT 7b] — 4 items, each: <b>frequency</b> + complete fact -->
+      <ul class="band-list two">
+        <li><b>On demand</b> &mdash; rehearse before the shift, not after</li>
+        <li><b>Spoken aloud</b> &mdash; the words, not a multiple choice</li>
+        <li><b>Own scenarios</b> &mdash; your setting, your protocols</li>
+        <li><b>Same-session</b> &mdash; feedback while it still matters</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<div class="foot">
+  <!-- [EDIT 8] -->
+  <div class="note">Sample shape only &mdash; replace with the article&rsquo;s own sourced contrast.</div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
+
+</div></body></html>

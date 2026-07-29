@@ -1,29 +1,44 @@
-<!doctype html><html><head><meta charset="utf-8"><style>
-:root{--g600:#056631;--g500:#14804a;--g300:#74bd97;--ink:#121212;--ink5:#5a5a5a;--bd:#ececec;--bg:#fafafa}
-*{margin:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-#chart{width:820px;height:500px;background:var(--bg);border-radius:16px;border:1px solid var(--bd);overflow:hidden;padding:40px 34px;display:flex;flex-direction:column;justify-content:center}
-h1{font-size:32px;font-weight:700;color:var(--ink);margin-bottom:34px;line-height:1.15}
-.row{display:flex;align-items:flex-start;gap:4px}
-.step{flex:1;text-align:center}
-.num{width:66px;height:66px;border-radius:50%;background:linear-gradient(135deg,var(--g500),var(--g600));color:#fff;font-weight:700;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 6px 14px rgba(5,102,49,.28)}
-.st{font-size:20px;font-weight:700;color:var(--ink);margin-bottom:8px;line-height:1.2}
-.sd{font-size:15.5px;color:var(--ink5);line-height:1.35}
-.arr{flex:0 0 18px;height:66px;display:flex;align-items:center;justify-content:center;color:var(--g300);font-size:26px;font-weight:700}
-.foot{margin-top:30px;border-left:4px solid var(--g500);padding-left:14px;font-size:16px;color:var(--ink5);line-height:1.4}
-.brand{margin-top:18px;font-size:15px;font-weight:600;color:var(--g600)}
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_brand.css"><style>
+.flow{display:grid;grid-template-columns:1fr 26px 1fr 26px 1fr 26px 1fr;align-items:stretch}
 </style></head><body><div id="chart">
-<h1>How AI roleplay training works</h1>
-<div class="row">
-<div class="step"><div class="num">1</div><div class="st">Pick the scenario</div><div class="sd">1,000+ ready, or build your own</div></div>
-<div class="arr">&#8594;</div>
-<div class="step"><div class="num">2</div><div class="st">Talk to a persona</div><div class="sd">It reacts to your technique</div></div>
-<div class="arr">&#8594;</div>
-<div class="step"><div class="num">3</div><div class="st">Scored on a rubric</div><div class="sd">Same standard, every rep</div></div>
-<div class="arr">&#8594;</div>
-<div class="step"><div class="num">4</div><div class="st">Competency record</div><div class="sd">Transcript + score, per person</div></div>
-<div class="arr">&#8594;</div>
-<div class="step"><div class="num">5</div><div class="st">Assign &amp; repeat</div><div class="sd">10-minute reps, any shift</div></div>
+<div class="eyebrow"><i></i>HOW IT WORKS</div>
+<h1>How a voice roleplay rep works</h1>
+
+<div class="flow">
+  <div class="stage">
+    <div class="tag">STEP 1</div>
+    <div class="st">Pick the scenario</div>
+    <div class="ss">1,000+ healthcare scenarios, or build your own.</div>
+  </div>
+  <div class="arrow">
+    <svg width="22" height="14" viewBox="0 0 22 14"><path d="M1 7h14" stroke="#a8d7bc" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/><path d="m14 2 6 5-6 5" fill="none" stroke="#a8d7bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="stage">
+    <div class="tag">STEP 2</div>
+    <div class="st">Talk to the persona</div>
+    <div class="ss">The angry patient reacts to your technique, live.</div>
+  </div>
+  <div class="arrow">
+    <svg width="22" height="14" viewBox="0 0 22 14"><path d="M1 7h14" stroke="#a8d7bc" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/><path d="m14 2 6 5-6 5" fill="none" stroke="#a8d7bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="stage">
+    <div class="tag">STEP 3</div>
+    <div class="st">Get scored on a rubric</div>
+    <div class="ss">Same standard, every rep.</div>
+  </div>
+  <div class="arrow">
+    <svg width="22" height="14" viewBox="0 0 22 14"><path d="M1 7h14" stroke="#a8d7bc" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/><path d="m14 2 6 5-6 5" fill="none" stroke="#a8d7bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="stage">
+    <div class="tag">STEP 4</div>
+    <div class="st">Repeat until ready</div>
+    <div class="ss">Transcript + score kept, per person.</div>
+    <div class="badge">On record &#10003;</div>
+  </div>
 </div>
-<div class="foot">Every rep is recorded as a transcript and a score.</div>
-<div class="brand">&#9679; Trainio</div>
+
+<div class="foot">
+  <div class="note">Every rep leaves a transcript and a score.</div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
 </div></body></html>

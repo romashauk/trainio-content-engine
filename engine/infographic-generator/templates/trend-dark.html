@@ -1,0 +1,164 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="_brand.css">
+<link rel="stylesheet" href="_charts.css">
+
+<!-- ===========================================================================
+     ARCHETYPE: trend-dark — deep-green hero line/area chart with milestone dots
+     and one endpoint callout. One rising series, one story, nothing else.
+
+     ------------------------------------------------------------------ SWAP ME
+     To reuse this template for another article, change ONLY these things:
+       1. .eyebrow / h1 / .sub  — the headline block
+       2. the DATA block below (search "DATA — 6 points")
+       3. the y-axis ticks + gridlines if the domain changes (search "Y AXIS")
+       4. the .foot note
+     Everything else is derived geometry — recompute it with the formulas below.
+
+     ------------------------------------------------------- COORDINATE SYSTEM
+     The plot is EXACTLY 690 x 200 CSS px, so the SVG viewBox "0 0 690 200"
+     maps 1 viewBox unit = 1 px (strokes keep true weight, --tx/--t values in
+     the tick markup are plot pixels).
+       plot width  = 740 content px - 40 (--y-w) - 10 (column-gap) = 690
+       plot height = --plot-h = 200
+
+     Y  value -> pixel:   y(v) = 194 - v * (176 / 75)
+                          i.e. 0% sits on y=194, 75% sits on y=18.
+                          Domain is 0-75% on purpose: the 59% endpoint lands at
+                          y=55.55 and leaves ~55px of clean headroom for the
+                          callout. Do NOT draw a 60% gridline — it would collide
+                          with the 59% dot (1 pt = 2.35px).
+       gridlines:  0% -> 194.00   25% -> 135.33   50% -> 76.67   (75% -> 18, undrawn)
+
+     X  index -> pixel:   x(i) = 16 + i * 132     (6 points, i = 0..5)
+                          16, 148, 280, 412, 544, 676
+                          The 16px inset on each side keeps the first dot off the
+                          axis and the last dot's halo inside the canvas.
+
+     CURVE  Catmull-Rom -> cubic Bezier, uniform, tension 1/6:
+              C1 = P(i)   + (P(i+1) - P(i-1)) / 6
+              C2 = P(i+1) - (P(i+2) - P(i)  ) / 6      (ends duplicated)
+            The .area path is the same d + "L676 194 L16 194 Z" (close to 0%).
+
+     SAMPLE DATA (Feb-Jul, share of shifts with a logged escalation) — placeholder
+     shape, not a Trainio finding. Swap the path, ticks and labels for real data:
+       30, 34, 39, 45, 52, 59   ->  y = 123.60, 114.21, 102.48, 88.40, 71.97, 55.55
+     Only the 59% endpoint is a measured figure. Milestones are labelled rounded
+     (~30 / ~40 / ~50) and Mar + May carry no dot and no label on purpose, so the
+     image never asserts precision it does not have. The footer says so.
+     =========================================================================== -->
+
+<style>
+/* --- local extras: precise axis ticks + a right-anchored callout tail ------
+   All additive. _charts.css and _brand.css are untouched. */
+
+/* absolutely-pinned axis ticks so labels line up with the SVG geometry to the
+   pixel instead of relying on flex space-between */
+.trend-y.ax{display:block;position:relative;height:var(--plot-h,200px)}
+.trend-y.ax .tick{position:absolute;right:0;top:calc(var(--t) * 1px);transform:translateY(-50%)}
+.trend-x.ax{display:block;position:relative;height:15px}
+.trend-x.ax .tick{position:absolute;left:calc(var(--tx) * 1px);transform:translateX(-50%);top:0}
+
+/* right-pinned callout: survives a copy change without re-measuring text */
+.callout.abs.r{left:auto;right:var(--r,0)}
+.callout.tail-r::after{left:auto;right:var(--pr,9.5px)}
+
+/* SVG value labels on the milestone dots */
+.vlab{font-family:'Bricolage Grotesque',sans-serif;font-size:11px;font-weight:600;fill:#a9cbb8}
+.dropline{stroke:rgba(168,215,188,.34);stroke-width:1.5;stroke-dasharray:3 4;stroke-linecap:round}
+
+/* the thesis line, parked in the empty upper-left the rising curve leaves behind.
+   Borderless — an accent rule and two lines of type, no card. */
+.annot{position:absolute;left:0;top:var(--ay,2px);width:var(--aw,352px);
+       padding-left:14px;border-left:3px solid var(--g300);border-radius:2px}
+.annot-h{font-size:14.5px;font-weight:700;color:#fff;line-height:1.28;letter-spacing:-.01em}
+.annot-s{font-size:11.5px;font-weight:500;color:#a9cbb8;line-height:1.42;margin-top:5px}
+
+/* headline block: h1 gets a subline, so its own margin shrinks */
+#chart h1{margin-bottom:5px;line-height:1.24}
+.sub{font-size:12.5px;font-weight:500;color:rgba(169,203,184,.82);margin-bottom:18px}
+</style>
+</head><body>
+
+<div id="chart" class="dark">
+
+  <div class="eyebrow"><i></i>SAMPLE DATA &middot; SWAP BEFORE SHIPPING</div>
+  <h1>Escalations climb through the ramp period</h1>
+  <div class="sub">Share of shifts with a logged patient or family escalation</div>
+
+  <div class="trend" style="--plot-h:200px;--y-w:40px">
+
+    <!-- Y AXIS — --t is the pixel from y(v) above -->
+    <div class="trend-y ax" style="--plot-h:200px">
+      <span class="tick"    style="--t:76.67">50%</span>
+      <span class="tick"    style="--t:135.33">25%</span>
+      <span class="tick"    style="--t:194">0</span>
+    </div>
+
+    <div class="trend-plot">
+      <svg class="trend-svg" viewBox="0 0 690 200">
+        <defs>
+          <!-- objectBoundingBox of the AREA path, i.e. offset 0 = y 55.55 (the
+               endpoint) and offset 1 = y 194 (the 0% axis). The bottom stop is
+               .045 rather than 0 so the low band still reads as filled area
+               instead of a hollow. -->
+          <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0"    stop-color="#a8d7bc" stop-opacity=".40"/>
+            <stop offset=".62"  stop-color="#a8d7bc" stop-opacity=".13"/>
+            <stop offset="1"    stop-color="#a8d7bc" stop-opacity=".045"/>
+          </linearGradient>
+        </defs>
+
+        <!-- gridlines: 50%, 25%, 0% -->
+        <line class="grid-line" x1="0" y1="76.67"  x2="690" y2="76.67"/>
+        <line class="grid-line" x1="0" y1="135.33" x2="690" y2="135.33"/>
+        <line class="grid-line" x1="0" y1="194"    x2="690" y2="194"/>
+
+        <!-- ===================================================== DATA — 6 points -->
+        <path class="area grad" d="M16 123.60 C38.00 122.03, 104.00 117.73, 148 114.21 C192.00 110.69, 236.00 106.78, 280 102.48 C324.00 98.18, 368.00 93.49, 412 88.40 C456.00 83.31, 500.00 77.44, 544 71.97 C588.00 66.50, 654.00 58.29, 676 55.55 L676 194 L16 194 Z"/>
+        <path class="curve"     d="M16 123.60 C38.00 122.03, 104.00 117.73, 148 114.21 C192.00 110.69, 236.00 106.78, 280 102.48 C324.00 98.18, 368.00 93.49, 412 88.40 C456.00 83.31, 500.00 77.44, 544 71.97 C588.00 66.50, 654.00 58.29, 676 55.55"/>
+
+        <!-- drop line from the measured endpoint to the 0% axis -->
+        <line class="dropline" x1="676" y1="67" x2="676" y2="194"/>
+
+        <!-- 3 milestone dots (rounded labels) + 1 measured endpoint -->
+        <circle class="mark" cx="16"  cy="123.60" r="5"/>
+        <circle class="mark" cx="280" cy="102.48" r="5"/>
+        <circle class="mark" cx="544" cy="71.97"  r="5"/>
+        <circle class="mark-halo" cx="676" cy="55.55" r="11"/>
+        <circle class="mark solid" cx="676" cy="55.55" r="6"/>
+
+        <text class="vlab" x="12"  y="109.8" text-anchor="start">&#126;30%</text>
+        <text class="vlab" x="270" y="88.7"  text-anchor="end">&#126;40%</text>
+        <text class="vlab" x="534" y="58.2"  text-anchor="end">&#126;50%</text>
+      </svg>
+
+      <!-- thesis, in the empty wedge above the left half of the curve.
+           The curve never rises above y=96 before x=352, so a block ending at
+           y~62 clears it by 34px. -->
+      <div class="annot" style="--ay:2px;--aw:352px">
+        <div class="annot-h">It climbs every single month</div>
+        <div class="annot-s">The curve rises through the whole onboarding window &mdash; the gap is practice, not policy.</div>
+      </div>
+
+      <!-- the ONE bright accent in the image, pinned to the plot's right edge;
+           --pr puts the tail's centre on x=676 (690 - 676 - 4.5 = 9.5) -->
+      <span class="callout abs r down tail-r solid" style="--r:0;--y:14px;--pr:9.5px"><i></i>59 of 100 shifts</span>
+    </div>
+
+    <!-- X AXIS — --tx matches x(i) exactly -->
+    <div class="trend-x ax">
+      <span class="tick"    style="--tx:16">Feb</span>
+      <span class="tick"    style="--tx:148">Mar</span>
+      <span class="tick"    style="--tx:280">Apr</span>
+      <span class="tick"    style="--tx:412">May</span>
+      <span class="tick"    style="--tx:544">Jun</span>
+      <span class="tick on" style="--tx:676">Jul</span>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="note">Sample shape only &mdash; directional; replace with the article&rsquo;s own measured series.</div>
+    <div class="brand"><span class="dot"></span>Trainio</div>
+  </div>
+
+</div></body></html>

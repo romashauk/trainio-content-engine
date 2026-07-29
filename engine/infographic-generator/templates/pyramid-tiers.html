@@ -1,0 +1,168 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="_brand.css">
+<link rel="stylesheet" href="_charts.css">
+
+<!-- ===========================================================================
+     ARCHETYPE: pyramid-tiers
+     A 4-level hierarchy. Widest / most common ask at the BASE, rarest at the
+     APEX. Value sits inside the tier, the complete fact sits beside it, a
+     dashed leader joins the two, and a left-hand bracket groups the levels.
+
+     ----------------------------------------------------------------- SWAPPING
+     To reuse this for another article, change ONLY these five things:
+       1. .eyebrow / h1 / .foot .note copy
+       2. the four <text class="tval"> values inside the SVG   (1 in 3 …)
+       3. the four .fact blocks on the right   (.fh headline + .fd detail)
+       4. the two .grp-l group labels + the two bracket spans
+       5. nothing else — all geometry below is fixed and reusable for 4 tiers.
+     Need 3 or 5 tiers? Re-run the two formulas in the GEOMETRY block.
+
+     ----------------------------------------------------------------- GEOMETRY
+     SVG box 306 x 252, 1 unit = 1 CSS px, pyramid centre cx = 132.
+
+     (a) BAND HEIGHTS — 4 equal bands, 7px gaps:
+         h = (252 - 3*7) / 4 = 231/4 = 57.75
+         band k (k=0 apex … 3 base):  y_top = k*64.75,  y_bot = y_top + 57.75
+           b0   0.00 –  57.75   centre  28.875
+           b1  64.75 – 122.50   centre  93.625
+           b2 129.50 – 187.25   centre 158.375
+           b3 194.25 – 252.00   centre 223.125
+
+     (b) TIER WIDTHS — one straight-sided triangle, virtual apex at y = -135
+         (truncated so the top band is wide enough to hold its value):
+           halfwidth(y) = (y + 135) / (252 + 135) * 132 = (y + 135) * 0.341085
+         so the silhouette is a mathematically true pyramid.
+         WIDTH ENCODES RANK IN THE HIERARCHY, NOT MAGNITUDE — two levels can
+         share a value (both 1 in 10 here) and still step inward. The magnitude
+         is always stated in text inside the tier. Do not read width as a bar.
+
+     (c) ROUNDED CORNERS — each trapezoid is drawn inset by 4.5px and given a
+         9px stroke in its own fill colour with stroke-linejoin:round. That
+         restores the true outer edge and rounds every corner to r = 4.5.
+         Vertical inset 4.5; horizontal inset 4.5 * sqrt(1 + 0.341085^2) = 4.75.
+         Path points below are halfwidth(y_inset) - 4.75, mirrored about cx=132.
+
+     (d) LEADERS — one dashed line per tier, all converging on a shared rail.
+         start_x = cx + halfwidth(centre_y) + 9   (4.5 stroke + 4.5 of air)
+         every line ends at x = 297, chevron tip at 301.5.
+           b0 hw(28.875) = 55.89  -> 132+55.89 +9 = 196.9
+           b1 hw(93.625) = 77.98  -> 132+77.98 +9 = 219.0
+           b2 hw(158.375)= 100.06 -> 132+100.06+9 = 241.1
+           b3 hw(223.125)= 122.15 -> 132+122.15+9 = 263.2
+
+     (e) HORIZONTAL BUDGET (740px of content inside the 800px canvas)
+         group text 0–100 | bracket 106–118 | pyramid 120–426 | facts 436–740
+         Each .fd detail must fit ONE line at 304px (~48 characters) so every
+         fact is exactly two lines and sits square on its tier.
+     =========================================================================== -->
+
+<style>
+/* --- stage ------------------------------------------------------------- */
+h1{margin-bottom:18px}
+.pyr{position:relative;height:252px}
+
+/* --- left group column + bracket --------------------------------------- */
+.grp-l{position:absolute;left:0;width:100px;text-align:right;transform:translateY(-50%)}
+.grp-k{font-size:11px;font-weight:700;letter-spacing:.07em;color:var(--g600);line-height:1.2}
+.grp-s{font-size:11px;font-weight:500;color:var(--mut);line-height:1.32;margin-top:4px}
+.brk{position:absolute;left:106px;overflow:visible}
+.brk path{fill:none;stroke:var(--g300);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* --- the pyramid -------------------------------------------------------- */
+.pyr-svg{position:absolute;left:120px;top:0;overflow:visible}
+.tierp{stroke-width:9;stroke-linejoin:round}
+.t0{fill:var(--g300);stroke:var(--g300)}
+.t1{fill:var(--g500);stroke:var(--g500)}
+.t2{fill:var(--g600);stroke:var(--g600)}
+.t3{fill:var(--dark);stroke:var(--dark);filter:drop-shadow(0 10px 20px rgba(3,63,32,.20))}
+/* value type scales with the value — equal values keep equal type size */
+.tval{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;fill:#fff;letter-spacing:-.01em}
+.tval.ink{fill:var(--dark)}
+.tval.mid{font-size:23px}
+.tval.big{font-size:27px}
+.lead{stroke:var(--g300);stroke-width:1.5;stroke-dasharray:3 4;stroke-linecap:round}
+.tip{fill:none;stroke:var(--g300);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* --- right-hand facts --------------------------------------------------- */
+.fact{position:absolute;left:436px;width:304px;transform:translateY(-50%)}
+.fh{font-size:13px;font-weight:700;color:var(--ink);line-height:1.25}
+.fd{font-size:11.5px;font-weight:500;color:var(--mut);line-height:1.35;margin-top:3px}
+</style></head><body><div id="chart">
+
+<!-- SAMPLE CONTENT — placeholder shape, not a Trainio finding. Swap every tier
+     value, label and grouping for the article's own verified data. -->
+<div class="eyebrow"><i></i>SAMPLE DATA &middot; SWAP BEFORE SHIPPING</div>
+<h1>What new hires practice most, ranked by frequency</h1>
+
+<div class="pyr">
+
+  <!-- ========== left grouping: brackets + labels ========== -->
+  <!-- upper group spans b0+b1 : y 0 → 122.5, centre 61.25 -->
+  <div class="grp-l" style="top:61.25px">
+    <div class="grp-k">SPECIALIST</div>
+    <div class="grp-s">setting-specific, still high stakes</div>
+  </div>
+  <svg class="brk" style="top:0" width="12" height="122.5" viewBox="0 0 12 122.5">
+    <path d="M11 1 H5 A4 4 0 0 0 1 5 V117.5 A4 4 0 0 0 5 121.5 H11"/>
+  </svg>
+
+  <!-- lower group spans b2+b3 : y 129.5 → 252, centre 190.75 -->
+  <div class="grp-l" style="top:190.75px">
+    <div class="grp-k">EVERY SHIFT</div>
+    <div class="grp-s">happens to almost everyone, week one</div>
+  </div>
+  <svg class="brk" style="top:129.5px" width="12" height="122.5" viewBox="0 0 12 122.5">
+    <path d="M11 1 H5 A4 4 0 0 0 1 5 V117.5 A4 4 0 0 0 5 121.5 H11"/>
+  </svg>
+
+  <!-- ========== the pyramid ========== -->
+  <svg class="pyr-svg" width="306" height="252" viewBox="0 0 306 252">
+
+    <!-- apex — rarest ask -->
+    <path class="tierp t0" d="M89.17 4.5 L174.83 4.5 L191.46 53.25 L72.54 53.25 Z"/>
+    <text class="tval ink" x="132" y="28.875" text-anchor="middle" dominant-baseline="central">1 in 10</text>
+    <line class="lead" x1="196.9" y1="28.875" x2="297" y2="28.875"/>
+    <path class="tip" d="M297 24.875 L301.5 28.875 L297 32.875"/>
+
+    <path class="tierp t1" d="M67.08 69.25 L196.92 69.25 L213.54 118 L50.46 118 Z"/>
+    <text class="tval" x="132" y="93.625" text-anchor="middle" dominant-baseline="central">1 in 10</text>
+    <line class="lead" x1="219" y1="93.625" x2="297" y2="93.625"/>
+    <path class="tip" d="M297 89.625 L301.5 93.625 L297 97.625"/>
+
+    <path class="tierp t2" d="M45 134 L219 134 L235.63 182.75 L28.37 182.75 Z"/>
+    <text class="tval mid" x="132" y="158.375" text-anchor="middle" dominant-baseline="central">1 in 4</text>
+    <line class="lead" x1="241.1" y1="158.375" x2="297" y2="158.375"/>
+    <path class="tip" d="M297 154.375 L301.5 158.375 L297 162.375"/>
+
+    <!-- base — the widest, most common ask (the one dark tone in the ramp) -->
+    <path class="tierp t3" d="M22.91 198.75 L241.09 198.75 L257.72 247.5 L6.28 247.5 Z"/>
+    <text class="tval big" x="132" y="223.125" text-anchor="middle" dominant-baseline="central">1 in 3</text>
+    <line class="lead" x1="263.2" y1="223.125" x2="297" y2="223.125"/>
+    <path class="tip" d="M297 219.125 L301.5 223.125 L297 227.125"/>
+  </svg>
+
+  <!-- ========== right-hand facts, centred on each tier ========== -->
+  <div class="fact" style="top:28.875px">
+    <div class="fh">Speaking up to a senior colleague</div>
+    <div class="fd">Safety concerns &middot; escalating up &middot; handoff gaps</div>
+  </div>
+  <div class="fact" style="top:93.625px">
+    <div class="fh">End-of-life and goals-of-care talks</div>
+    <div class="fd">Hospice &middot; prognosis questions &middot; family disagreement</div>
+  </div>
+  <div class="fact" style="top:158.375px">
+    <div class="fh">Explaining a cost the patient didn&rsquo;t expect</div>
+    <div class="fd">Billing &middot; coverage denials &middot; treatment plans</div>
+  </div>
+  <div class="fact" style="top:223.125px">
+    <div class="fh">De-escalating an angry patient or family</div>
+    <div class="fd">Wait times &middot; missed callbacks &middot; &ldquo;nobody listens&rdquo;</div>
+  </div>
+
+</div>
+
+<div class="foot">
+  <div class="note">Sample shape only &mdash; replace with the article&rsquo;s own sourced hierarchy.</div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
+</div></body></html>
