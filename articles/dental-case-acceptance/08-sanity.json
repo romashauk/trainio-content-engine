@@ -1,0 +1,975 @@
+{
+  "_id": "drafts.dental-case-acceptance",
+  "_type": "post",
+  "title": "Dental Case Acceptance: The 3 Conversations That Decide It",
+  "slug": {
+    "_type": "slug",
+    "current": "dental-case-acceptance"
+  },
+  "headline": "Dental Case Acceptance: The 3 Conversations That Decide It",
+  "description": "Dental case acceptance lives or dies in three conversations — the chairside why, the money talk, the follow-up. How to measure yours and fix each one.",
+  "funnelStage": "MOFU",
+  "cta": "library",
+  "tags": [
+    "dental case acceptance",
+    "dental case acceptance rate",
+    "how to increase case acceptance",
+    "dental treatment plan presentation",
+    "dental front desk training",
+    "treatment acceptance"
+  ],
+  "date": "2026-07-21",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k4",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1",
+          "href": "https://www.henryscheinone.com/insights/blogs/dso-dental-practice-case-acceptance-rate/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "Ask ten practice owners their case acceptance rate and you'll get three confident answers, five guesses, and two honest shrugs. The benchmark data says the average practice gets a yes on "
+        },
+        {
+          "_type": "span",
+          "_key": "k2",
+          "marks": [
+            "k1"
+          ],
+          "text": "about 45% of presented treatment"
+        },
+        {
+          "_type": "span",
+          "_key": "k3",
+          "marks": [],
+          "text": ", while top performers run closer to 75% — a gap worth six figures in most practices. Here's the part the strategy listicles miss: case acceptance isn't one number you raise with one trick. It lives or dies in three specific conversations, and the fix depends entirely on which one is failing in your practice."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kf",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k6",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5",
+              "marks": [],
+              "text": "The average practice converts roughly 45% of presented treatment; top performers reach 70–80%. Measured by dollars instead of procedures, most rates drop further — big cases are what get declined."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k8",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7",
+              "marks": [],
+              "text": "Acceptance fails in one of three conversations: the chairside explanation (the patient never feels the why), the money talk (cost lands without options), or the follow-up (the \"let me think about it\" that nobody chases)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "ka",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k9",
+              "marks": [],
+              "text": "Cost is the top reason patients delay care — but how the number is delivered matters almost as much as the number itself."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kc",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kb",
+              "marks": [],
+              "text": "Diagnose which conversation kills your rate before buying anything: each failure point has a different fix."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "ke",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kd",
+              "marks": [],
+              "text": "Scripts help; rehearsal changes behavior. The practices that move the number train the conversations, not just the slides."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kh",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kg",
+          "marks": [],
+          "text": "What Is a Good Dental Case Acceptance Rate?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kj",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ki",
+          "marks": [],
+          "text": "Case acceptance rate is the share of diagnosed treatment your patients actually say yes to:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "km",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kk",
+          "marks": [
+            "strong"
+          ],
+          "text": "Case acceptance rate = (treatment accepted ÷ treatment presented) × 100"
+        },
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": " — tracked either by procedure count or by dollar value."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ks",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": "The honest benchmarks: the average practice accepts around "
+        },
+        {
+          "_type": "span",
+          "_key": "ko",
+          "marks": [
+            "strong"
+          ],
+          "text": "45% of presented treatment"
+        },
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [],
+          "text": ", and high performers sit at "
+        },
+        {
+          "_type": "span",
+          "_key": "kq",
+          "marks": [
+            "strong"
+          ],
+          "text": "70–80%"
+        },
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [],
+          "text": ". Measure by dollar value and most practices land lower still — practice-analytics platforms consistently show by-dollar acceptance in the 35–45% range, because the expensive cases (implants, full-arch, ortho) are exactly the ones that stall. That's also why a practice claiming \"85% acceptance\" is usually counting cleanings and fillings, then wondering where the production went."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ku",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [],
+          "text": "Run your own math below — the \"left on the table\" number is usually what turns case acceptance from a curiosity into this quarter's priority."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "kv",
+      "mode": "inline",
+      "title": "What does your case acceptance rate cost you?",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#dcac{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:820px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#dcac *{box-sizing:border-box}\n#dcac .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:dcacIn .5s ease both}\n@keyframes dcacIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#dcac .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--border)}\n#dcac .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}\n#dcac .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:dcacPulse 2.6s infinite}\n@keyframes dcacPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#dcac .hint{font-size:.8125rem;color:var(--ink-500)}\n#dcac .body{display:grid;grid-template-columns:1fr 1fr;gap:0}\n#dcac .inputs{padding:20px 22px;border-right:1px solid var(--border)}\n#dcac .field{margin-bottom:18px}\n#dcac .lab{display:flex;justify-content:space-between;align-items:baseline;font-size:.8125rem;font-weight:600;color:var(--ink-700);margin-bottom:8px}\n#dcac .lab .val{font-size:1rem;font-weight:700;color:var(--brand-700);font-variant-numeric:tabular-nums}\n#dcac input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--brand-600) var(--fill,50%),var(--brand-100) var(--fill,50%));outline:none;cursor:pointer}\n#dcac input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--brand-600);box-shadow:0 1px 4px rgb(18 18 18/.2);cursor:grab}\n#dcac input[type=range]:focus-visible{outline:2px solid var(--brand-600);outline-offset:3px}\n#dcac .scale{display:flex;justify-content:space-between;font-size:.6875rem;color:var(--ink-500);margin-top:5px}\n#dcac .bench{font-size:.75rem;color:var(--ink-500);margin-top:6px}\n#dcac .bench b{color:var(--brand-700);font-weight:600}\n#dcac .out{padding:20px 22px;background:var(--subtle);display:flex;flex-direction:column}\n#dcac .big{background:var(--brand-600);border-radius:var(--r-lg);padding:16px 18px;color:#fff;margin-bottom:12px}\n#dcac .big .bl{font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.85}\n#dcac .big .bv{font-size:1.8rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}\n#dcac .big .bs{font-size:.8125rem;opacity:.85;margin-top:2px}\n#dcac .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n#dcac .mini{background:#fff;border:1px solid var(--border);border-radius:var(--r-md);padding:11px 13px}\n#dcac .mini .ml{font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-500)}\n#dcac .mini .mv{font-size:1.1rem;font-weight:700;color:var(--brand-700);margin-top:3px;font-variant-numeric:tabular-nums}\n#dcac .mini .ms{font-size:.71rem;color:var(--ink-500);margin-top:1px}\n#dcac .note{font-size:.75rem;color:var(--ink-500);line-height:1.45;margin-top:auto;padding-top:12px}\n#dcac .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n@media(max-width:600px){#dcac .body{grid-template-columns:1fr}#dcac .inputs{border-right:0;border-bottom:1px solid var(--border)}}\n</style>\n<div id=\"dcac\">\n<h2 class=\"sr\">Interactive dental case acceptance calculator: set treatment plans presented per month, your acceptance rate, and average plan value to see accepted revenue and the annual revenue left on the table.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Case acceptance calculator</span><span class=\"hint\">drag the sliders — your numbers</span></div>\n  <div class=\"body\">\n    <div class=\"inputs\">\n      <div class=\"field\">\n        <div class=\"lab\"><span>Treatment plans presented / month</span><span class=\"val\" id=\"dcac-vplans\">40</span></div>\n        <input type=\"range\" id=\"dcac-plans\" min=\"10\" max=\"200\" step=\"5\" value=\"40\" aria-label=\"Treatment plans presented per month\">\n        <div class=\"scale\"><span>10</span><span>200</span></div>\n      </div>\n      <div class=\"field\">\n        <div class=\"lab\"><span>Acceptance rate</span><span class=\"val\" id=\"dcac-vrate\">45%</span></div>\n        <input type=\"range\" id=\"dcac-rate\" min=\"10\" max=\"95\" step=\"1\" value=\"45\" aria-label=\"Case acceptance rate percent\">\n        <div class=\"scale\"><span>10%</span><span>95%</span></div>\n        <div class=\"bench\">Average: <b>~45%</b> · top performers: <b>70–80%</b></div>\n      </div>\n      <div class=\"field\">\n        <div class=\"lab\"><span>Average plan value</span><span class=\"val\" id=\"dcac-vvalue\">$1,800</span></div>\n        <input type=\"range\" id=\"dcac-value\" min=\"300\" max=\"8000\" step=\"100\" value=\"1800\" aria-label=\"Average treatment plan value in dollars\">\n        <div class=\"scale\"><span>$300</span><span>$8,000</span></div>\n      </div>\n    </div>\n    <div class=\"out\">\n      <div class=\"big\">\n        <div class=\"bl\">Left on the table each year</div>\n        <div class=\"bv\" id=\"dcac-left\">$475,200</div>\n        <div class=\"bs\" id=\"dcac-lefts\">22 declined or stalled plans / month</div>\n      </div>\n      <div class=\"row2\">\n        <div class=\"mini\"><div class=\"ml\">Accepted now</div><div class=\"mv\" id=\"dcac-now\">$32,400 / mo</div><div class=\"ms\" id=\"dcac-nows\">18 plans</div></div>\n        <div class=\"mini\"><div class=\"ml\">At +10 points</div><div class=\"mv\" id=\"dcac-plus\">+$86,400 / yr</div><div class=\"ms\" id=\"dcac-pluss\">≈ 4 more yeses / mo</div></div>\n      </div>\n      <div class=\"note\">Estimates use your inputs only. Benchmarks: ~45% average acceptance, 70–80% top performers (Henry Schein One DSO data); large cases decline most.</div>\n    </div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var root=document.getElementById('dcac'); if(!root) return;\n  var plans=root.querySelector('#dcac-plans'), rate=root.querySelector('#dcac-rate'), value=root.querySelector('#dcac-value');\n  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US');};\n  function fill(el){var p=(el.value-el.min)/(el.max-el.min)*100;el.style.setProperty('--fill',p+'%');}\n  function calc(){\n    var P=+plans.value, R=+rate.value/100, V=+value.value;\n    var acc=P*R, dec=P-acc;\n    root.querySelector('#dcac-vplans').textContent=P;\n    root.querySelector('#dcac-vrate').textContent=Math.round(R*100)+'%';\n    root.querySelector('#dcac-vvalue').textContent=fmt(V);\n    root.querySelector('#dcac-left').textContent=fmt(dec*V*12);\n    root.querySelector('#dcac-lefts').textContent=Math.round(dec)+' declined or stalled plans / month';\n    root.querySelector('#dcac-now').textContent=fmt(acc*V)+' / mo';\n    root.querySelector('#dcac-nows').textContent=Math.round(acc)+' plans';\n    var extra=Math.min(.10,1-R);\n    root.querySelector('#dcac-plus').textContent='+'+fmt(P*extra*V*12)+' / yr';\n    root.querySelector('#dcac-pluss').textContent='≈ '+Math.round(P*extra)+' more yeses / mo';\n    [plans,rate,value].forEach(fill);\n  }\n  [plans,rate,value].forEach(function(el){el.addEventListener('input',calc);});\n  calc();\n})();\n</script>",
+      "_fallbackFile": "inline-1-acceptance-calculator.png",
+      "_fallbackAlt": "an interactive calculator that turns treatment plans presented, acceptance rate, and average plan value into accepted revenue and the annual revenue left on the table"
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": "Case Acceptance Dies in One of Three Conversations"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kz",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": "A declined treatment plan almost always traces back to one of three moments — and they belong to different people in your practice. Fixing the wrong one is how practices spend a year on new imaging software when the actual leak was at the front desk. Use the diagnostic below, then read the conversation that sounds like yours."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k10",
+      "mode": "inline",
+      "title": "Which conversation is costing you cases?",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#dcax{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:820px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#dcax *{box-sizing:border-box}\n#dcax .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:dcaxIn .5s ease both}\n@keyframes dcaxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#dcax .head{padding:16px 22px;border-bottom:1px solid var(--border)}\n#dcax .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}\n#dcax .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:dcaxPulse 2.6s infinite}\n@keyframes dcaxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#dcax .tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--border)}\n#dcax .tab{position:relative;font-family:inherit;border:0;background:transparent;padding:14px 10px 13px;cursor:pointer;text-align:center;transition:background .15s;border-right:1px solid var(--border)}\n#dcax .tab:last-child{border-right:0}\n#dcax .tab:hover{background:var(--brand-50)}\n#dcax .tab:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}\n#dcax .tab .k{display:block;width:30px;height:30px;margin:0 auto 7px;border-radius:9px;background:var(--brand-50);color:var(--brand-700);font-size:.9375rem;font-weight:700;line-height:30px}\n#dcax .tab.active .k{background:var(--brand-600);color:#fff}\n#dcax .tab .tt{font-size:.8125rem;font-weight:600;color:var(--ink-700);line-height:1.2}\n#dcax .tab .ts{font-size:.6875rem;color:var(--ink-500);margin-top:2px}\n#dcax .tab.active .tt{color:var(--brand-700)}\n#dcax .tab.active:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--brand-600)}\n#dcax .detail{padding:20px 24px 22px;animation:dcaxIn .4s ease both}\n#dcax .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .18s,transform .18s}\n#dcax .who{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#dcax .dname{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 12px}\n#dcax .row{margin:0 0 12px}\n#dcax .lab{font-size:.6875rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--brand-600);margin:0 0 3px}\n#dcax .val{font-size:.9375rem;line-height:1.55;color:var(--ink-700);margin:0}\n#dcax .fix{background:var(--brand-50);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}\n#dcax .fix .lab{color:var(--brand-700)}\n#dcax .fix .val{color:var(--ink-900)}\n#dcax .fix a{color:var(--brand-700);font-weight:600;text-decoration:underline;text-underline-offset:2px}\n#dcax .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n@media(max-width:540px){#dcax .tab .ts{display:none}}\n</style>\n<div id=\"dcax\">\n<h2 class=\"sr\">Interactive diagnostic of the three conversations where dental case acceptance fails — the chairside why, the money talk, and the silent no — with the symptom, cause, and fix for each.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Which conversation is costing you cases?</span></div>\n  <div class=\"tabs\" id=\"dcax-tabs\" role=\"tablist\"></div>\n  <div class=\"detail\" id=\"dcax-detail\" role=\"tabpanel\"></div>\n</div></div>\n<script>\n(function(){\n  var P=[\n    {k:'1',t:'The chairside why',s:'dentist · hygienist',who:'Chairside — dentist & hygienist',name:'The patient never feels the why',\n     sym:'Patients nod along to the diagnosis, then decline or defer anything that doesn’t hurt yet.',\n     cause:'The clinical explanation never became a personal reason. Jargon plus no visual reads as optional — \"watch it\" wins by default.',\n     fix:'Show the photo or x-ray and let the image argue. State the stakes in plain words — what happens if they wait. Then teach-back: \"what’s your understanding of what we’d do?\" Practice <a href=\"/library/patient-education/explain-a-care-plan-a-client-resists\">the resistant-patient explanation</a> and <a href=\"/library/enrollment-acceptance/present-a-treatment-plan-and-earn-acceptance\">the plan presentation that earns a yes</a>.'},\n    {k:'2',t:'The money talk',s:'front desk · TC',who:'Front desk & treatment coordinator',name:'Cost lands without options',\n     sym:'Enthusiasm chairside — then the case dies at the desk within four minutes.',\n     cause:'Cost is the top reason patients delay care, and delivery compounds it: a hesitant quote reads as negotiable, insurance fog reads as \"wait,\" a total without options reads as take-it-or-leave-it.',\n     fix:'Say the number matter-of-factly with the monthly option in the same breath (\"$4,200 — or about $180 a month\"). Have the insurance answer ready. Rehearse <a href=\"/library/payments-collections/ask-for-a-copay-without-the-awkwardness\">the payment ask</a> and <a href=\"/library/scheduling-access/turn-a-price-shopping-call-into-a-booking\">the price-shopping call</a> until the delivery is steady.'},\n    {k:'3',t:'The silent no',s:'follow-up',who:'Follow-up — whole team',name:'\"Let me think about it\" — then nothing',\n     sym:'A five-figure pile of unscheduled treatment nobody looks at.',\n     cause:'The patient left without an appointment, the decision decayed, and no one called. \"Think about it\" is rarely a no — it’s an unanswered question you didn’t hear.',\n     fix:'Try to schedule before they stand up (\"let’s hold a spot while you decide\"). Then a real cadence — 48 hours, two weeks, six weeks — that asks what gave them pause instead of repeating the pitch. Practice <a href=\"/library/scheduling-access/win-back-a-patient-who-wants-to-cancel\">the win-back conversation</a> so it sounds like care, not collections.'}\n  ];\n  var root=document.getElementById('dcax'); if(!root) return;\n  var tabs=root.querySelector('#dcax-tabs'), detail=root.querySelector('#dcax-detail');\n  var html=''; P.forEach(function(p,i){html+='<button class=\"tab\" role=\"tab\" data-i=\"'+i+'\" aria-selected=\"false\"><span class=\"k\">'+p.k+'</span><span class=\"tt\">'+p.t+'</span><span class=\"ts\">'+p.s+'</span></button>';});\n  tabs.innerHTML=html;\n  var els=Array.prototype.slice.call(root.querySelectorAll('.tab'));\n  function paint(i){var p=P[i];\n    detail.innerHTML='<span class=\"who\">'+p.who+'</span><h3 class=\"dname\">'+p.name+'</h3>'+\n      '<div class=\"row\"><p class=\"lab\">The symptom</p><p class=\"val\">'+p.sym+'</p></div>'+\n      '<div class=\"row\"><p class=\"lab\">What’s actually happening</p><p class=\"val\">'+p.cause+'</p></div>'+\n      '<div class=\"fix\"><p class=\"lab\">The fix</p><p class=\"val\">'+p.fix+'</p></div>';}\n  function show(i,animate){\n    els.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-selected',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},110);}\n    else paint(i);\n  }\n  els.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "_fallbackFile": "inline-2-three-conversations.png",
+      "_fallbackAlt": "an interactive diagnostic of the three conversations where dental case acceptance fails — the chairside why, the money talk, and the silent no — with the symptom, cause, and fix for each"
+    },
+    {
+      "_type": "block",
+      "_key": "k12",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [],
+          "text": "Conversation 1: the chairside why"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k15",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k13",
+          "marks": [
+            "strong"
+          ],
+          "text": "The symptom:"
+        },
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [],
+          "text": " patients nod along to the diagnosis, then decline or defer anything that doesn't hurt yet."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k16",
+          "marks": [
+            "strong"
+          ],
+          "text": "What's actually happening:"
+        },
+        {
+          "_type": "span",
+          "_key": "k17",
+          "marks": [],
+          "text": " the clinical explanation never became a personal reason. \"Distal decay on 30 approaching the pulp\" is a fact; \"this tooth is one bad week from a root canal, and right now it's a filling\" is a decision. When the why arrives in jargon, without a visual, the patient hears "
+        },
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [
+            "em"
+          ],
+          "text": "optional"
+        },
+        {
+          "_type": "span",
+          "_key": "k19",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1j",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1d",
+          "href": "/library/patient-education/explain-a-care-plan-a-client-resists"
+        },
+        {
+          "_type": "link",
+          "_key": "k1g",
+          "href": "/library/enrollment-acceptance/present-a-treatment-plan-and-earn-acceptance"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1b",
+          "marks": [
+            "strong"
+          ],
+          "text": "The fix:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1c",
+          "marks": [],
+          "text": " show, don't tell — the intraoral photo or x-ray on screen does more convincing than any monologue. State the stakes in plain language, including what happens if they wait. Then confirm it landed: \"what's your understanding of what we'd be doing?\" If they can't say it back, the case isn't accepted no matter what the schedule says. This presentation is a rehearsable skill — practice "
+        },
+        {
+          "_type": "span",
+          "_key": "k1e",
+          "marks": [
+            "k1d"
+          ],
+          "text": "explaining a plan a patient resists"
+        },
+        {
+          "_type": "span",
+          "_key": "k1f",
+          "marks": [],
+          "text": " and "
+        },
+        {
+          "_type": "span",
+          "_key": "k1h",
+          "marks": [
+            "k1g"
+          ],
+          "text": "presenting a plan that earns a yes"
+        },
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [],
+          "text": " before the next big case, not during it."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1l",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1k",
+          "marks": [],
+          "text": "Conversation 2: the money talk"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1m",
+          "marks": [
+            "strong"
+          ],
+          "text": "The symptom:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1n",
+          "marks": [],
+          "text": " enthusiasm chairside, then the case dies at the front desk within four minutes."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1r",
+          "href": "https://www.ada.org/resources/research/health-policy-institute/coverage-access-outcomes"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1p",
+          "marks": [
+            "strong"
+          ],
+          "text": "What's actually happening:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [],
+          "text": " cost is the top reason patients delay care — "
+        },
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [
+            "k1r"
+          ],
+          "text": "ADA Health Policy Institute data"
+        },
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": " puts affordability ahead of fear and access, with roughly one in four adults putting off care over cost. But the delivery compounds the number: a hesitant, apologetic quote reads as negotiable, insurance confusion reads as a reason to wait, and a total presented without options reads as take-it-or-leave-it."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k23",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1x",
+          "href": "/library/payments-collections/ask-for-a-copay-without-the-awkwardness"
+        },
+        {
+          "_type": "link",
+          "_key": "k20",
+          "href": "/library/scheduling-access/turn-a-price-shopping-call-into-a-booking"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [
+            "strong"
+          ],
+          "text": "The fix:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1w",
+          "marks": [],
+          "text": " the money conversation deserves the same preparation as the clinical one. State the number matter-of-factly, put the monthly option in the same breath as the total (\"$4,200, or about $180 a month\"), and have the insurance answer ready instead of promising a callback. This is a front-desk and treatment-coordinator skill, and it's trainable — rehearse "
+        },
+        {
+          "_type": "span",
+          "_key": "k1y",
+          "marks": [
+            "k1x"
+          ],
+          "text": "the payment ask"
+        },
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [],
+          "text": " and "
+        },
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [
+            "k20"
+          ],
+          "text": "the price-shopping call"
+        },
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [],
+          "text": " until the delivery is as steady as the diagnosis."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k25",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k24",
+          "marks": [],
+          "text": "Conversation 3: the silent no"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k28",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [
+            "strong"
+          ],
+          "text": "The symptom:"
+        },
+        {
+          "_type": "span",
+          "_key": "k27",
+          "marks": [],
+          "text": " \"let me think about it\" — and then nothing, forever. A five-figure pile of unscheduled treatment nobody looks at."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [
+            "strong"
+          ],
+          "text": "What's actually happening:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2a",
+          "marks": [],
+          "text": " the patient left without an appointment, the decision decayed, and no one called. \"Think about it\" is rarely a no; it's an unanswered question you didn't get to hear."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2h",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2e",
+          "href": "/library/scheduling-access/win-back-a-patient-who-wants-to-cancel"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2c",
+          "marks": [
+            "strong"
+          ],
+          "text": "The fix:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": " first, try to schedule before they stand up — \"let's hold a spot while you decide; we can always move it.\" Then run a real follow-up cadence (48 hours, two weeks, six weeks) that asks the question instead of repeating the pitch: \"when we talked, what gave you pause?\" That win-back conversation has its own skill curve — "
+        },
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [
+            "k2e"
+          ],
+          "text": "practice it"
+        },
+        {
+          "_type": "span",
+          "_key": "k2g",
+          "marks": [],
+          "text": " so it sounds like care, not collections."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2j",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2i",
+          "marks": [],
+          "text": "Five Ways to Increase Case Acceptance (That Compound)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [
+            "strong"
+          ],
+          "text": "1. Measure by dollars, not procedures."
+        },
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [],
+          "text": " Count-based acceptance flatters you; dollar-based acceptance tells you where the production leak is. Track both monthly, segmented by provider and by which of the three conversations the case died in."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [
+            "strong"
+          ],
+          "text": "2. Let the image make the argument."
+        },
+        {
+          "_type": "span",
+          "_key": "k2o",
+          "marks": [],
+          "text": " A patient who sees the fracture on screen stops treating the diagnosis as your opinion. Co-diagnosis — \"look at this with me\" — turns the chairside why from a lecture into a shared conclusion."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2q",
+          "marks": [
+            "strong"
+          ],
+          "text": "3. Present options, not ultimatums."
+        },
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [],
+          "text": " Good-better-best framing keeps the patient in the driver's seat and keeps a declined premium option from becoming a declined everything. One decision at a time; phase large plans."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k36",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2v",
+          "href": "https://www.trainio.ai"
+        },
+        {
+          "_type": "link",
+          "_key": "k30",
+          "href": "/blog/role-play-scenarios-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k33",
+          "href": "/solutions/dental-front-office"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2t",
+          "marks": [
+            "strong"
+          ],
+          "text": "4. Train the conversations, not just the scripts."
+        },
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [],
+          "text": " Every practice has the script; the gap is delivery under pressure — the skeptical patient, the sticker shock, the \"I'll think about it.\" This is where teams use "
+        },
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [
+            "k2v"
+          ],
+          "text": "Trainio"
+        },
+        {
+          "_type": "span",
+          "_key": "k2x",
+          "marks": [],
+          "text": ": staff rehearse these exact conversations out loud with an AI patient persona and get scored, private feedback before the real case walks in. One training director we spoke with wanted providers to practice presenting plan options right after a diagnostic — holding the clinical process "
+        },
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [
+            "em"
+          ],
+          "text": "and"
+        },
+        {
+          "_type": "span",
+          "_key": "k2z",
+          "marks": [],
+          "text": " earning the yes — against a rubric. That's this skill, and rehearsal is how it sticks; our "
+        },
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [
+            "k30"
+          ],
+          "text": "role-play scenarios guide"
+        },
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [],
+          "text": " shows the format, and "
+        },
+        {
+          "_type": "span",
+          "_key": "k34",
+          "marks": [
+            "k33"
+          ],
+          "text": "dental front-office teams"
+        },
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": " get scenario sets built for exactly these moments."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k39",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [
+            "strong"
+          ],
+          "text": "5. Make same-day the default."
+        },
+        {
+          "_type": "span",
+          "_key": "k38",
+          "marks": [],
+          "text": " Same-day scheduling of the first visit, financing pre-approval while they're in the chair, the deposit option at the desk. Every day between the yes-in-their-head and the appointment on the books is a day the silent no grows."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3b",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [],
+          "text": "How to Track It Without Lying to Yourself"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3k",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3h",
+          "href": "/blog/healthcare-customer-service-training"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3c",
+          "marks": [],
+          "text": "Keep the measurement boring and consistent: "
+        },
+        {
+          "_type": "span",
+          "_key": "k3d",
+          "marks": [
+            "strong"
+          ],
+          "text": "(accepted ÷ presented) × 100"
+        },
+        {
+          "_type": "span",
+          "_key": "k3e",
+          "marks": [],
+          "text": ", computed monthly, by dollars "
+        },
+        {
+          "_type": "span",
+          "_key": "k3f",
+          "marks": [
+            "em"
+          ],
+          "text": "and"
+        },
+        {
+          "_type": "span",
+          "_key": "k3g",
+          "marks": [],
+          "text": " by count. Then add the diagnostic layer the software won't give you: for every declined or stalled case over a threshold (say $1,500), tag which conversation it died in — chairside, money, or follow-up. Three months of tags tells you exactly where to spend training time, and it's usually not where the team guessed. Practices that do this stop buying generic \"case acceptance\" fixes and start fixing their actual leak — the same discipline our "
+        },
+        {
+          "_type": "span",
+          "_key": "k3i",
+          "marks": [
+            "k3h"
+          ],
+          "text": "healthcare customer service training guide"
+        },
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [],
+          "text": " applies to the front desk at large."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k3l",
+      "q": "What is a good dental case acceptance rate?",
+      "a": "The average practice accepts about 45% of presented treatment; strong performers run 70–80%. Measured by dollar value, typical acceptance drops to roughly 35–45%, because large cases are declined most. A useful target: track your own by-dollar baseline for a quarter, then work to raise it ten points by fixing the conversation — chairside, money, or follow-up — where your cases actually die."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3m",
+      "q": "How do you calculate case acceptance rate?",
+      "a": "Divide treatment accepted by treatment presented in the same period and multiply by 100. Run it two ways: by procedure count and by dollar value. The dollar version is the honest one — a practice can accept 80% of procedures while accepting less than half the dollars, which means the big cases are stalling. Monthly tracking, segmented by provider, catches the pattern early."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3n",
+      "q": "Why do patients decline dental treatment?",
+      "a": "Cost leads — ADA Health Policy Institute research shows affordability is the top reason adults delay dental care, with about one in four putting it off over cost. But the next tier is communication: the patient never felt the urgency of a problem that doesn't hurt, the price arrived without options, or they left \"to think\" and nobody followed up. Most declines are one of those three conversations failing, not a hard no."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3o",
+      "q": "How can the front desk improve case acceptance?",
+      "a": "The front desk owns two of the three deciding moments: the money conversation and the follow-up. Train them to deliver numbers matter-of-factly with a monthly option in the same breath, to answer insurance questions on the spot, to attempt scheduling before the patient leaves, and to run a follow-up cadence that asks what gave the patient pause. Rehearsing those conversations — not just reading scripts — is what changes the number."
+    }
+  ]
+}

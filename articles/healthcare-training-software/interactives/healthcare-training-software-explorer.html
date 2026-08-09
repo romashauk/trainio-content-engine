@@ -1,0 +1,78 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#htsx{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#htsx *{box-sizing:border-box}
+#htsx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:htsxIn .5s ease both}
+@keyframes htsxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#htsx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}
+#htsx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}
+#htsx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:htsxPulse 2.6s infinite}
+@keyframes htsxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#htsx .count{font-size:.8125rem;color:var(--ink-500)}
+#htsx .body{display:grid;grid-template-columns:230px 1fr;gap:0}
+#htsx .steps{border-right:1px solid var(--border);padding:10px}
+#htsx .step{display:block;width:100%;text-align:left;font-family:inherit;border:0;background:transparent;border-radius:var(--r-md);padding:12px 12px;cursor:pointer;transition:background .15s;margin-bottom:2px}
+#htsx .step:hover{background:var(--brand-50)}
+#htsx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}
+#htsx .step.active{background:var(--brand-600)}
+#htsx .step .t{font-size:.9375rem;font-weight:600;color:var(--ink-900);line-height:1.25}
+#htsx .step.active .t{color:#fff}
+#htsx .step .s{font-size:.75rem;color:var(--ink-500);margin-top:3px}
+#htsx .step.active .s{color:rgba(255,255,255,.8)}
+#htsx .detail{padding:22px 24px;animation:htsxIn .4s ease both}
+#htsx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}
+#htsx .job{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}
+#htsx .dname{font-size:1.35rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}
+#htsx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}
+#htsx .tools{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 14px}
+#htsx .tool{font-size:.8125rem;font-weight:600;color:var(--brand-700);background:var(--brand-50);border:1px solid var(--brand-100);border-radius:999px;padding:5px 12px}
+#htsx .who{font-size:.9375rem;line-height:1.55;color:var(--ink-700);background:var(--subtle);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}
+#htsx .who b{color:var(--brand-700);font-weight:600}
+#htsx .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:560px){#htsx .body{grid-template-columns:1fr}#htsx .steps{border-right:0;border-bottom:1px solid var(--border);display:flex;gap:6px}#htsx .step{flex:1}#htsx .step .s{display:none}}
+</style>
+<div id="htsx">
+<h2 class="sr">Interactive explorer of the three types of healthcare training software. Select a type to see the job it does, the healthcare-native tools, and who it's for.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>Healthcare training software · the 3 types</span><span class="count">by the job it does</span></div>
+  <div class="body">
+    <div class="steps" id="htsx-steps"></div>
+    <div class="detail" id="htsx-detail"></div>
+  </div>
+</div></div>
+<script>
+(function(){
+  var S=[
+    {n:'Compliance & workforce LMS',sub:'Deliver · track · prove',job:'The system of record',
+     w:'Assigns required training, tracks completion to the individual, and produces the audit trail a surveyor asks for. Every module ties to a regulation (HIPAA, OSHA, CMS, Joint Commission). This is what most teams already own.',
+     tools:['Relias','HealthStream','MedTrainer','CareAcademy'],
+     who:'For <b>accredited organizations</b> that need to assign, document, and prove compliance training. If you can\'t show a surveyor who completed what, this is the gap.'},
+    {n:'Clinical skills & CE',sub:'Build clinical competency',job:'Clinical content',
+     w:'Delivers accredited continuing education and builds clinical competency — depth in specific disciplines (rehab, PT, MSK), plus patient-education content clinicians can assign.',
+     tools:['MedBridge'],
+     who:'For <b>rehab, therapy, and clinical teams</b> that need accredited CE and clinical skill-building — not compliance admin or soft-skills practice.'},
+    {n:'The practice layer',sub:'Build soft skills',job:'Readiness, not completion',
+     w:'Builds the soft skills completion can\'t — de-escalation, hard conversations, patient communication — through realistic rehearsal with feedback. A layer you add alongside your LMS, not instead of it.',
+     tools:['Trainio'],
+     who:'For teams whose staff <b>pass the modules but freeze in real conversations</b>. It won\'t track your OSHA training — it makes people ready for the moment that isn\'t in a slide deck.'}
+  ];
+  var root=document.getElementById('htsx'); if(!root) return;
+  var stepsEl=root.querySelector('#htsx-steps'), detail=root.querySelector('#htsx-detail');
+  var html=''; S.forEach(function(s,i){html+='<button class="step" data-i="'+i+'" aria-pressed="false"><span class="t">'+s.n+'</span><span class="s">'+s.sub+'</span></button>';});
+  stepsEl.innerHTML=html;
+  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));
+  function paint(i){var s=S[i];
+    detail.innerHTML='<span class="job">'+s.job+'</span><h3 class="dname">'+s.n+'</h3><p class="dwhat">'+s.w+'</p><div class="tools">'+s.tools.map(function(t){return '<span class="tool">'+t+'</span>';}).join('')+'</div><p class="who">'+s.who+'</p>';}
+  function show(i,animate){
+    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}
+    else paint(i);
+  }
+  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

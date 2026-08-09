@@ -1,0 +1,916 @@
+{
+  "_id": "drafts.patient-reviews",
+  "_type": "post",
+  "title": "How to Ask Patients for Reviews (and Answer the Bad Ones)",
+  "slug": {
+    "_type": "slug",
+    "current": "patient-reviews"
+  },
+  "headline": "How to Ask Patients for Reviews (and Answer the Bad Ones)",
+  "description": "Scripts to ask patients for reviews, HIPAA-safe replies to the bad ones, the 2024 FTC rules, and the conversations that write bad reviews.",
+  "funnelStage": "MOFU",
+  "cta": "library",
+  "tags": [
+    "how to ask patients for reviews",
+    "how to respond to negative patient reviews",
+    "negative patient reviews",
+    "google reviews for doctors",
+    "patient review response templates",
+    "healthcare reputation management"
+  ],
+  "date": "2026-08-03",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "A practice's reviews get read twice as carefully as its website, and written far less carefully than either. Most teams handle them backwards: nobody asks the happy patients, and then somebody with admin access answers an angry review at 9pm and creates a federal privacy problem on top of a reputation one. This guide covers both halves — the words that get more reviews, and the replies that won't cost you $30,000 — plus the part no reviews guide mentions: the conversation that wrote the bad review in the first place."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "ka",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "Asking is legal and it works — but since October 2024 the FTC bans incentives tied to what the review says, and suppressing negative reviews with it."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Never confirm anyone is a patient in a public reply. A New Jersey practice paid $30,000 after answering negative reviews with diagnosis details."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "The ask works at checkout, from the person who had the good interaction, with the link already in the patient's phone. Signage doesn't ask; people do."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "Most one-star reviews are transcripts of a single failed conversation — the wait, the surprise bill, the front-desk tone. Fix the conversation and the listing follows."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kc",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kb",
+          "marks": [],
+          "text": "Why reviews decide who gets the call"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kk",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ke",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6263574/"
+        },
+        {
+          "_type": "link",
+          "_key": "kh",
+          "href": "/blog/how-to-improve-patient-experience"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "Patients pick from the listing before they ever see the lobby. In a survey cited by "
+        },
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [
+            "ke"
+          ],
+          "text": "Cooper (2018) in *Clinical Orthopaedics and Related Research*"
+        },
+        {
+          "_type": "span",
+          "_key": "kg",
+          "marks": [],
+          "text": ", 59% of patients called physician rating sites important when choosing a new doctor — and that was 2012, before reviews swallowed local search. The review column is now part of "
+        },
+        {
+          "_type": "span",
+          "_key": "ki",
+          "marks": [
+            "kh"
+          ],
+          "text": "patient experience"
+        },
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [],
+          "text": " whether a practice manages it or not. The only choice is whether it's managed on purpose."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "km",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": "The rules before the tactics"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ko",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": "Two bodies of law sit on top of this topic, and both changed the game recently enough that most advice online predates them."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kq",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [],
+          "text": "What you can't offer"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kv",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ks",
+          "href": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [],
+          "text": "Since October 21, 2024, the FTC's "
+        },
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [
+            "ks"
+          ],
+          "text": "rule on consumer reviews and testimonials"
+        },
+        {
+          "_type": "span",
+          "_key": "ku",
+          "marks": [],
+          "text": " (16 CFR Part 465) bans providing compensation or incentives conditioned on a review expressing a particular sentiment — positive or negative. \"Leave us a five-star review for a gift card\" is now a federal violation, not a growth hack. The rule also targets review suppression: threatening or intimidating people to take reviews down. You can still ask everyone, reward no one, and let the reviews land as they land."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": "What you can't say"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kz",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": "HIPAA doesn't stop at the clinic door. A public reply that includes anything about a person's care — their diagnosis, their visit, even the fact that they showed up — is a disclosure of protected health information. That's the trap in responding while angry: the review already named details, so confirming them feels harmless. It isn't, and the enforcement section below shows what it costs."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k11",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k10",
+          "marks": [],
+          "text": "How to ask patients for reviews"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": "Ask at the end of a good visit, in person, from the person the patient actually dealt with — then send the link immediately by text or email so the review is two taps away. Ask everyone the same way, attach no reward, and make it easy. That's the entire method; everything else is wording."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k15",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [],
+          "text": "The moment and the messenger"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k17",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k16",
+          "marks": [],
+          "text": "The best ask follows a visibly good interaction: the hygienist the patient laughed with, the front-desk coordinator who fixed the billing mix-up. Not the doctor rushing to the next room, and not a card in a bag. If the moment was bad, don't ask — fix it first, then maybe ask next visit."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k19",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [],
+          "text": "The words (in person)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1c",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1a",
+          "marks": [
+            "strong"
+          ],
+          "text": "Say:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1b",
+          "marks": [],
+          "text": " \"If today went well, would you mind leaving us a review? It genuinely helps other patients find us — I can text you the link right now.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1d",
+          "marks": [
+            "strong"
+          ],
+          "text": "After fixing a problem:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1e",
+          "marks": [],
+          "text": " \"I'm glad we could sort that out. If you ever have a minute, a review means a lot to a practice our size.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1h",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [],
+          "text": "The follow-up (text and email)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [
+            "strong"
+          ],
+          "text": "Text, same day:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1j",
+          "marks": [],
+          "text": " \"Thank you for visiting [Practice] today! If you have a minute, we'd be grateful for a quick review: [link]. It helps other patients find us. — [First name]\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1n",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [
+            "strong"
+          ],
+          "text": "Email, next morning — subject \"One quick favor?\":"
+        },
+        {
+          "_type": "span",
+          "_key": "k1m",
+          "marks": [],
+          "text": " \"Hi [Name], thanks for coming in yesterday. If you were happy with your visit, would you leave us a short review? It takes about a minute: [link]. If anything wasn't right, reply to this email instead — I read every one. — [Manager], [Practice]\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1o",
+          "marks": [],
+          "text": "That last line matters: it gives unhappy patients a private path, honestly offered. What it must never become is a filter that routes only happy patients to Google — asking selectively based on predicted sentiment is review gating, and it's exactly the behavior the FTC rule and the platforms' own policies exist to catch."
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k12kw",
+      "alt": "A front-desk coordinator helping a patient open the review link on his phone",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-c25bc73c894a0b75dc12e0ebdfca945a05a507ff-2752x1536-jpg"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k1r",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [],
+          "text": "How to respond to negative patient reviews without a HIPAA violation"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [],
+          "text": "Respond once, publicly, generically: thank them, say privacy law prevents discussing anyone's care, and move the conversation to a phone number. Never confirm the reviewer was a patient, never mention their visit, and never explain your side of the clinical story — no matter what details they posted first."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1z",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1v",
+          "href": "https://www.hipaajournal.com/30000-penalty-disclosing-phi-online-negative-reviews/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1u",
+          "marks": [],
+          "text": "The enforcement is real. In June 2023, the HHS Office for Civil Rights settled with Manasa Health Center, a New Jersey psychiatric practice, for "
+        },
+        {
+          "_type": "span",
+          "_key": "k1w",
+          "marks": [
+            "k1v"
+          ],
+          "text": "$30,000 after it answered negative Google reviews with patients' diagnosis and treatment information"
+        },
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": " — four patients in all, plus a corrective action plan with two years of monitoring. And the violation starts earlier than most people think: "
+        },
+        {
+          "_type": "span",
+          "_key": "k1y",
+          "marks": [
+            "strong"
+          ],
+          "text": "replying \"we're sorry your appointment ran late\" confirms the reviewer was your patient — that confirmation is itself the disclosure."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k21",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k20",
+          "marks": [],
+          "text": "The reply that works in public"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k24",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [
+            "strong"
+          ],
+          "text": "Any complaint:"
+        },
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [],
+          "text": " \"Thank you for taking the time to share this. We take feedback seriously, but federal privacy law doesn't allow us to discuss anyone's care — or confirm whether someone has been our patient — in a public reply. Please call [Name] at [number]; we'd like to understand what happened and make it right.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k27",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k25",
+          "marks": [
+            "strong"
+          ],
+          "text": "A service complaint (wait, phones, front desk):"
+        },
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [],
+          "text": " \"We're sorry to read about a frustrating experience. We're always working on wait times and communication, and we'd genuinely like the details — privacy rules keep us from discussing anything specific here, so please reach [Name] at [number].\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [],
+          "text": "Notice what both do: they answer the real audience — future patients reading how you handle criticism while giving the "
+        },
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [
+            "em"
+          ],
+          "text": "reviewer"
+        },
+        {
+          "_type": "span",
+          "_key": "k2a",
+          "marks": [],
+          "text": " a private door. One reply, then stop. Reply threads are where settlements come from."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2c",
+          "marks": [],
+          "text": "Different complaints need different wording — a billing dispute reads differently from an accusation about a staff member. The builder below covers the four situations the templates above don't:"
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k2e",
+      "mode": "inline",
+      "title": "",
+      "html": "<div id=\"rrb\" class=\"rrbx\">\n  <style>\n  #rrb{--rrb-accent:#0f766e;--rrb-bg:#f8fafc;--rrb-border:#e2e8f0;--rrb-ink:#0f172a;--rrb-muted:#475569;--rrb-warn:#b45309;font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--rrb-ink);max-width:760px;margin:0 auto;border:1px solid var(--rrb-border);border-radius:12px;padding:22px;background:var(--rrb-bg)}\n  #rrb *{box-sizing:border-box}\n  #rrb .rrb-title{font-size:19px;font-weight:800;margin-bottom:4px}\n  #rrb .rrb-sub{font-size:14px;color:var(--rrb-muted);margin-bottom:14px;line-height:1.5}\n  #rrb .rrb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}\n  #rrb .rrb-tab{flex:1 1 160px;cursor:pointer;border:1px solid var(--rrb-border);background:#fff;border-radius:10px;padding:11px 13px;text-align:left;transition:.13s;font:inherit;color:inherit}\n  #rrb .rrb-tab:hover{border-color:var(--rrb-accent)}\n  #rrb .rrb-tab[aria-selected=\"true\"]{background:var(--rrb-accent);border-color:var(--rrb-accent);color:#fff}\n  #rrb .rrb-tab b{display:block;font-size:15px;font-weight:700}\n  #rrb .rrb-tab span{display:block;font-size:12px;opacity:.85;margin-top:2px}\n  #rrb .rrb-panel{border:1px solid var(--rrb-border);background:#fff;border-radius:12px;padding:18px}\n  #rrb .rrb-k{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--rrb-muted);font-weight:700;margin:12px 0 4px}\n  #rrb .rrb-k:first-child{margin-top:0}\n  #rrb .rrb-say{background:var(--rrb-bg);border-left:3px solid var(--rrb-accent);border-radius:0 8px 8px 0;padding:12px 14px;font-size:15px;line-height:1.55}\n  #rrb .rrb-why{font-size:14px;line-height:1.55;color:var(--rrb-muted)}\n  #rrb .rrb-never{font-size:14px;line-height:1.55;color:var(--rrb-warn);font-weight:600}\n  #rrb .rrb-copy{display:inline-block;margin-top:12px;cursor:pointer;border:0;background:var(--rrb-accent);color:#fff;border-radius:8px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700}\n  </style>\n  <div class=\"rrb-title\">Pick the review. Get the reply.</div>\n  <div class=\"rrb-sub\">Four situations the standard templates don't cover. Every reply follows the same law: thank, decline to discuss care in public, offer a private door. Replace bracketed parts and post once.</div>\n  <div class=\"rrb-tabs\" role=\"tablist\" aria-label=\"Review situations\">\n    <button type=\"button\" class=\"rrb-tab\" role=\"tab\" data-i=\"0\" aria-selected=\"true\"><b>Billing dispute</b><span>\"They overcharged me\"</span></button>\n    <button type=\"button\" class=\"rrb-tab\" role=\"tab\" data-i=\"1\" aria-selected=\"false\"><b>Staff accusation</b><span>\"The receptionist was rude\"</span></button>\n    <button type=\"button\" class=\"rrb-tab\" role=\"tab\" data-i=\"2\" aria-selected=\"false\"><b>Clinical outcome</b><span>\"The treatment didn't work\"</span></button>\n    <button type=\"button\" class=\"rrb-tab\" role=\"tab\" data-i=\"3\" aria-selected=\"false\"><b>Suspected fake</b><span>\"Never a patient here\"</span></button>\n  </div>\n  <div class=\"rrb-panel\" id=\"rrb-panel\" role=\"tabpanel\"></div>\n  <script>\n  (function(){\n    var EM=\"\\u2014\", LQ=\"\\u201c\", RQ=\"\\u201d\", AP=\"\\u2019\";\n    var data=[\n      {say:\"Thank you for flagging this. Billing questions deserve a real answer, and privacy law keeps us from discussing any account \"+EM+\" or confirming whether someone has been a patient \"+EM+\" in a public reply. Please call [Billing lead] at [number] and we\"+AP+\"ll walk through it line by line.\",\n       why:\"Names a concrete next step (line-by-line walk-through), which future readers register as accountability \"+EM+\" without conceding or disputing the charge in public.\",\n       never:\"Never post the amount, the insurance outcome, or \"+LQ+\"our records show\"+RQ+\" anything. A balance is protected health information.\"},\n      {say:\"Thank you for this feedback. How our team treats people matters to us, and we review concerns like this seriously \"+EM+\" but privacy law prevents us from discussing any visit publicly, or confirming who has been here. If you\"+AP+\"re willing, please call [Manager] at [number] so we can hear exactly what happened.\",\n       why:\"Signals the team is accountable without convicting your own staff in public \"+EM+\" or calling the reviewer a liar. Both destroy trust with different audiences.\",\n       never:\"Never defend the named employee point-by-point, and never promise discipline in the reply. Investigate off Google.\"},\n      {say:\"Thank you for sharing this. We can\"+AP+\"t discuss anyone\"+AP+\"s care or treatment in a public forum \"+EM+\" federal privacy law is strict about that, even when details have already been posted. Please contact [Clinical lead] at [number]; conversations about care belong between you and your care team.\",\n       why:\"Outcome complaints are the highest-risk replies \"+EM+\" any clinical context you add is a textbook HIPAA disclosure. This is the one to hand to the most senior person, not the most online one.\",\n       never:\"Never explain the treatment rationale, cite their chart, or imply noncompliance. That exact pattern cost a New Jersey practice $30,000.\"},\n      {say:\"Thank you for the feedback. We take every review seriously, though we can\"+AP+\"t discuss individuals or confirm who has or hasn\"+AP+\"t been a patient here. If you believe you\"+AP+\"ve reviewed the wrong practice, we\"+AP+\"d appreciate a second look \"+EM+\" and we\"+AP+\"re at [number] for anything we can help resolve.\",\n       why:\"Reads as calm and credible to future patients while you flag the review through the platform\"+AP+\"s reporting flow in parallel.\",\n       never:\"Never write \"+LQ+\"this person was never seen here\"+RQ+\" \"+EM+\" stating who is not your patient is still a statement about patient status. Flag it; don\"+AP+\"t litigate it in the reply.\"}\n    ];\n    var root=document.getElementById(\"rrb\"); if(!root)return;\n    var panel=root.querySelector(\"#rrb-panel\"), tabs=root.querySelectorAll(\".rrb-tab\");\n    function esc(s){return String(s).replace(/&/g,\"&amp;\").replace(/</g,\"&lt;\")}\n    function render(i){\n      var d=data[i];\n      panel.innerHTML='<div class=\"rrb-k\">The reply to post</div><div class=\"rrb-say\" id=\"rrb-say\">'+esc(d.say)+'</div>'+\n        '<div class=\"rrb-k\">Why it works</div><div class=\"rrb-why\">'+esc(d.why)+'</div>'+\n        '<div class=\"rrb-k\">What never goes in it</div><div class=\"rrb-never\">'+esc(d.never)+'</div>'+\n        '<button type=\"button\" class=\"rrb-copy\" id=\"rrb-copy\">Copy this reply</button>';\n      var btn=panel.querySelector(\"#rrb-copy\");\n      btn.addEventListener(\"click\",function(){\n        var t=panel.querySelector(\"#rrb-say\").textContent;\n        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t);}\n        btn.textContent=\"Copied\";\n        setTimeout(function(){btn.textContent=\"Copy this reply\";},1600);\n      });\n    }\n    for(var j=0;j<tabs.length;j++){\n      tabs[j].addEventListener(\"click\",function(){\n        for(var n=0;n<tabs.length;n++)tabs[n].setAttribute(\"aria-selected\",\"false\");\n        this.setAttribute(\"aria-selected\",\"true\");\n        render(parseInt(this.getAttribute(\"data-i\"),10));\n      });\n    }\n    render(0);\n  })();\n  </script>\n</div>",
+      "fallbackImage": {
+        "_type": "image",
+        "alt": "a builder of HIPAA-safe reply templates for four review situations — billing dispute, staff accusation, clinical outcome, suspected fake",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-092ad1a4b3b9ae266942146ff0f6b3df51d82b23-1520x1526-png"
+        }
+      },
+      "height": 640
+    },
+    {
+      "_type": "block",
+      "_key": "k2g",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": "When the review is fake or crosses a line"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": "Some reviews aren't feedback: a competitor, an ex-employee, someone who confused you with the clinic next door. Flag those through the platform's reporting flow under its content policies — impersonation, conflict of interest, off-topic rants — and know that removal is slow and refusal is common. Meanwhile the same reply rules apply, because HIPAA doesn't care whether the review is fair: even \"this person was never seen here\" is a statement about who is and isn't your patient. If a review is defamatory enough to involve lawyers, involve lawyers — quietly, not in the reply box."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2k",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2j",
+          "marks": [],
+          "text": "The part reviews can't fix: the conversation that wrote them"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [],
+          "text": "Read your own one-star reviews and a pattern shows up fast. They're rarely about clinical outcomes. They're transcripts: the 50-minute wait nobody explained, the bill that surprised someone at the desk, the front-desk exchange that read as dismissive on a hard day. The review is where the conversation went after it failed in the room."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k36",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2o",
+          "href": "/blog/how-to-deal-with-angry-patients"
+        },
+        {
+          "_type": "link",
+          "_key": "k2r",
+          "href": "/library/payments-collections/ask-for-a-copay-without-the-awkwardness"
+        },
+        {
+          "_type": "link",
+          "_key": "k2u",
+          "href": "/library/empathy-patient-experience/own-and-fix-the-office-s-mistake"
+        },
+        {
+          "_type": "link",
+          "_key": "k2x",
+          "href": "/blog/healthcare-customer-service-training"
+        },
+        {
+          "_type": "link",
+          "_key": "k30",
+          "href": "/blog/ai-roleplay-training-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k33",
+          "href": "/solutions/patient-access"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": "That makes reviews a training signal, not just a marketing chore. The three conversations that generate most of them are all practicable: "
+        },
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [
+            "k2o"
+          ],
+          "text": "the angry patient at the desk"
+        },
+        {
+          "_type": "span",
+          "_key": "k2q",
+          "marks": [],
+          "text": ", the "
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [
+            "k2r"
+          ],
+          "text": "copay and billing conversation"
+        },
+        {
+          "_type": "span",
+          "_key": "k2t",
+          "marks": [],
+          "text": ", and service recovery — "
+        },
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [
+            "k2u"
+          ],
+          "text": "owning and fixing the office's mistake"
+        },
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [],
+          "text": " before the patient reaches for their phone. Teams build these skills the way they build any skill: with "
+        },
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [
+            "k2x"
+          ],
+          "text": "structured customer-service training"
+        },
+        {
+          "_type": "span",
+          "_key": "k2z",
+          "marks": [],
+          "text": " and repetitions — some practices now rehearse them against "
+        },
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [
+            "k30"
+          ],
+          "text": "AI roleplay"
+        },
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [],
+          "text": " so the first angry patient of the day isn't the practice run. For front-desk teams specifically, the "
+        },
+        {
+          "_type": "span",
+          "_key": "k34",
+          "marks": [
+            "k33"
+          ],
+          "text": "patient access scenarios"
+        },
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": " map almost one-to-one onto the complaints that end up in reviews."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k38",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [],
+          "text": "Ask for reviews and you'll raise the average. Fix the three conversations and you'll change what gets written."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k39",
+      "q": "Can doctors respond to Google reviews?",
+      "a": "Yes — but the reply can't confirm the reviewer was a patient or reference anything about their care, even details the reviewer posted first. Safe replies are generic: thank them, note that privacy law prevents discussing care publicly, and offer a phone number. HIPAA enforcement for review replies is real; one practice paid $30,000 for getting this wrong."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3a",
+      "q": "Is it legal to ask patients for Google reviews?",
+      "a": "Yes. Asking is legal and platforms encourage it. What's prohibited: offering incentives conditioned on the review being positive (banned by the FTC's 2024 rule), suppressing or intimidating negative reviewers, and review gating — screening patients so only likely-positive ones get the link."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3b",
+      "q": "Can I get a fake review removed?",
+      "a": "Sometimes. Flag it through the platform's reporting flow under the policy it violates — impersonation, conflict of interest, spam, or off-topic content. Removal takes time and is refused often, so keep collecting genuine reviews in parallel; volume dilutes an outlier faster than takedown requests resolve."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3c",
+      "q": "If a patient shared their own details, can I discuss their care in my reply?",
+      "a": "No. A patient posting about their own care doesn't waive HIPAA — the restriction is on your disclosure, not their disclosure. Confirming, correcting, or adding to what they wrote is still an impermissible disclosure of protected health information, even when their version is wrong."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3d",
+      "q": "Should I respond to every review?",
+      "a": "Respond to every negative review — once, generically, with a private path — because future patients read how you handle criticism. For positive reviews, a short thank-you that adds no care details is fine and worth doing when volume allows. Never argue in either direction, and never reply more than once to the same review."
+    }
+  ],
+  "cover": {
+    "_type": "image",
+    "alt": "A front-desk coordinator asking a patient for a review at checkout",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-4e8293c49ccf7f242765da2c90142729e74f0739-2752x1536-jpg"
+    }
+  },
+  "thumbnail": {
+    "_type": "image",
+    "alt": "A phone passed across a medical front-desk counter",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-acfafee5bbc93043fd9b9e6618b737a45ea9abf3-1024x1024-jpg"
+    }
+  }
+}

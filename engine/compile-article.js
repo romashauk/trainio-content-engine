@@ -39,7 +39,7 @@ function block(text, style = 'normal', extra = {}) {
   return { _type: 'block', _key: k(), style, markDefs, children, ...extra };
 }
 const bullet = (t) => block(t, 'normal', { level: 1, listItem: 'bullet' });
-const isMarker = (t) => /^\[(IMAGE|INTERACTIVE|CTA-SLOT|LINK|INTERNAL-LINK|VIDEO)\b/i.test(t);
+const isMarker = (t) => /^\[(IMAGE|INTERACTIVE|CTA-SLOT|LINK|INTERNAL-LINK|VIDEO|SCREENSHOT)\b/i.test(t);
 
 const dir = process.argv[2];
 const out = process.argv[3] || path.join(dir, '08-sanity.json');
@@ -52,7 +52,7 @@ if (fmm) { body = md.slice(fmm[0].length);
     fm[l.slice(0, i).trim()] = l.slice(i + 1).trim().replace(/^"(.*)"$/, '$1'); }); }
 const lines = body.split('\n');
 
-const res = { headline: null, blocks: [], faqs: [], howto: null, markers: { image: 0, interactive: 0, cta: 0, video: 0 } };
+const res = { headline: null, blocks: [], faqs: [], howto: null, markers: { image: 0, interactive: 0, cta: 0, video: 0, screenshot: 0 } };
 let inFAQ = false, pendingTakeaways = false, takeaways = [], curFaq = null;
 const flushTakeaways = () => { if (takeaways.length) res.blocks.push({ _type: 'callout', _key: k(), tone: 'takeaways', content: takeaways.slice() }); takeaways = []; pendingTakeaways = false; };
 const flushFaq = () => { if (curFaq && curFaq.a) res.faqs.push(curFaq); curFaq = null; };
@@ -75,6 +75,7 @@ for (let i = 0; i < lines.length; i++) {
   }
   if (isMarker(t)) {
     if (/^\[IMAGE/i.test(t)) { res.markers.image++; continue; }
+    if (/^\[SCREENSHOT/i.test(t)) { res.markers.screenshot++; continue; } // competitor shot — captured/framed/uploaded + inserted as inline image at publish
     if (/^\[CTA-SLOT/i.test(t)) { res.markers.cta++; continue; }
     if (/^\[VIDEO/i.test(t)) {
       res.markers.video++;
@@ -121,7 +122,7 @@ if (weekSteps.length) res.howto = { name: (fm.title || 'How-to') + ' steps', ste
 const catSlug = (fm.category || '').split('/').filter(Boolean).pop();
 const catId = CATEGORY[catSlug] || CATEGORY['healthcare-communication'];
 const funnel = (fm.funnel_stage || '').match(/TOFU|MOFU|BOFU/i)?.[0]?.toUpperCase() || 'TOFU';
-const cta = funnel === 'BOFU' ? 'trial' : (funnel === 'MOFU' ? 'demo' : 'library');
+const cta = (fm.cta || '').trim() || (funnel === 'BOFU' ? 'trial' : (funnel === 'MOFU' ? 'demo' : 'library'));
 const tags = [fm.target_keyword, ...(fm.secondary_keywords || '').split(',')].map(s => s && s.trim()).filter(Boolean);
 
 const doc = {
@@ -141,10 +142,11 @@ console.log('faqs:', doc.faqs.length, '| markers skipped:', JSON.stringify(res.m
 
 // --- Link & length compliance lint (governing spec: brand/guidelines/linking_strategy_guidelines.md) ---
 const INTERNAL_CAP = { TOFU: 5, MOFU: 7, BOFU: 6 };
-let extLinks = 0, intLinks = 0; const tofuConv = [];
+let extLinks = 0, intLinks = 0, houseLinks = 0; const tofuConv = [];
 doc.body.forEach(b => (b.markDefs || []).forEach(d => {
   if (d._type !== 'link' || !d.href) return;
   if (/^https?:\/\//i.test(d.href)) extLinks++;
+  else if (/^\/library(\/|$)/i.test(d.href)) houseLinks++; // /library = house/funnel links (like the CTA), not editorial internal — uncapped
   else if (d.href.startsWith('/')) { intLinks++;
     if (/^\/(demo|pricing|signup|trial|free-trial|get-started)\b/i.test(d.href)) tofuConv.push(d.href); }
 }));
@@ -157,8 +159,14 @@ const wordCount = doc.body.reduce((n, b) => {
 }, 0) + (doc.faqs || []).reduce((n, f) => n + ((f.q || '') + ' ' + (f.a || '')).trim().split(/\s+/).length, 0);
 const cap = INTERNAL_CAP[funnel] || 5;
 const warns = [];
-if (extLinks < 2 || extLinks > 4) warns.push('external ' + extLinks + ' (need 2-4, DR50+)');
+if ((doc.description || '').length > 155) warns.push('description ' + doc.description.length + ' chars (>155; Studio errors at 170)');
+// BOFU-listicle exception mirrors engine/lint-article.js: Compare/Best/Alternatives/Versus
+// intent waives the external cap (vendor links are the content), floor >=2 stays.
+const listicleIntent = ['best', 'alternatives', 'versus', 'compare'].includes((fm.type_of_intent || '').trim().toLowerCase());
+if (listicleIntent) {
+  if (extLinks < 2) warns.push('external ' + extLinks + ' (floor >=2 even with the listicle exception)');
+} else if (extLinks < 2 || extLinks > 4) warns.push('external ' + extLinks + ' (need 2-4, DR50+)');
 if (intLinks > cap) warns.push('internal ' + intLinks + ' (>' + funnel + ' cap ' + cap + ')');
 if (funnel === 'TOFU' && tofuConv.length) warns.push('TOFU links to ' + tofuConv.join(', ') + ' (forbidden in TOFU)');
-console.log('links:', extLinks + ' external / ' + intLinks + ' internal', '| ~words:', wordCount);
+console.log('links:', extLinks + ' external / ' + intLinks + ' internal / ' + houseLinks + ' house(/library)', '| ~words:', wordCount);
 console.log(warns.length ? ('⚠ COMPLIANCE: ' + warns.join(' · ')) : ('✓ linking OK (2-4 ext, internal ≤' + cap + ', no TOFU conversion links)'));

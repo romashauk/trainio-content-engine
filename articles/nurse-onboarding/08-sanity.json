@@ -7,7 +7,7 @@
     "current": "nurse-onboarding"
   },
   "headline": "Nurse Onboarding: How to Reduce First-90-Day Turnover",
-  "description": "Nearly 1 in 4 new nurses leave within a year. How to build nurse onboarding that gets new hires past the first-90-day cliff — beyond the orientation checklist.",
+  "description": "Nearly 1 in 4 new nurses leave within a year. How to build nurse onboarding training that gets new hires past the first-90-day cliff.",
   "funnelStage": "MOFU",
   "cta": "demo",
   "tags": [
@@ -18,7 +18,7 @@
     "healthcare employee onboarding",
     "first-year nurse turnover"
   ],
-  "date": "2026-07-06",
+  "date": "2026-07-21",
   "author": {
     "_type": "reference",
     "_ref": "HipUx4AkhoAVzOqaoIy12z"
@@ -255,7 +255,7 @@
           "_type": "span",
           "_key": "ku",
           "marks": [],
-          "text": "Nurse onboarding is the structured process of bringing a new hire from offer to independent practice — and it's much more than first-day orientation. Orientation is an event; onboarding is the arc that follows. A strong program has a few non-negotiables."
+          "text": "Nurse onboarding is the structured process of bringing a new hire from offer to independent practice — and it's much more than first-day orientation. Orientation is an event; onboarding is the arc that follows. The pressure to accelerate nurse onboarding is real — units are short-staffed — but the bottleneck is rarely the paperwork; it's readiness. Compressing the calendar without adding practice just moves the sink-or-swim moment earlier. Strong nurse onboarding training programs treat the arc as a designed sequence, and they share a few non-negotiables."
         }
       ]
     },
@@ -582,7 +582,7 @@
     },
     {
       "_type": "block",
-      "_key": "k2e",
+      "_key": "k2h",
       "style": "normal",
       "markDefs": [
         {
@@ -594,6 +594,11 @@
           "_type": "link",
           "_key": "k2b",
           "href": "/solutions/home-care"
+        },
+        {
+          "_type": "link",
+          "_key": "k2e",
+          "href": "/blog/caregiver-retention"
         }
       ],
       "children": [
@@ -629,19 +634,33 @@
           "_type": "span",
           "_key": "k2d",
           "marks": [],
-          "text": ", it's the caregiver alone in a client's home with no backup when a visit goes sideways. Onboarding for these roles has to rehearse those exact situations, because a caregiver who feels unprepared on visit three is a caregiver who's gone by week six."
+          "text": ", it's the caregiver alone in a client's home with no backup when a visit goes sideways. Onboarding for these roles has to rehearse those exact situations, because a caregiver who feels unprepared on visit three is a caregiver who's gone by week six — the pattern our "
+        },
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [
+            "k2e"
+          ],
+          "text": "caregiver retention guide"
+        },
+        {
+          "_type": "span",
+          "_key": "k2g",
+          "marks": [],
+          "text": " maps window by window."
         }
       ]
     },
     {
       "_type": "block",
-      "_key": "k2g",
+      "_key": "k2j",
       "style": "h2",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k2f",
+          "_key": "k2i",
           "marks": [],
           "text": "How to measure onboarding (so you know it's working)"
         }
@@ -651,33 +670,13 @@
       "_type": "block",
       "_key": "k2l",
       "style": "normal",
-      "markDefs": [
-        {
-          "_type": "link",
-          "_key": "k2i",
-          "href": "/blog/how-to-improve-patient-experience"
-        }
-      ],
+      "markDefs": [],
       "children": [
-        {
-          "_type": "span",
-          "_key": "k2h",
-          "marks": [],
-          "text": "Track onboarding like any investment. The headline metric is retention at 90 days and 12 months — segmented by cohort, unit, and preceptor, so you can see which parts of the program work. Pair it with time-to-competency (how long until a hire practices independently), new-hire confidence and feedback from the check-ins, and the turnover cost avoided. At roughly $61,000 per RN departure, retaining even a handful of new hires a year pays for the entire program several times over — the same logic that ties staff readiness to "
-        },
-        {
-          "_type": "span",
-          "_key": "k2j",
-          "marks": [
-            "k2i"
-          ],
-          "text": "patient experience"
-        },
         {
           "_type": "span",
           "_key": "k2k",
           "marks": [],
-          "text": " scores downstream."
+          "text": "Track onboarding like any investment. The headline metric is retention at 90 days and 12 months — segmented by cohort, unit, and preceptor, so you can see which parts of the program work. Pair it with time-to-competency (how long until a hire practices independently), new-hire confidence and feedback from the check-ins, and the turnover cost avoided. At roughly $61,000 per RN departure, retaining even a handful of new hires a year pays for the entire program several times over — the same logic that ties staff readiness to patient experience scores downstream."
         }
       ]
     }
@@ -711,7 +710,19 @@
       "_type": "faq",
       "_key": "k2q",
       "q": "What should nurse onboarding include beyond orientation?",
-      "a": "Beyond orientation, onboarding should include pre-boarding, a trained preceptor with protected time, graduated competency milestones, scheduled 30-60-90 check-ins, psychological safety to surface struggles, and rehearsal of the difficult patient and family conversations that drive early burnout. The interpersonal preparation is the most-skipped and most-protective piece. Onboarding isn't paperwork and a parking pass — it's the difference between a new hire who stays and a $61,000 vacancy. Build the structure, then prepare people for the part of the job that actually makes them want to leave, and you'll get more of them past the cliff."
+      "a": "Beyond orientation, onboarding should include pre-boarding, a trained preceptor with protected time, graduated competency milestones, scheduled 30-60-90 check-ins, psychological safety to surface struggles, and rehearsal of the difficult patient and family conversations that drive early burnout. The interpersonal preparation is the most-skipped and most-protective piece."
+    },
+    {
+      "_type": "faq",
+      "_key": "k2r",
+      "q": "What are nurse onboarding best practices?",
+      "a": "The best practices that hold up across settings: start before day one with pre-boarding, pair every hire with a trained preceptor who has protected time, define graduated competency milestones instead of one sign-off, run honest 30-60-90 check-ins, and rehearse the hard patient and family conversations before they happen live. Programs built on those five consistently beat longer-but-looser orientations."
+    },
+    {
+      "_type": "faq",
+      "_key": "k2s",
+      "q": "How do you accelerate nurse onboarding without hurting retention?",
+      "a": "Shorten the calendar, not the practice. You can compress classroom and paperwork time safely; you can't skip supervised floor time or the rehearsal of hard conversations without moving the sink-or-swim moment earlier. Teams that accelerate successfully replace passive content with active practice — more reps in less time — and keep the 30-60-90 check-ins intact to catch anyone the faster ramp leaves behind. Onboarding isn't paperwork and a parking pass — it's the difference between a new hire who stays and a $61,000 vacancy. Build the structure, then prepare people for the part of the job that actually makes them want to leave, and you'll get more of them past the cliff."
     }
   ]
 }

@@ -1,0 +1,72 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#rpsf{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#rpsf *{box-sizing:border-box}
+#rpsf .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:rpsfIn .5s ease both}
+@keyframes rpsfIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#rpsf .head{padding:16px 22px;border-bottom:1px solid var(--border)}
+#rpsf .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}
+#rpsf .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600)}
+#rpsf .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--border)}
+#rpsf .tab{position:relative;font-family:inherit;border:0;background:transparent;padding:14px 10px 13px;cursor:pointer;text-align:center;transition:background .15s;border-right:1px solid var(--border)}
+#rpsf .tab:last-child{border-right:0}
+#rpsf .tab:hover{background:var(--brand-50)}
+#rpsf .tab:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}
+#rpsf .tab .k{display:block;width:30px;height:30px;margin:0 auto 7px;border-radius:9px;background:var(--brand-50);color:var(--brand-700);font-size:.9375rem;font-weight:700;line-height:30px}
+#rpsf .tab.active .k{background:var(--brand-600);color:#fff}
+#rpsf .tab .tt{font-size:.8125rem;font-weight:600;color:var(--ink-700);line-height:1.2}
+#rpsf .tab.active .tt{color:var(--brand-700)}
+#rpsf .tab.active:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--brand-600)}
+#rpsf .detail{padding:22px 24px;animation:rpsfIn .4s ease both}
+#rpsf .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .18s,transform .18s}
+#rpsf .dname{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 8px}
+#rpsf .dsub{font-size:.8125rem;font-weight:600;color:var(--brand-600);margin:0 0 10px}
+#rpsf .dtext{font-size:.9375rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}
+#rpsf .eg{font-size:.9375rem;line-height:1.55;color:var(--ink-700);background:var(--subtle);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}
+#rpsf .eg b{color:var(--brand-700);font-weight:600}
+#rpsf .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:520px){#rpsf .tab .tt{font-size:.6875rem}#rpsf .tab .k{width:26px;height:26px;line-height:26px;font-size:.8125rem}}
+</style>
+<div id="rpsf">
+<h2 class="sr">The four parts of a role-play scenario that works: setup, persona, what good looks like, and debrief. Select each to see what it means and an example.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>Anatomy of a scenario that works</span></div>
+  <div class="tabs" id="rpsf-tabs" role="tablist"></div>
+  <div class="detail" id="rpsf-detail" role="tabpanel"></div>
+</div></div>
+<script>
+(function(){
+  var P=[
+    {k:'1',t:'Setup',sub:'The situation and the stakes',
+     text:'Where the learner is and what they’re trying to do — specific enough that they don’t have to invent context. Vague prompts produce vague practice.',
+     eg:'<b>Instead of</b> “a patient is upset about their bill,” try “a patient who waited 40 minutes just learned their copay doubled, and they’re raising their voice at a full front desk.”'},
+    {k:'2',t:'Persona',sub:'Who the other person is',
+     text:'How the patient, family member, or caller actually behaves — their emotion, their tactic, what they want. The persona is what makes a rep feel real instead of cooperative.',
+     eg:'<b>Give the actor a job:</b> “You interrupt the first attempt to help, and you calm down only once you feel genuinely heard — not at the first apology.”'},
+    {k:'3',t:'What good looks like',sub:'The bar, named up front',
+     text:'The two or three things a strong response does — shared before the rep, not sprung afterward. A target turns practice into skill-building instead of a guessing game.',
+     eg:'<b>For an angry patient:</b> lowers their own volume, names the feeling, and moves to one concrete next step — rather than defending the wait.'},
+    {k:'4',t:'Debrief',sub:'Where the learning happens',
+     text:'Two questions after the rep — what worked, and what you’d change. Skip it and you’ve run an activity, not a training. Keep it a conversation, never a group critique.',
+     eg:'<b>Ask:</b> “What worked in how you handled that?” then “What’s one thing you’d do differently next time?” — and let them answer first.'}
+  ];
+  var root=document.getElementById('rpsf'); if(!root) return;
+  var tabsEl=root.querySelector('#rpsf-tabs'), detail=root.querySelector('#rpsf-detail');
+  var html=''; P.forEach(function(p,i){html+='<button class="tab" role="tab" data-i="'+i+'" aria-selected="false"><span class="k">'+p.k+'</span><span class="tt">'+p.t+'</span></button>';});
+  tabsEl.innerHTML=html;
+  var tabs=Array.prototype.slice.call(root.querySelectorAll('.tab'));
+  function paint(i){var p=P[i];
+    detail.innerHTML='<h3 class="dname">'+p.t+'</h3><p class="dsub">'+p.sub+'</p><p class="dtext">'+p.text+'</p><p class="eg">'+p.eg+'</p>';}
+  function show(i,animate){
+    tabs.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-selected',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},110);}
+    else paint(i);
+  }
+  tabs.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

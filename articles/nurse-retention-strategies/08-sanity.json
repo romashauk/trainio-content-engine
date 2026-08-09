@@ -1,0 +1,877 @@
+{
+  "_id": "drafts.nurse-retention-strategies",
+  "_type": "post",
+  "title": "Nurse Retention Strategies: The Lever Most Guides Miss",
+  "slug": {
+    "_type": "slug",
+    "current": "nurse-retention-strategies"
+  },
+  "headline": "Nurse Retention Strategies: The Lever Most Guides Miss",
+  "description": "Nurse retention strategies that work — every lever from pay to staffing to culture, plus the most preventable turnover most guides bury: early-tenure preparedness.",
+  "funnelStage": "MOFU",
+  "cta": "library",
+  "tags": [
+    "nurse retention strategies",
+    "nurse retention",
+    "what is nurse retention",
+    "why do nurses leave",
+    "nurse turnover",
+    "how to improve nurse retention",
+    "nurse retention programs"
+  ],
+  "date": "2026-07-07",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "v2QPAS0EbzGFgyFjtWfLuf"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "Nurse retention is the work of keeping the nurses you already have — and it's cheaper, faster, and better for patients than replacing them. Most retention advice hands you the same long list of levers: pay, staffing, culture, leadership. All of it matters. But the levers aren't equal, and one is both the most expensive to ignore and the most preventable: the earliest departures. Nearly a third of the nurses who quit do so in their first year, usually because they were thrown onto the floor before they felt ready. This guide covers every retention lever honestly — then goes deep on the one most guides bury in a single bullet."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kc",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "Nurse retention means keeping your existing nurses; it's far cheaper than recruiting, and turnover is one of the largest controllable costs a nursing unit carries."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Retention is multi-lever — pay, staffing, workload, culture, leadership, growth, and wellbeing all pull on it — so no single fix \"solves\" it."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "The most preventable turnover is early-tenure: new nurses who leave in the first year because they felt unprepared for the job's emotional reality."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "According to NSI's 2025 report, first-year RNs account for roughly 29% of all RN departures, and each RN who leaves costs a hospital about $61,110."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "Pull every lever you can — but start where turnover is most preventable and cheapest to fix: preparing new hires before the floor does it for them."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ke",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "What is nurse retention?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "Nurse retention is an organization's ability to keep its nurses over time — the opposite of turnover. It's usually expressed as a rate: the share of nurses still employed at the end of a period who were there at the start. High retention means a stable, experienced team; low retention means a unit that spends its energy hiring and orienting instead of caring for patients."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ki",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "Retention is the counterpart to recruitment, and the two are often confused."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kk",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [],
+          "text": "Nurse retention vs. recruitment"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "km",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": "Recruitment fills a vacancy; retention prevents it. They're both necessary, but they aren't equally efficient: replacing a nurse costs far more than keeping one, and every departure also drains unit expertise, strains the nurses who stay, and disrupts patient care. Recruitment is how you grow; retention is how you stop bleeding what you've already built. When a unit leans on recruitment to offset turnover, it's refilling a leaking bucket — the strategy has to be to seal the leak first."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ko",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": "Why retention matters: what turnover costs"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kt",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kq",
+          "href": "https://www.nsinursingsolutions.com/documents/library/nsi_national_health_care_retention_report.pdf"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [],
+          "text": "Nurse turnover is one of the largest controllable line items in nursing. According to "
+        },
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [
+            "kq"
+          ],
+          "text": "NSI Nursing Solutions' 2025 National Health Care Retention & RN Staffing Report"
+        },
+        {
+          "_type": "span",
+          "_key": "ks",
+          "marks": [],
+          "text": ", each RN turnover costs a hospital about $61,110, and first-year RN turnover runs around 22.7% — with nurses in their first year making up roughly 29% of all RN departures. The math is stark: a mid-size hospital loses millions a year to turnover, and the single largest, most preventable slice of it is new nurses walking out the door before their first anniversary."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kv",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ku",
+          "marks": [],
+          "text": "Why nurses leave"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": "Nurses rarely leave for one reason. Exit interviews and nursing forums surface a consistent set of drivers: pay that lags the travel-nurse market, unsafe staffing ratios and crushing workloads, burnout, feeling unheard by leadership, no path to grow, and — for the newest nurses — being overwhelmed by a job they didn't feel ready for. Each driver maps to a lever you can pull. The mistake most organizations make is treating retention as a single program (a bonus, a pizza party) instead of a set of levers, and pulling the one that's easiest to fund rather than the one that's costing them the most."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k12",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kz",
+          "href": "https://www.nursingworld.org/content-hub/resources/nursing-leadership/nurse-retention-strategies/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": "The drivers also cluster by tenure, which is why a single hospital-wide fix rarely works. First-year nurses leave mostly over preparedness — they were overwhelmed before they found their footing. Mid-career nurses leave over burnout, pay, and staffing. Experienced nurses leave over leadership and the absence of anywhere left to grow. The "
+        },
+        {
+          "_type": "span",
+          "_key": "k10",
+          "marks": [
+            "kz"
+          ],
+          "text": "American Nurses Association"
+        },
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [],
+          "text": " frames retention as exactly this kind of multi-factor problem — which means the right move is to read your own exit data by tenure band and pull the lever that tenure is actually leaving over, not the one that's fashionable this quarter."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k14",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k13",
+          "marks": [],
+          "text": "Nurse retention strategies"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k16",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k15",
+          "marks": [],
+          "text": "There's no single fix. The strategies below are the levers that move retention; the interactive maps each one to the problem it solves and where to go deeper. Pull the ones your exit data and your nurses point to — and don't skip the one that prevents the earliest, most expensive departures."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k17",
+      "mode": "inline",
+      "title": "The nurse retention levers explorer",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#rlx{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#rlx *{box-sizing:border-box}\n#rlx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:rlxIn .5s ease both}\n@keyframes rlxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#rlx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}\n#rlx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}\n#rlx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:rlxPulse 2.6s infinite}\n@keyframes rlxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#rlx .count{font-size:.8125rem;color:var(--ink-500)}\n#rlx .body{display:grid;grid-template-columns:250px 1fr;gap:0}\n#rlx .steps{border-right:1px solid var(--border);padding:10px}\n#rlx .step{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font-family:inherit;font-size:.8125rem;font-weight:500;color:var(--ink-700);background:transparent;border:0;border-radius:var(--r-md);padding:9px 10px;cursor:pointer;transition:background .15s,color .15s}\n#rlx .step:hover{background:var(--brand-50);color:var(--brand-700)}\n#rlx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}\n#rlx .step.active{background:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.2)}\n#rlx .step .n{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}\n#rlx .step.active .n{background:rgba(255,255,255,.2);color:#fff}\n#rlx .step .lbl{line-height:1.25}\n#rlx .step.owned .n{background:var(--brand-600);color:#fff}\n#rlx .step.owned.active .n{background:rgba(255,255,255,.2)}\n#rlx .detail{padding:22px 24px;animation:rlxIn .4s ease both}\n#rlx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}\n#rlx .phase{display:inline-flex;align-items:center;gap:8px;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#rlx .badge{font-size:.625rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--brand-600);border-radius:999px;padding:3px 8px}\n#rlx .dname{font-size:1.35rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}\n#rlx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}\n#rlx .note{font-size:.9375rem;line-height:1.55;color:var(--ink-700);background:var(--subtle);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}\n#rlx .note b{color:var(--brand-700);font-weight:600}\n#rlx .note a{color:var(--brand-700);font-weight:600}\n#rlx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}\n@media(max-width:560px){#rlx .body{grid-template-columns:1fr}#rlx .steps{border-right:0;border-bottom:1px solid var(--border)}}\n</style>\n<div id=\"rlx\">\n<h2 class=\"sr\">Interactive explorer of the seven nurse retention levers. Select a lever to see what it fixes and how to pull it.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Nurse retention · the levers</span><span class=\"count\">7 levers</span></div>\n  <div class=\"body\">\n    <div class=\"steps\" id=\"rlx-steps\"></div>\n    <div class=\"detail\" id=\"rlx-detail\"></div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var S=[\n    {n:'Competitive pay & recognition',p:'Compensation',w:'Wages that lag the local travel and agency market — the reason no culture work can override.',how:'Get base pay competitive enough to stop being the reason people leave, then compete on structured, frequent recognition (far cheaper than a market-wide raise).'},\n    {n:'Safe staffing & workload',p:'Operations',w:'Unsafe ratios, missed breaks, and the moral distress of feeling safe care is impossible — the driver nurses raise most.',how:'Protect workload even when you can\\'t add headcount: float pools, predictable scheduling, offload non-clinical tasks, and honor the ratios you set.'},\n    {n:'Culture & a real nurse voice',p:'Culture',w:'Feeling unheard — no input into the decisions that shape the work, no safety in raising a concern.',how:'Shared governance and genuine psychological safety. Units where nurses shape their own practice retain better than units where policy arrives from above.'},\n    {n:'Manager quality & leadership',p:'Leadership',w:'Nurses don\\'t leave hospitals — they leave managers. Weak frontline managers quietly undo every other investment.',how:'Develop nurse managers: intentional rounding, good feedback, defending their teams. It pays back across everyone that manager touches.'},\n    {n:'Growth & career pathways',p:'Growth',w:'Stagnation — no clinical ladder, no next step, no reason to build a career here instead of elsewhere.',how:'Clear clinical ladders, tuition support, certifications, and lateral moves into specialties or leadership. A visible path turns a job into a future.'},\n    {n:'Wellbeing, burnout & safety',p:'Wellbeing',w:'Emotional load, chronic understaffing, and workplace violence — a nurse assaulted without support doesn\\'t forget it at renewal.',how:'Protect recovery time, resource mental-health support, and take violence prevention seriously. See <a href=\"/blog/workplace-violence-in-healthcare\">workplace violence in healthcare</a>.'},\n    {n:'Early-tenure preparedness',p:'Preparedness',owned:true,w:'The most preventable turnover: new nurses who leave in year one because the gap between school and the floor overwhelmed them.',how:'Give new hires reps at the hard conversations before they happen for real. Start with <a href=\"/blog/nurse-onboarding\">nurse onboarding</a> that goes past the checklist.'}\n  ];\n  var root=document.getElementById('rlx'); if(!root) return;\n  var stepsEl=root.querySelector('#rlx-steps'), detail=root.querySelector('#rlx-detail');\n  var html=''; S.forEach(function(s,i){html+='<button class=\"step'+(s.owned?' owned':'')+'\" data-i=\"'+i+'\" aria-pressed=\"false\"><span class=\"n\">'+(i+1)+'</span><span class=\"lbl\">'+s.n+'</span></button>';});\n  stepsEl.innerHTML=html;\n  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));\n  function paint(i){var s=S[i];\n    detail.innerHTML='<span class=\"phase\">'+s.p+(s.owned?'<span class=\"badge\">Most preventable</span>':'')+'</span><h3 class=\"dname\">'+s.n+'</h3><p class=\"dwhat\"><b>What it fixes:</b> '+s.w+'</p><p class=\"note\"><b>How to pull it:</b> '+s.how+'</p>';}\n  function show(i,animate){\n    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}\n    else paint(i);\n  }\n  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "_fallbackFile": "inline-1-retention-levers.png",
+      "_fallbackAlt": "an interactive explorer of the seven nurse retention levers and what each one fixes"
+    },
+    {
+      "_type": "block",
+      "_key": "k19",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [],
+          "text": "Competitive pay and recognition"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1a",
+          "marks": [],
+          "text": "Pay is table stakes: when staff wages lag the local travel and agency market by a wide margin, no amount of culture work holds people. But pay isn't only the number — recognition is the cheaper, chronically underused half. Nurses who feel their work is seen stay longer, and structured recognition (specific, frequent, from managers who mean it) costs far less than a market-wide raise. Get base pay competitive enough to stop being the reason people leave, then compete on the things money can't quickly buy."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1d",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1c",
+          "marks": [],
+          "text": "Safe staffing and manageable workload"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1e",
+          "marks": [],
+          "text": "Staffing is the driver nurses raise most. Unsafe ratios mean missed breaks, moral distress, and the sense that safe care is impossible — a fast route to the exit. You can't always add headcount overnight, but you can protect workload: float pools, predictable scheduling, offloading non-clinical tasks, and honoring the ratios you set. A nurse who trusts that tonight's assignment is survivable is a nurse who comes back tomorrow."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1h",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [],
+          "text": "A healthy culture and a real nurse voice"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1j",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [],
+          "text": "Culture is where nurses decide whether they belong. The strongest lever here is voice — shared governance, real input into decisions that affect their work, and the confidence that raising a concern won't be held against them. Units where nurses shape their own practice retain better than units where policy arrives from above. Psychological safety isn't a poster; it's whether the newest nurse will speak up when something's wrong."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1l",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1k",
+          "marks": [],
+          "text": "Manager quality and leadership"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1n",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1m",
+          "marks": [],
+          "text": "Nurses don't leave hospitals; they leave managers. Frontline nurse-manager quality is one of the most reliable predictors of whether a nurse stays, and it's trainable: managers who round intentionally, give feedback well, and defend their teams keep them. Investing in nurse-manager development pays back across every person that manager touches — and a weak manager quietly undoes every other retention investment on the unit."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1p",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1o",
+          "marks": [],
+          "text": "Growth and career pathways"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1r",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [],
+          "text": "Nurses stay where they can grow. Clear clinical ladders, tuition support, certifications, and lateral moves into specialties or leadership give people a reason to build a career with you instead of somewhere else. Stagnation is a slow-motion resignation. A visible path — \"here's how you advance here\" — turns a job into a future."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [
+            "strong"
+          ],
+          "text": "A note on retention \"programs.\""
+        },
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": " Many organizations package these levers into a named nurse retention program — a residency, a mentorship track, a recognition system. Programs are useful when they bundle several levers with an owner and a budget; they fail when they're a single perk with a logo. The test is simple: does the program change what a nurse experiences on a Tuesday, or is it a line in the benefits brochure? Build programs around the levers your data flags, not around what's easy to announce."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1w",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [],
+          "text": "Wellbeing, burnout, and safety"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k21",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1y",
+          "href": "/blog/workplace-violence-in-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": "Burnout and safety are retention issues, not just HR ones. Chronic understaffing, emotional load, and — increasingly — "
+        },
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [
+            "k1y"
+          ],
+          "text": "workplace violence"
+        },
+        {
+          "_type": "span",
+          "_key": "k20",
+          "marks": [],
+          "text": " drive nurses out; a nurse who's been assaulted or verbally abused without support doesn't forget it at renewal time. Real wellbeing work means protecting recovery time, resourcing mental-health support, and taking violence prevention seriously. A workforce that feels unsafe cannot be retained by perks."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k23",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [],
+          "text": "The most preventable lever: early-tenure preparedness"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k25",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k24",
+          "marks": [],
+          "text": "Every lever above matters. But look again at the numbers: the newest nurses are the ones leaving fastest, and the reason is rarely pay or ratios alone — it's that the gap between school and the floor overwhelmed them. This is the lever most retention guides bury in a single \"improve onboarding\" bullet, and it's the one you can fix soonest."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k27",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [],
+          "text": "Why new nurses leave first"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2e",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k29",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12365110/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [],
+          "text": "New nurses don't quit because they can't do the clinical work; they quit because no one prepared them for the emotional reality of it — the furious family member, the patient in crisis, the conversation that goes sideways on a bad shift. Researchers call the disorienting first months "
+        },
+        {
+          "_type": "span",
+          "_key": "k2a",
+          "marks": [
+            "k29"
+          ],
+          "text": "\"transition shock\""
+        },
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": ". And the signal shows up in what new hires ask for. A director at a roughly 1,000-person, multi-state healthcare provider told us their turnover traced back to one thing — they had no solid onboarding process — and that her new hires weren't asking for less: they kept saying they wished they'd had "
+        },
+        {
+          "_type": "span",
+          "_key": "k2c",
+          "marks": [
+            "em"
+          ],
+          "text": "more"
+        },
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": " onboarding, more training. That's the opposite of a pay complaint, and it's a problem you can actually solve."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2g",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": "Build readiness before the floor does it for you"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k30",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2i",
+          "href": "/blog/nurse-onboarding"
+        },
+        {
+          "_type": "link",
+          "_key": "k2l",
+          "href": "/blog/de-escalation-training-healthcare-workers"
+        },
+        {
+          "_type": "link",
+          "_key": "k2o",
+          "href": "/blog/communication-in-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k2r",
+          "href": "/library"
+        },
+        {
+          "_type": "link",
+          "_key": "k2u",
+          "href": "/solutions/senior-living"
+        },
+        {
+          "_type": "link",
+          "_key": "k2x",
+          "href": "/solutions/home-care"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": "Preparedness is built by practice, not by a longer orientation slide deck. The organizations that keep their new nurses give them reps at the hard conversations before those conversations happen for real — structured "
+        },
+        {
+          "_type": "span",
+          "_key": "k2j",
+          "marks": [
+            "k2i"
+          ],
+          "text": "nurse onboarding"
+        },
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [],
+          "text": " that goes past the checklist, "
+        },
+        {
+          "_type": "span",
+          "_key": "k2m",
+          "marks": [
+            "k2l"
+          ],
+          "text": "de-escalation training"
+        },
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": " for the moments that rattle people, and grounding in "
+        },
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [
+            "k2o"
+          ],
+          "text": "communication skills"
+        },
+        {
+          "_type": "span",
+          "_key": "k2q",
+          "marks": [],
+          "text": " under pressure. This is where Trainio fits: staff rehearse realistic patient and family conversations out loud and get feedback, so a new nurse's first hard moment isn't their first attempt. Browse the "
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [
+            "k2r"
+          ],
+          "text": "scenario library"
+        },
+        {
+          "_type": "span",
+          "_key": "k2t",
+          "marks": [],
+          "text": " to see what that practice looks like for a med-surg floor, a "
+        },
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [
+            "k2u"
+          ],
+          "text": "senior-living community"
+        },
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [],
+          "text": ", or a "
+        },
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [
+            "k2x"
+          ],
+          "text": "home-care agency"
+        },
+        {
+          "_type": "span",
+          "_key": "k2z",
+          "marks": [],
+          "text": " — the settings where early turnover hurts most."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k32",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [],
+          "text": "How to measure nurse retention"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k34",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k33",
+          "marks": [],
+          "text": "You can't manage what you don't measure. The retention rate is simple: of the nurses employed at the start of a period, the percentage still employed at the end. A unit that started the year with 40 nurses and kept 34 of them has an 85% retention rate — and a 15% turnover rate, its mirror (departures divided by average headcount). Track both by unit and by tenure band, because a healthy hospital-wide number can hide a brutal first-year cliff: that same 85% unit might be retaining 95% of its experienced nurses and only 70% of its first-years. Pair the rate with the cost of turnover to size the opportunity in dollars — that's what turns \"we should improve retention\" into a funded plan. Use the calculator to run your own numbers."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k35",
+      "mode": "inline",
+      "title": "Nurse retention rate calculator",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#rrc{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:620px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#rrc *{box-sizing:border-box}\n#rrc .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:rrcIn .5s ease both}\n@keyframes rrcIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#rrc .head{display:flex;align-items:center;gap:9px;padding:16px 22px;border-bottom:1px solid var(--border);font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}\n#rrc .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600)}\n#rrc .body{padding:20px 22px}\n#rrc .inputs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}\n#rrc label{display:block;font-size:.8125rem;font-weight:600;color:var(--ink-700);margin-bottom:6px}\n#rrc input{width:100%;font-family:inherit;font-size:1.1rem;font-weight:600;color:var(--ink-900);border:1px solid var(--border);border-radius:var(--r-md);padding:10px 12px;background:var(--subtle)}\n#rrc input:focus{outline:2px solid var(--brand-600);outline-offset:-1px;background:#fff}\n#rrc .out{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}\n#rrc .card{background:var(--brand-50);border:1px solid var(--brand-100);border-radius:var(--r-lg);padding:14px 12px;text-align:center}\n#rrc .card.warn{background:#fff5f0;border-color:#f4d9c9}\n#rrc .val{font-size:1.9rem;font-weight:700;line-height:1;color:var(--brand-700);letter-spacing:-.02em}\n#rrc .card.warn .val{color:#b4531f}\n#rrc .lab{font-size:.75rem;color:var(--ink-500);margin-top:6px;line-height:1.3}\n#rrc .foot{font-size:.8125rem;color:var(--ink-500);line-height:1.5;margin-top:16px;border-top:1px solid var(--border);padding-top:12px}\n#rrc .foot b{color:var(--brand-700)}\n#rrc .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n@media(max-width:520px){#rrc .inputs,#rrc .out{grid-template-columns:1fr}}\n</style>\n<div id=\"rrc\">\n<h2 class=\"sr\">Nurse retention rate calculator: enter nurses at the start of the period and how many left to see retention rate, turnover rate, and estimated turnover cost.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"dot\"></span>Nurse retention rate calculator</div>\n  <div class=\"body\">\n    <div class=\"inputs\">\n      <div><label for=\"rrc-start\">Nurses at start of period</label><input id=\"rrc-start\" type=\"number\" min=\"0\" step=\"1\" value=\"40\" inputmode=\"numeric\"></div>\n      <div><label for=\"rrc-left\">Nurses who left</label><input id=\"rrc-left\" type=\"number\" min=\"0\" step=\"1\" value=\"6\" inputmode=\"numeric\"></div>\n    </div>\n    <div class=\"out\">\n      <div class=\"card\"><div class=\"val\" id=\"rrc-ret\">85%</div><div class=\"lab\">Retention rate</div></div>\n      <div class=\"card warn\"><div class=\"val\" id=\"rrc-turn\">15%</div><div class=\"lab\">Turnover rate</div></div>\n      <div class=\"card warn\"><div class=\"val\" id=\"rrc-cost\">$367K</div><div class=\"lab\">Est. turnover cost</div></div>\n    </div>\n    <div class=\"foot\">Retention = (start − left) ÷ start. Turnover cost uses <b>~$61,110 per RN departure</b> (NSI 2025). Track by unit and tenure band — a healthy overall rate can hide a first-year cliff.</div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var root=document.getElementById('rrc'); if(!root) return;\n  var start=root.querySelector('#rrc-start'), left=root.querySelector('#rrc-left');\n  var ret=root.querySelector('#rrc-ret'), turn=root.querySelector('#rrc-turn'), cost=root.querySelector('#rrc-cost');\n  var COST=61110;\n  function money(n){ if(n>=1e6) return '$'+(n/1e6).toFixed(1)+'M'; if(n>=1e3) return '$'+Math.round(n/1e3)+'K'; return '$'+n; }\n  function calc(){\n    var s=Math.max(0,parseInt(start.value,10)||0), l=Math.max(0,parseInt(left.value,10)||0);\n    if(l>s) l=s;\n    var r= s? Math.round((s-l)/s*100):0;\n    ret.textContent=r+'%'; turn.textContent=(s?100-r:0)+'%'; cost.textContent=money(l*COST);\n  }\n  start.addEventListener('input',calc); left.addEventListener('input',calc); calc();\n})();\n</script>",
+      "_fallbackFile": "inline-2-retention-calculator.png",
+      "_fallbackAlt": "an interactive calculator for nurse retention rate, turnover rate, and estimated turnover cost"
+    },
+    {
+      "_type": "block",
+      "_key": "k37",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k36",
+          "marks": [],
+          "text": "Pull every lever your data points to — pay, staffing, culture, leadership, growth, wellbeing. But start where turnover is most preventable and cheapest to fix: get your newest nurses ready before the floor does it for them."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k38",
+      "q": "What is nurse retention?",
+      "a": "Nurse retention is an organization's ability to keep its nurses employed over time — the opposite of turnover, usually measured as the percentage of nurses still on staff at the end of a period. Strong retention means a stable, experienced team and far lower hiring and orientation costs; weak retention drains expertise and strains the nurses who remain."
+    },
+    {
+      "_type": "faq",
+      "_key": "k39",
+      "q": "Why do nurses leave?",
+      "a": "Nurses leave for a mix of reasons: pay that lags the market, unsafe staffing ratios and heavy workloads, burnout, feeling unheard by leadership, lack of career growth, and safety concerns including workplace violence. For nurses in their first year — who make up a large share of departures — the leading reason is feeling unprepared for the job's emotional and clinical reality."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3a",
+      "q": "What is a good nurse retention rate?",
+      "a": "There's no single benchmark, since rates vary by setting, specialty, and region, but the goal is to beat your own trend and stay well ahead of first-year turnover. Because first-year RN turnover runs over 20% nationally, tracking retention by tenure band — especially the first year — matters more than any single hospital-wide number."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3b",
+      "q": "How do you improve nurse retention?",
+      "a": "Improve it by pulling the levers your exit data points to: competitive pay and recognition, safe staffing, a culture with real nurse voice, strong managers, growth pathways, and wellbeing and safety. The highest-ROI starting point for most organizations is early-tenure preparedness — preparing new nurses for hard conversations through practice so they don't leave in the first year."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3c",
+      "q": "Recruitment vs. retention — which matters more?",
+      "a": "Both are necessary, but retention is more efficient: keeping a nurse costs far less than replacing one, and it preserves the unit expertise recruitment can't quickly rebuild. Recruitment grows the team; retention stops the leak. Organizations that over-rely on hiring to offset turnover are refilling a leaking bucket — sealing the leak comes first."
+    }
+  ]
+}

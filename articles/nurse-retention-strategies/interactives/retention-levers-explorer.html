@@ -1,0 +1,74 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#rlx{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;--brand-800:#04451f;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#rlx *{box-sizing:border-box}
+#rlx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:rlxIn .5s ease both}
+@keyframes rlxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#rlx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}
+#rlx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}
+#rlx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:rlxPulse 2.6s infinite}
+@keyframes rlxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#rlx .count{font-size:.8125rem;color:var(--ink-500)}
+#rlx .body{display:grid;grid-template-columns:250px 1fr;gap:0}
+#rlx .steps{border-right:1px solid var(--border);padding:10px}
+#rlx .step{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font-family:inherit;font-size:.8125rem;font-weight:500;color:var(--ink-700);background:transparent;border:0;border-radius:var(--r-md);padding:9px 10px;cursor:pointer;transition:background .15s,color .15s}
+#rlx .step:hover{background:var(--brand-50);color:var(--brand-700)}
+#rlx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}
+#rlx .step.active{background:var(--brand-600);color:#fff;box-shadow:0 6px 16px rgba(5,102,49,.2)}
+#rlx .step .n{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-50);color:var(--brand-700);font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+#rlx .step.active .n{background:rgba(255,255,255,.2);color:#fff}
+#rlx .step .lbl{line-height:1.25}
+#rlx .step.owned .n{background:var(--brand-600);color:#fff}
+#rlx .step.owned.active .n{background:rgba(255,255,255,.2)}
+#rlx .detail{padding:22px 24px;animation:rlxIn .4s ease both}
+#rlx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}
+#rlx .phase{display:inline-flex;align-items:center;gap:8px;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}
+#rlx .badge{font-size:.625rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--brand-600);border-radius:999px;padding:3px 8px}
+#rlx .dname{font-size:1.35rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}
+#rlx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}
+#rlx .note{font-size:.9375rem;line-height:1.55;color:var(--ink-700);background:var(--subtle);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}
+#rlx .note b{color:var(--brand-700);font-weight:600}
+#rlx .note a{color:var(--brand-700);font-weight:600}
+#rlx .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media(max-width:560px){#rlx .body{grid-template-columns:1fr}#rlx .steps{border-right:0;border-bottom:1px solid var(--border)}}
+</style>
+<div id="rlx">
+<h2 class="sr">Interactive explorer of the seven nurse retention levers. Select a lever to see what it fixes and how to pull it.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>Nurse retention · the levers</span><span class="count">7 levers</span></div>
+  <div class="body">
+    <div class="steps" id="rlx-steps"></div>
+    <div class="detail" id="rlx-detail"></div>
+  </div>
+</div></div>
+<script>
+(function(){
+  var S=[
+    {n:'Competitive pay & recognition',p:'Compensation',w:'Wages that lag the local travel and agency market — the reason no culture work can override.',how:'Get base pay competitive enough to stop being the reason people leave, then compete on structured, frequent recognition (far cheaper than a market-wide raise).'},
+    {n:'Safe staffing & workload',p:'Operations',w:'Unsafe ratios, missed breaks, and the moral distress of feeling safe care is impossible — the driver nurses raise most.',how:'Protect workload even when you can\'t add headcount: float pools, predictable scheduling, offload non-clinical tasks, and honor the ratios you set.'},
+    {n:'Culture & a real nurse voice',p:'Culture',w:'Feeling unheard — no input into the decisions that shape the work, no safety in raising a concern.',how:'Shared governance and genuine psychological safety. Units where nurses shape their own practice retain better than units where policy arrives from above.'},
+    {n:'Manager quality & leadership',p:'Leadership',w:'Nurses don\'t leave hospitals — they leave managers. Weak frontline managers quietly undo every other investment.',how:'Develop nurse managers: intentional rounding, good feedback, defending their teams. It pays back across everyone that manager touches.'},
+    {n:'Growth & career pathways',p:'Growth',w:'Stagnation — no clinical ladder, no next step, no reason to build a career here instead of elsewhere.',how:'Clear clinical ladders, tuition support, certifications, and lateral moves into specialties or leadership. A visible path turns a job into a future.'},
+    {n:'Wellbeing, burnout & safety',p:'Wellbeing',w:'Emotional load, chronic understaffing, and workplace violence — a nurse assaulted without support doesn\'t forget it at renewal.',how:'Protect recovery time, resource mental-health support, and take violence prevention seriously. See <a href="/blog/workplace-violence-in-healthcare">workplace violence in healthcare</a>.'},
+    {n:'Early-tenure preparedness',p:'Preparedness',owned:true,w:'The most preventable turnover: new nurses who leave in year one because the gap between school and the floor overwhelmed them.',how:'Give new hires reps at the hard conversations before they happen for real. Start with <a href="/blog/nurse-onboarding">nurse onboarding</a> that goes past the checklist.'}
+  ];
+  var root=document.getElementById('rlx'); if(!root) return;
+  var stepsEl=root.querySelector('#rlx-steps'), detail=root.querySelector('#rlx-detail');
+  var html=''; S.forEach(function(s,i){html+='<button class="step'+(s.owned?' owned':'')+'" data-i="'+i+'" aria-pressed="false"><span class="n">'+(i+1)+'</span><span class="lbl">'+s.n+'</span></button>';});
+  stepsEl.innerHTML=html;
+  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));
+  function paint(i){var s=S[i];
+    detail.innerHTML='<span class="phase">'+s.p+(s.owned?'<span class="badge">Most preventable</span>':'')+'</span><h3 class="dname">'+s.n+'</h3><p class="dwhat"><b>What it fixes:</b> '+s.w+'</p><p class="note"><b>How to pull it:</b> '+s.how+'</p>';}
+  function show(i,animate){
+    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});
+    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}
+    else paint(i);
+  }
+  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});
+  show(0,false);
+})();
+</script>

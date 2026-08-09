@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/infographic-generator/templates/_brand.css">
+<link rel="stylesheet" href="../../../engine/infographic-generator/templates/_charts.css">
+<!-- ring-hero instance — caregiver-retention.
+     DATA (all verified, see articles/caregiver-retention/01-research.md):
+       75% = median professional caregiver turnover, 2024 (Activated Insights 2025
+             Benchmarking Report, ~1,000 providers; corroborated by McKnight's Home Care).
+             --pct:75 paints exactly 75% (pathLength=100, butt caps) — geometry == the number.
+       81.6% = 2018 peak, same source series. $2,600–$5,000 = replacement cost per
+       caregiver (industry benchmarking studies). 8h + 12h = 20 training hours/yr. -->
+<style>
+.hero{display:flex;align-items:center;gap:34px}
+.hero .ring{--size:240px;--sw:12;--val:58px;--cap-w:62%}
+.story{flex:1;min-width:0}
+.ring circle{stroke-linecap:butt}
+.ring-track{stroke:#e4efe9}
+.ring-val{letter-spacing:-.03em}
+.ring-val s{font-size:.44em;vertical-align:.42em;margin-left:1px}
+.ring-cap{font-size:12px;color:var(--ink5);letter-spacing:.01em}
+.hed{font-size:20px;font-weight:500;color:var(--ink5);line-height:1.42;letter-spacing:-.005em}
+.hed b{font-weight:700;color:var(--ink)}
+.hed em{font-style:normal;font-weight:700;color:var(--g600)}
+.split-legend{display:flex;flex-direction:column;gap:7px;margin-top:14px}
+.split-legend .lg{font-size:12.5px;font-weight:500;color:var(--ink5)}
+.split-legend .lg b{display:inline-block;min-width:66px;font-weight:700;color:var(--ink)}
+.split-legend .sw{width:11px;height:11px;border-radius:3.5px}
+.split-legend .sw.track{background:#e4efe9;box-shadow:inset 0 0 0 1px #cfe3d7}
+.pills{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:15px}
+.tp{display:inline-flex;align-items:center;gap:9px;background:var(--tint);color:var(--g600);
+    border-radius:99px;padding:7px 16px;font-size:12.5px;font-weight:600;line-height:1.2;white-space:nowrap}
+.tp i{width:5px;height:5px;border-radius:50%;background:var(--g500);flex:none}
+.pin{margin-top:15px;font-size:12.5px;padding:8px 16px}
+.pin svg{display:block;flex:none}
+</style></head><body><div id="chart">
+
+<div class="eyebrow"><i></i>ACTIVATED INSIGHTS 2025 BENCHMARK &middot; 2024 DATA</div>
+<h1>Three in four caregivers leave within the year</h1>
+
+<div class="hero">
+
+  <div class="ring" style="--pct:75">
+    <svg viewBox="0 0 100 100">
+      <circle class="ring-track" cx="50" cy="50" r="42" pathLength="100"/>
+      <circle class="ring-fill"  cx="50" cy="50" r="42" pathLength="100"/>
+    </svg>
+    <div class="ring-center">
+      <div class="ring-val">75<s>%</s></div>
+      <div class="ring-cap">annual turnover</div>
+    </div>
+  </div>
+
+  <div class="story">
+
+    <p class="hed"><b>3 of every 4 caregivers</b> leave<br>the median agency <em>within the year</em>.</p>
+
+    <div class="split-legend">
+      <span class="lg"><i class="sw"></i><b>75 of 100</b> &mdash; leave within the year (2024 median)</span>
+      <span class="lg"><i class="sw track"></i><b>25 of 100</b> &mdash; still on the team a year later</span>
+    </div>
+
+    <div class="pills">
+      <span class="tp"><i></i>$2,600&ndash;$5,000 to replace one caregiver</span>
+      <span class="tp"><i></i>20 training hours a year tracks with better retention</span>
+    </div>
+
+    <!-- down-arrow: the badge says the rate FELL, so the glyph must point down -->
+    <span class="pin">
+      <svg width="11" height="12" viewBox="0 0 11 12" fill="none" stroke="currentColor"
+           stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5.5 1v8.6"/><path d="m1.9 6.4 3.6 3.7 3.6-3.7"/>
+      </svg>
+      Down from 81.6% at the 2018 peak
+    </span>
+
+  </div>
+</div>
+
+<div class="foot">
+  <div class="note">Median professional caregiver turnover, 2024 (Activated Insights 2025 Benchmarking Report, ~1,000 providers). Replacement cost: industry benchmarking studies.</div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
+</div></body></html>

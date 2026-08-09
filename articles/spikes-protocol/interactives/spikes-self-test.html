@@ -1,0 +1,86 @@
+<div id="spk-test" class="spkt">
+  <style>
+  #spk-test{--spkt-accent:#0f766e;--spkt-bg:#f8fafc;--spkt-border:#e2e8f0;--spkt-ink:#0f172a;--spkt-muted:#475569;--spkt-warn:#b45309;--spkt-ok:#15803d;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--spkt-ink);max-width:760px;margin:0 auto;border:1px solid var(--spkt-border);border-radius:12px;padding:22px;background:var(--spkt-bg)}
+  #spk-test *{box-sizing:border-box}
+  #spk-test .spkt-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
+  #spk-test .spkt-title{font-size:19px;font-weight:800}
+  #spk-test .spkt-count{font-size:13px;color:var(--spkt-muted);font-weight:600;white-space:nowrap}
+  #spk-test .spkt-snip{background:#fff;border-left:3px solid var(--spkt-muted);border-radius:0 8px 8px 0;padding:14px 16px;font-size:16px;line-height:1.55;margin-bottom:14px}
+  #spk-test .spkt-q{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--spkt-muted);font-weight:700;margin-bottom:8px}
+  #spk-test .spkt-opts{display:flex;flex-wrap:wrap;gap:8px}
+  #spk-test .spkt-opt{flex:1 1 140px;cursor:pointer;border:1px solid var(--spkt-border);background:#fff;border-radius:9px;padding:10px 12px;font:inherit;font-size:15px;font-weight:600;color:inherit;text-align:center;transition:.12s}
+  #spk-test .spkt-opt:hover:not(:disabled){border-color:var(--spkt-accent);color:var(--spkt-accent)}
+  #spk-test .spkt-opt:disabled{cursor:default;opacity:.55}
+  #spk-test .spkt-opt.is-right{background:var(--spkt-ok);border-color:var(--spkt-ok);color:#fff;opacity:1}
+  #spk-test .spkt-opt.is-wrong{background:var(--spkt-warn);border-color:var(--spkt-warn);color:#fff;opacity:1}
+  #spk-test .spkt-fb{margin-top:14px;font-size:15px;line-height:1.55;border-top:1px solid var(--spkt-border);padding-top:14px}
+  #spk-test .spkt-fb b{color:var(--spkt-accent)}
+  #spk-test .spkt-next{display:block;margin-top:16px;cursor:pointer;border:0;background:var(--spkt-accent);color:#fff;border-radius:9px;padding:11px 18px;font:inherit;font-size:15px;font-weight:700}
+  #spk-test .spkt-done{font-size:16px;line-height:1.6}
+  #spk-test .spkt-score{font-size:27px;font-weight:800;color:var(--spkt-accent);margin-bottom:6px}
+  </style>
+  <div class="spkt-head">
+    <div class="spkt-title">Which step broke?</div>
+    <div class="spkt-count" id="spkt-count"></div>
+  </div>
+  <div id="spkt-body"></div>
+  <script>
+  (function(){
+    var EM="\u2014", RQ="\u201d", LQ="\u201c", AP="\u2019";
+    var STEPS=["Setting","Perception","Invitation","Knowledge","Empathy","Strategy"];
+    var items=[
+      {s:"The consultant sees the family in the corridor outside the ward, and tells them there and then that the scan is worse than expected. It is the only moment he has between clinics.",
+       a:0,why:"No private room, no sitting down, nothing held. Everything after this is compromised, and it is the one failure that is purely logistical."},
+      {s:"She has the room, the time and the family. She sits down and opens with: "+LQ+"So, the results are back, and I want to walk you through the staging and what it means for treatment."+RQ,
+       a:1,why:"She never asked what they already understood. She may be explaining staging to a family who did not know there was a tumor "+EM+" or repeating what they read online last night."},
+      {s:"He explains the diagnosis, the grade, the prognosis and the three treatment pathways in a single unbroken run. The patient had said, quietly, that her daughter was coming at four.",
+       a:2,why:"Nobody asked how much she wanted to hear, or when. The invitation takes eight seconds and it is the step that gets cut first."},
+      {s:LQ+"The biopsy demonstrates a poorly differentiated adenocarcinoma with lymphovascular invasion, so we"+AP+"ll refer you to oncology for consideration of neoadjuvant therapy."+RQ,
+       a:3,why:"Every word is accurate and none of it lands. No warning shot, no pause, no plain sentence a frightened person can hold."},
+      {s:"He says it clearly, and she starts to cry. Within four seconds he is talking about response rates and the fact that many people do very well.",
+       a:4,why:"The silence got filled. Statistics arrive as comfort to the clinician, not to the person crying "+EM+" and the plan is step six for a reason."},
+      {s:"The conversation ends warmly. He stands, says the team will be in touch, and shows them out. Nobody wrote anything down.",
+       a:5,why:"No concrete next step, no name, no check of what they actually heard. Almost nobody retains what was said after the word "+LQ+"cancer."+RQ}
+    ];
+    var root=document.getElementById("spk-test"); if(!root)return;
+    var body=root.querySelector("#spkt-body"), counter=root.querySelector("#spkt-count");
+    var i=0, score=0;
+    function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+    function done(){
+      counter.textContent="";
+      body.innerHTML='<div class="spkt-done"><div class="spkt-score">'+score+' / '+items.length+'</div>'+
+        'Spotting the missing step while the conversation is still moving is the whole skill '+esc(EM)+' and it is the part a slide in orientation never builds. '+
+        'That is what repetition against a realistic scenario is for.</div>';
+    }
+    function render(){
+      var it=items[i];
+      counter.textContent="Moment "+(i+1)+" of "+items.length;
+      var html='<div class="spkt-snip">'+esc(it.s)+'</div><div class="spkt-q">Which step of SPIKES went missing?</div><div class="spkt-opts">';
+      for(var s=0;s<STEPS.length;s++) html+='<button type="button" class="spkt-opt" data-s="'+s+'">'+STEPS[s]+'</button>';
+      html+='</div><div id="spkt-fb"></div>';
+      body.innerHTML=html;
+      var opts=body.querySelectorAll(".spkt-opt");
+      for(var b=0;b<opts.length;b++){
+        opts[b].addEventListener("click",function(){
+          var pick=parseInt(this.getAttribute("data-s"),10);
+          if(pick===it.a) score++;
+          for(var n=0;n<opts.length;n++){
+            opts[n].disabled=true;
+            if(n===it.a) opts[n].className="spkt-opt is-right";
+            else if(n===pick) opts[n].className="spkt-opt is-wrong";
+          }
+          var fb=body.querySelector("#spkt-fb");
+          fb.className="spkt-fb";
+          fb.innerHTML='<b>'+STEPS[it.a]+'.</b> '+esc(it.why);
+          var nx=document.createElement("button");
+          nx.type="button"; nx.className="spkt-next";
+          nx.textContent = (i===items.length-1) ? "See how you did" : "Next moment";
+          nx.addEventListener("click",function(){ i++; if(i>=items.length) done(); else render(); });
+          fb.appendChild(nx);
+        });
+      }
+    }
+    render();
+  })();
+  </script>
+</div>

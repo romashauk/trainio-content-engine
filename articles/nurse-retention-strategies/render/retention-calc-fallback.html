@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f4f6f5;font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding:24px}
+#card{width:640px;background:#fff;border:1px solid #ececec;border-radius:24px;box-shadow:0 1px 2px rgb(18 18 18/.04),0 12px 32px rgb(18 18 18/.07);padding:34px 38px 30px;color:#121212}
+.eyebrow{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#056631;margin-bottom:16px}
+.dot{width:8px;height:8px;border-radius:50%;background:#056631}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+.lab{font-size:13px;font-weight:600;color:#333;margin-bottom:6px}
+.field{font-size:22px;font-weight:700;color:#121212;border:1px solid #ececec;border-radius:10px;padding:9px 12px;background:#fafafa}
+.out{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.o{border-radius:14px;padding:16px 12px;text-align:center;background:#e9f5ee;border:1px solid #d3ebdd}
+.o.warn{background:#fff5f0;border-color:#f4d9c9}
+.val{font-size:30px;font-weight:700;line-height:1;color:#045427;letter-spacing:-.02em}
+.o.warn .val{color:#b4531f}
+.olab{font-size:12px;color:#6b6b6b;margin-top:6px}
+.foot{margin-top:16px;font-size:12.5px;color:#6b6b6b;line-height:1.5;border-top:1px solid #ececec;padding-top:12px}
+.foot b{color:#045427}
+</style></head>
+<body>
+<div id="card">
+  <div class="eyebrow"><span class="dot"></span>Nurse retention rate calculator</div>
+  <div class="inputs">
+    <div><div class="lab">Nurses at start of period</div><div class="field">40</div></div>
+    <div><div class="lab">Nurses who left</div><div class="field">6</div></div>
+  </div>
+  <div class="out">
+    <div class="o"><div class="val">85%</div><div class="olab">Retention rate</div></div>
+    <div class="o warn"><div class="val">15%</div><div class="olab">Turnover rate</div></div>
+    <div class="o warn"><div class="val">$367K</div><div class="olab">Est. turnover cost</div></div>
+  </div>
+  <div class="foot">Retention = (start − left) ÷ start. Turnover cost uses <b>~$61,110 per RN departure</b> (NSI 2025). Track by unit and tenure band — a healthy overall rate can hide a first-year cliff.</div>
+</div>
+</body></html>

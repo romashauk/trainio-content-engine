@@ -1,0 +1,102 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#dcac{color-scheme:light;
+  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:820px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#dcac *{box-sizing:border-box}
+#dcac .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:dcacIn .5s ease both}
+@keyframes dcacIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#dcac .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--border)}
+#dcac .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}
+#dcac .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:dcacPulse 2.6s infinite}
+@keyframes dcacPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#dcac .hint{font-size:.8125rem;color:var(--ink-500)}
+#dcac .body{display:grid;grid-template-columns:1fr 1fr;gap:0}
+#dcac .inputs{padding:20px 22px;border-right:1px solid var(--border)}
+#dcac .field{margin-bottom:18px}
+#dcac .lab{display:flex;justify-content:space-between;align-items:baseline;font-size:.8125rem;font-weight:600;color:var(--ink-700);margin-bottom:8px}
+#dcac .lab .val{font-size:1rem;font-weight:700;color:var(--brand-700);font-variant-numeric:tabular-nums}
+#dcac input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--brand-600) var(--fill,50%),var(--brand-100) var(--fill,50%));outline:none;cursor:pointer}
+#dcac input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--brand-600);box-shadow:0 1px 4px rgb(18 18 18/.2);cursor:grab}
+#dcac input[type=range]:focus-visible{outline:2px solid var(--brand-600);outline-offset:3px}
+#dcac .scale{display:flex;justify-content:space-between;font-size:.6875rem;color:var(--ink-500);margin-top:5px}
+#dcac .bench{font-size:.75rem;color:var(--ink-500);margin-top:6px}
+#dcac .bench b{color:var(--brand-700);font-weight:600}
+#dcac .out{padding:20px 22px;background:var(--subtle);display:flex;flex-direction:column}
+#dcac .big{background:var(--brand-600);border-radius:var(--r-lg);padding:16px 18px;color:#fff;margin-bottom:12px}
+#dcac .big .bl{font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.85}
+#dcac .big .bv{font-size:1.8rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+#dcac .big .bs{font-size:.8125rem;opacity:.85;margin-top:2px}
+#dcac .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#dcac .mini{background:#fff;border:1px solid var(--border);border-radius:var(--r-md);padding:11px 13px}
+#dcac .mini .ml{font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-500)}
+#dcac .mini .mv{font-size:1.1rem;font-weight:700;color:var(--brand-700);margin-top:3px;font-variant-numeric:tabular-nums}
+#dcac .mini .ms{font-size:.71rem;color:var(--ink-500);margin-top:1px}
+#dcac .note{font-size:.75rem;color:var(--ink-500);line-height:1.45;margin-top:auto;padding-top:12px}
+#dcac .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:600px){#dcac .body{grid-template-columns:1fr}#dcac .inputs{border-right:0;border-bottom:1px solid var(--border)}}
+</style>
+<div id="dcac">
+<h2 class="sr">Interactive dental case acceptance calculator: set treatment plans presented per month, your acceptance rate, and average plan value to see accepted revenue and the annual revenue left on the table.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>Case acceptance calculator</span><span class="hint">drag the sliders — your numbers</span></div>
+  <div class="body">
+    <div class="inputs">
+      <div class="field">
+        <div class="lab"><span>Treatment plans presented / month</span><span class="val" id="dcac-vplans">40</span></div>
+        <input type="range" id="dcac-plans" min="10" max="200" step="5" value="40" aria-label="Treatment plans presented per month">
+        <div class="scale"><span>10</span><span>200</span></div>
+      </div>
+      <div class="field">
+        <div class="lab"><span>Acceptance rate</span><span class="val" id="dcac-vrate">45%</span></div>
+        <input type="range" id="dcac-rate" min="10" max="95" step="1" value="45" aria-label="Case acceptance rate percent">
+        <div class="scale"><span>10%</span><span>95%</span></div>
+        <div class="bench">Average: <b>~45%</b> · top performers: <b>70–80%</b></div>
+      </div>
+      <div class="field">
+        <div class="lab"><span>Average plan value</span><span class="val" id="dcac-vvalue">$1,800</span></div>
+        <input type="range" id="dcac-value" min="300" max="8000" step="100" value="1800" aria-label="Average treatment plan value in dollars">
+        <div class="scale"><span>$300</span><span>$8,000</span></div>
+      </div>
+    </div>
+    <div class="out">
+      <div class="big">
+        <div class="bl">Left on the table each year</div>
+        <div class="bv" id="dcac-left">$475,200</div>
+        <div class="bs" id="dcac-lefts">22 declined or stalled plans / month</div>
+      </div>
+      <div class="row2">
+        <div class="mini"><div class="ml">Accepted now</div><div class="mv" id="dcac-now">$32,400 / mo</div><div class="ms" id="dcac-nows">18 plans</div></div>
+        <div class="mini"><div class="ml">At +10 points</div><div class="mv" id="dcac-plus">+$86,400 / yr</div><div class="ms" id="dcac-pluss">≈ 4 more yeses / mo</div></div>
+      </div>
+      <div class="note">Estimates use your inputs only. Benchmarks: ~45% average acceptance, 70–80% top performers (Henry Schein One DSO data); large cases decline most.</div>
+    </div>
+  </div>
+</div></div>
+<script>
+(function(){
+  var root=document.getElementById('dcac'); if(!root) return;
+  var plans=root.querySelector('#dcac-plans'), rate=root.querySelector('#dcac-rate'), value=root.querySelector('#dcac-value');
+  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US');};
+  function fill(el){var p=(el.value-el.min)/(el.max-el.min)*100;el.style.setProperty('--fill',p+'%');}
+  function calc(){
+    var P=+plans.value, R=+rate.value/100, V=+value.value;
+    var acc=P*R, dec=P-acc;
+    root.querySelector('#dcac-vplans').textContent=P;
+    root.querySelector('#dcac-vrate').textContent=Math.round(R*100)+'%';
+    root.querySelector('#dcac-vvalue').textContent=fmt(V);
+    root.querySelector('#dcac-left').textContent=fmt(dec*V*12);
+    root.querySelector('#dcac-lefts').textContent=Math.round(dec)+' declined or stalled plans / month';
+    root.querySelector('#dcac-now').textContent=fmt(acc*V)+' / mo';
+    root.querySelector('#dcac-nows').textContent=Math.round(acc)+' plans';
+    var extra=Math.min(.10,1-R);
+    root.querySelector('#dcac-plus').textContent='+'+fmt(P*extra*V*12)+' / yr';
+    root.querySelector('#dcac-pluss').textContent='≈ '+Math.round(P*extra)+' more yeses / mo';
+    [plans,rate,value].forEach(fill);
+  }
+  [plans,rate,value].forEach(function(el){el.addEventListener('input',calc);});
+  calc();
+})();
+</script>

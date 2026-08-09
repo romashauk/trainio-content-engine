@@ -1,0 +1,1084 @@
+{
+  "_id": "drafts.how-to-get-home-care-clients",
+  "_type": "post",
+  "title": "How to Get Private-Pay Home Care Clients (2026)",
+  "slug": {
+    "_type": "slug",
+    "current": "how-to-get-home-care-clients"
+  },
+  "headline": "How to get private-pay home care clients (and convert the calls you already get)",
+  "description": "Where private-pay home care clients actually come from — ranked sources, the buy-vs-earn math, and the inquiry-call framework that converts callers.",
+  "funnelStage": "MOFU",
+  "cta": "library",
+  "tags": [
+    "how to get home care clients",
+    "how to get private pay home care clients",
+    "home care leads",
+    "private pay clients for home care",
+    "how to get clients for home care agency"
+  ],
+  "date": "2026-08-09",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "Ask ten agency owners how to get home care clients and you'll hear ten channels: discharge planners, Google, church bulletins, A Place for Mom. Most of those work. But the fastest census gain in most agencies isn't a new channel at all — it's the phone. Families call, ask one price question, say \"thank you, I'll talk to my sister,\" and disappear into a competitor's schedule. This guide covers both halves of the problem: where private-pay clients actually come from, ranked by effort and payoff, and the inquiry-call framework that stops the leak — because a referral source you worked for six months shouldn't die in an eight-minute phone call."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kc",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "Private-pay clients come overwhelmingly from relationship channels — referral partners, reviews, and word-of-mouth — which compound over time; paid lead sources rent attention and reward whoever answers fastest."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "The highest-leverage fix in most agencies is inquiry-call conversion, not a new marketing channel: the caller is usually in a discharge-deadline crisis and decides during the call, not after it."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "The inquiry-call ladder has five rungs: answer live, their story before your pitch, the three questions that matter, price with a plan, and one concrete next step."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "One converted client is typically worth tens of thousands of dollars a year in revenue, which is why practicing the call beats buying another lead batch."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "Bought leads can fill an empty schedule fast, but shared leads punish slow phones twice — you pay for the call, then lose it to whoever picked up first."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ke",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "Where private-pay home care clients actually come from"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "Every agency's mix looks different, but the sources sort cleanly by how they behave: relationship channels start slow and compound; visibility channels tick along steadily; paid channels produce fast and stop the moment you stop paying."
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "kh",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "ki",
+          "cells": [
+            "Source",
+            "Effort to start",
+            "Time to first client",
+            "What it costs"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "kj",
+          "cells": [
+            "Referral partners (discharge planners, hospices, elder-law attorneys)",
+            "High — in-person, repeated",
+            "1–3 months",
+            "Time and consistency"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "kk",
+          "cells": [
+            "Google Business Profile + reviews",
+            "Medium — setup, then review cadence",
+            "1–2 months",
+            "Mostly time"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "kl",
+          "cells": [
+            "Word-of-mouth from current families",
+            "Low — you're already earning it",
+            "Ongoing",
+            "Service quality"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "km",
+          "cells": [
+            "Community presence (senior centers, support groups, faith communities)",
+            "Medium — showing up beats sponsoring",
+            "2–4 months",
+            "Time"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "kn",
+          "cells": [
+            "Paid lead aggregators",
+            "Low — sign up and pay",
+            "Days",
+            "Per-lead fees on shared leads"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "ko",
+          "cells": [
+            "Hospital and rehab relationships",
+            "High — credibility takes proof",
+            "3–6 months",
+            "Time, sometimes credentialing"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kt",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "kq",
+          "href": "https://activatedinsights.com/benchmarking/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [],
+          "text": "The ranking logic is simple — and it matches what "
+        },
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [
+            "kq"
+          ],
+          "text": "Activated Insights' annual home care benchmarking study"
+        },
+        {
+          "_type": "span",
+          "_key": "ks",
+          "marks": [],
+          "text": " has tracked across thousands of agencies for years: a discharge planner who trusts you sends a client every month for years, and the families she sends arrive pre-sold. An aggregator sends you the same distressed daughter it just sold to two competitors. Both have a place — but most agencies don't have too few channels; they have three unworked ones and a phone process that leaks."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kv",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ku",
+          "marks": [],
+          "text": "The referral partners that send clients every month"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": "Four partner types account for most professional referrals to private-pay home care, and they respond to different things."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k10",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [
+            "strong"
+          ],
+          "text": "Discharge planners and rehab case managers"
+        },
+        {
+          "_type": "span",
+          "_key": "kz",
+          "marks": [],
+          "text": " live under time pressure. Their patient leaves Friday; they need coverage confirmed, not a brochure. The agencies they refer are the ones that answer at 4:45 on a Friday and say yes with a start date. A discharge planner doesn't refer the best agency in town; she refers the one she can reach when it counts."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [
+            "strong"
+          ],
+          "text": "Hospices"
+        },
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": " refer constantly — for the non-medical hours they don't staff: overnights, respite for exhausted spouses, help between nurse visits. If your team can work gracefully alongside a hospice team, say exactly that when you visit."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k16",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [
+            "strong"
+          ],
+          "text": "Elder-law attorneys and fiduciaries"
+        },
+        {
+          "_type": "span",
+          "_key": "k15",
+          "marks": [],
+          "text": " touch families precisely when care decisions get real — after a fall, a diagnosis, a guardianship. They refer conservatively because their name rides on it, so they need proof of insurance, longevity, and a story about how you handle problems."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k19",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k17",
+          "marks": [
+            "strong"
+          ],
+          "text": "Geriatric care managers and senior-center staff"
+        },
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [],
+          "text": " are volume-smaller but conversion-higher: when they hand a family your number, the family calls already convinced."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1a",
+          "marks": [],
+          "text": "The mistake owners make is treating partner outreach as a drop-in with donuts. Treat it as a route instead — the same ten partners, visited on a rhythm, with something specific each time. A 30-second pitch is enough:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1c",
+          "marks": [
+            "em"
+          ],
+          "text": "\"We're [agency]. Two things worth knowing about us: we answer our phone live, including Friday afternoons, and we can usually start within 48 hours. Here's the direct line that skips the queue — when you have a family in a bind, test us.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1e",
+          "marks": [],
+          "text": "Then come back in three weeks with the thing you promised: the direct line that actually worked, a start that actually happened. Partners refer patterns, not promises."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1h",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [],
+          "text": "Should you buy home care leads?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1j",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [],
+          "text": "Honestly: sometimes. The math just needs to be stated plainly, because aggregators won't state it for you."
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k1k",
+      "hasHeaderRow": true,
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k1l",
+          "cells": [
+            "",
+            "Bought leads (aggregators)",
+            "Earned channels (partners, reviews)"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1m",
+          "cells": [
+            "Speed",
+            "Days",
+            "Months"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1n",
+          "cells": [
+            "Exclusivity",
+            "Usually shared with 2–3 competitors",
+            "Yours"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1o",
+          "cells": [
+            "Cost pattern",
+            "Per lead or per placement, forever",
+            "Front-loaded time, then compounding"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k1p",
+          "cells": [
+            "Who wins",
+            "The agency that calls back first",
+            "The agency that showed up longest"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1r",
+          "href": "https://www.aplaceformom.com/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [],
+          "text": "Buying from aggregators like "
+        },
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [
+            "k1r"
+          ],
+          "text": "A Place for Mom"
+        },
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": " makes sense in two situations: a new agency with an empty schedule and caregivers ready to work, or a staffed agency in a slow season. It burns cash in one situation: when nobody owns the phone. A shared lead is a race — if your callback happens after lunch, you paid to warm up a family for the competitor who called in four minutes. Bought leads punish slow phones twice."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1v",
+          "marks": [],
+          "text": "Whatever you decide about buying, the next section is where the money actually moves."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1y",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": "The call that decides everything: the inquiry-call ladder"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k20",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [],
+          "text": "Picture the actual caller. It's rarely the client — it's a daughter or son, calling from a hospital hallway, with a discharge date two days out and two other agency tabs open. The first thing they ask is almost always the price. What they're deciding, underneath, is whether anyone on the other end actually understands the mess they're in."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k22",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [],
+          "text": "Most agencies answer the price question with a rate and a promise to email a brochure. That's the leak. Here's the ladder instead — five rungs, in order:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k25",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [
+            "strong"
+          ],
+          "text": "1. Answer live — or call back inside five minutes."
+        },
+        {
+          "_type": "span",
+          "_key": "k24",
+          "marks": [],
+          "text": " After that window you're one voicemail among three. If the owner can't own the phone, someone must, including Friday afternoon (the discharge planner's witching hour, and the family's too)."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k28",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [
+            "strong"
+          ],
+          "text": "2. Their story before your pitch."
+        },
+        {
+          "_type": "span",
+          "_key": "k27",
+          "marks": [],
+          "text": " Give the caller sixty to ninety seconds of \"tell me what's going on\" before any intake question. You'll hear the fall, the diagnosis, the sibling disagreement — the things your care plan will actually be built from."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [
+            "strong"
+          ],
+          "text": "3. The three questions that matter."
+        },
+        {
+          "_type": "span",
+          "_key": "k2a",
+          "marks": [],
+          "text": " Who is the care for? What changed this week? What would a good week look like? Three questions, asked warmly, do more than a twenty-field intake form — and the caller feels interviewed by a professional instead of processed."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2c",
+          "marks": [
+            "strong"
+          ],
+          "text": "4. Price with a plan, never bare."
+        },
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": " A naked hourly rate invites comparison shopping, because a number is all you've given them to compare. Attach it to the sketch you just earned: \"For your mom, I'd suggest mornings, Monday-Wednesday-Friday to start — someone patient, and you mentioned the dog, so someone who likes dogs. That would run about [rate].\" Same number, different conversation."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2h",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [
+            "strong"
+          ],
+          "text": "5. One concrete next step."
+        },
+        {
+          "_type": "span",
+          "_key": "k2g",
+          "marks": [],
+          "text": " Never \"I'll send some information.\" Offer the assessment with two times: \"I can have our care coordinator there tomorrow at 10, or Thursday at 2 — which works?\" A scheduled visit survives the sibling phone call that happens after they hang up."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2j",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2i",
+          "marks": [],
+          "text": "And because most callers genuinely do need to talk to a sibling: the follow-up loop is part of the ladder, not an afterthought. Day one, a short recap text with the assessment offer restated. Day three, a call. Day seven, a last, light touch. Most agencies make zero follow-up contacts; the schedule usually goes to the one that made two."
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k12kw",
+      "alt": "The inquiry-call ladder: answer live, their story first, three questions, price with a plan, one next step — then booked",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-080c6150a68a5351ca701a392f3f5d43ede4a145-2400x894-png"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k2l",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [],
+          "text": "Here's the difference in miniature:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2m",
+          "marks": [
+            "strong"
+          ],
+          "text": "The caller asks:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2n",
+          "marks": [],
+          "text": " "
+        },
+        {
+          "_type": "span",
+          "_key": "k2o",
+          "marks": [
+            "em"
+          ],
+          "text": "\"How much do you charge for someone to sit with my father during the day?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2q",
+          "marks": [
+            "strong"
+          ],
+          "text": "The leak:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [],
+          "text": " "
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [
+            "em"
+          ],
+          "text": "\"We're $34 an hour with a four-hour minimum. I can email you our brochure.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2x",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [
+            "strong"
+          ],
+          "text": "The ladder:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [],
+          "text": " "
+        },
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [
+            "em"
+          ],
+          "text": "\"I can absolutely get you the numbers — can I ask a couple of quick things first so I quote you the right care? What's going on with your dad this week?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k38",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2z",
+          "href": "/library/empathy-patient-experience/take-a-distressed-call-about-a-sick-relative"
+        },
+        {
+          "_type": "link",
+          "_key": "k32",
+          "href": "/library/scheduling-access/turn-a-price-shopping-call-into-a-booking"
+        },
+        {
+          "_type": "link",
+          "_key": "k35",
+          "href": "/solutions/home-care"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [],
+          "text": "The second version isn't a script so much as a reflex, and reflexes come from reps. This is exactly what our live roleplay practice is built for: your scheduler takes "
+        },
+        {
+          "_type": "span",
+          "_key": "k30",
+          "marks": [
+            "k2z"
+          ],
+          "text": "a distressed call about a sick relative"
+        },
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [],
+          "text": " from an AI caller who interrupts, price-shops, and softens only when the conversation earns it — then gets scored feedback on the exact rungs above. There's a "
+        },
+        {
+          "_type": "span",
+          "_key": "k33",
+          "marks": [
+            "k32"
+          ],
+          "text": "price-shopping caller scenario"
+        },
+        {
+          "_type": "span",
+          "_key": "k34",
+          "marks": [],
+          "text": " for the front desk, too. If census is the goal, this is the practice layer built for "
+        },
+        {
+          "_type": "span",
+          "_key": "k36",
+          "marks": [
+            "k35"
+          ],
+          "text": "home care agencies"
+        },
+        {
+          "_type": "span",
+          "_key": "k37",
+          "marks": [],
+          "text": " — and the first rep takes five minutes, free, on this page."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3a",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k39",
+          "marks": [],
+          "text": "What one converted call is worth"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3f",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3c",
+          "href": "https://www.genworth.com/aging-and-you/finances/cost-of-care"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3b",
+          "marks": [],
+          "text": "Owners feel this intuitively; the multiplication makes it undeniable. A typical private-pay client is hours per week × your bill rate × months of service. Twenty hours a week at a market-typical rate — national medians for in-home care now sit in the mid-thirties per hour, per "
+        },
+        {
+          "_type": "span",
+          "_key": "k3d",
+          "marks": [
+            "k3c"
+          ],
+          "text": "Genworth's Cost of Care Survey"
+        },
+        {
+          "_type": "span",
+          "_key": "k3e",
+          "marks": [],
+          "text": " — sustained for most of a year, lands one client in the tens of thousands of dollars of revenue."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k3g",
+      "mode": "inline",
+      "title": "What one client is worth",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#hccv{color-scheme:light;\n  --brand-100:#d3ebdd;--brand-600:#056631;--brand-700:#045427;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:820px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#hccv *{box-sizing:border-box}\n#hccv .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:hccvIn .5s ease both}\n@keyframes hccvIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#hccv .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--border)}\n#hccv .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}\n#hccv .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:hccvPulse 2.6s infinite}\n@keyframes hccvPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#hccv .hint{font-size:.8125rem;color:var(--ink-500)}\n#hccv .body{display:grid;grid-template-columns:1fr 1fr;gap:0}\n#hccv .inputs{padding:20px 22px;border-right:1px solid var(--border)}\n#hccv .field{margin-bottom:18px}\n#hccv .lab{display:flex;justify-content:space-between;align-items:baseline;font-size:.8125rem;font-weight:600;color:var(--ink-700);margin-bottom:8px}\n#hccv .lab .val{font-size:1rem;font-weight:700;color:var(--brand-700);font-variant-numeric:tabular-nums}\n#hccv input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--brand-600) var(--fill,50%),var(--brand-100) var(--fill,50%));outline:none;cursor:pointer}\n#hccv input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--brand-600);box-shadow:0 1px 4px rgb(18 18 18/.2);cursor:grab}\n#hccv input[type=range]:focus-visible{outline:2px solid var(--brand-600);outline-offset:3px}\n#hccv .scale{display:flex;justify-content:space-between;font-size:.6875rem;color:var(--ink-500);margin-top:5px}\n#hccv .out{padding:20px 22px;background:var(--subtle);display:flex;flex-direction:column}\n#hccv .big{background:var(--brand-600);border-radius:var(--r-lg);padding:16px 18px;color:#fff;margin-bottom:12px}\n#hccv .big .bl{font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.85}\n#hccv .big .bv{font-size:1.9rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}\n#hccv .big .bs{font-size:.8125rem;opacity:.85;margin-top:2px}\n#hccv .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n#hccv .mini{background:#fff;border:1px solid var(--border);border-radius:var(--r-md);padding:11px 13px}\n#hccv .mini .ml{font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-500)}\n#hccv .mini .mv{font-size:1.15rem;font-weight:700;color:var(--brand-700);margin-top:3px;font-variant-numeric:tabular-nums}\n#hccv .mini .ms{font-size:.71rem;color:var(--ink-500);margin-top:1px}\n#hccv .note{font-size:.75rem;color:var(--ink-500);line-height:1.45;margin-top:auto;padding-top:12px}\n#hccv .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n@media(max-width:600px){#hccv .body{grid-template-columns:1fr}#hccv .inputs{border-right:0;border-bottom:1px solid var(--border)}}\n</style>\n<div id=\"hccv\">\n<h2 class=\"sr\">Interactive client value calculator: set weekly hours, your bill rate, and expected months of service to see what one private-pay home care client is worth — and what one extra converted inquiry call per month adds in a year.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>What one client is worth</span><span class=\"hint\">drag the sliders — your numbers</span></div>\n  <div class=\"body\">\n    <div class=\"inputs\">\n      <div class=\"field\">\n        <div class=\"lab\"><span>Care hours per week</span><span class=\"val\" id=\"hccv-vhours\">20 hrs</span></div>\n        <input type=\"range\" id=\"hccv-hours\" min=\"4\" max=\"40\" step=\"1\" value=\"20\" aria-label=\"Care hours per week\">\n        <div class=\"scale\"><span>4</span><span>40</span></div>\n      </div>\n      <div class=\"field\">\n        <div class=\"lab\"><span>Your bill rate</span><span class=\"val\" id=\"hccv-vrate\">$32/hr</span></div>\n        <input type=\"range\" id=\"hccv-rate\" min=\"22\" max=\"48\" step=\"1\" value=\"34\" aria-label=\"Bill rate per hour\">\n        <div class=\"scale\"><span>$22</span><span>$48</span></div>\n      </div>\n      <div class=\"field\">\n        <div class=\"lab\"><span>Months of service</span><span class=\"val\" id=\"hccv-vmonths\">10 mo</span></div>\n        <input type=\"range\" id=\"hccv-months\" min=\"2\" max=\"24\" step=\"1\" value=\"10\" aria-label=\"Expected months of service\">\n        <div class=\"scale\"><span>2</span><span>24</span></div>\n      </div>\n    </div>\n    <div class=\"out\">\n      <div class=\"big\"><div class=\"bl\">Revenue from one client</div><div class=\"bv\" id=\"hccv-total\">$0</div><div class=\"bs\" id=\"hccv-totalsub\">over the length of service</div></div>\n      <div class=\"row2\">\n        <div class=\"mini\"><div class=\"ml\">Per month of care</div><div class=\"mv\" id=\"hccv-monthly\">$0</div><div class=\"ms\">at your hours &amp; rate</div></div>\n        <div class=\"mini\"><div class=\"ml\">+1 booked call / month</div><div class=\"mv\" id=\"hccv-extra\">$0</div><div class=\"ms\">12 extra clients over a year, in lifetime value</div></div>\n      </div>\n      <div class=\"note\">Estimates use your inputs only — no industry defaults assumed. For market rate context, see Genworth's Cost of Care Survey; rates vary widely by region and service type.</div>\n    </div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var root=document.getElementById('hccv'); if(!root) return;\n  var hours=root.querySelector('#hccv-hours'), rate=root.querySelector('#hccv-rate'), months=root.querySelector('#hccv-months');\n  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US');};\n  function fill(el){var p=(el.value-el.min)/(el.max-el.min)*100;el.style.setProperty('--fill',p+'%');}\n  function calc(){\n    var H=+hours.value, R=+rate.value, M=+months.value;\n    var monthly=H*R*4.33, lifetime=monthly*M;\n    // +1 booked call per month over a year = 12 extra clients, each worth one lifetime value\n    var extra=lifetime*12;\n    root.querySelector('#hccv-vhours').textContent=H+' hrs';\n    root.querySelector('#hccv-vrate').textContent='$'+R+'/hr';\n    root.querySelector('#hccv-vmonths').textContent=M+' mo';\n    root.querySelector('#hccv-total').textContent=fmt(lifetime);\n    root.querySelector('#hccv-totalsub').textContent='over '+M+' months of service';\n    root.querySelector('#hccv-monthly').textContent=fmt(monthly);\n    root.querySelector('#hccv-extra').textContent=fmt(extra);\n    [hours,rate,months].forEach(fill);\n  }\n  [hours,rate,months].forEach(function(el){el.addEventListener('input',calc);});\n  calc();\n})();\n</script>",
+      "fallbackImage": {
+        "_type": "image",
+        "alt": "Client value calculator showing hours per week times bill rate times months of service",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-8eb74fa12111b44f256296da12a202756ad7bc70-2460x1074-png"
+        }
+      },
+      "height": 560
+    },
+    {
+      "_type": "block",
+      "_key": "k3i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3h",
+          "marks": [],
+          "text": "Now run the other side of the math: count last month's inquiry calls, and how many became assessments. If ten families called and two booked, the ladder doesn't need to make you great — moving two to four doubles acquisition with zero new marketing spend. That's why call practice beats another channel: every source in the table above gets more valuable when the phone stops leaking."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3k",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [],
+          "text": "Keep the clients you win"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3p",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3m",
+          "href": "/blog/caregiver-retention"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3l",
+          "marks": [],
+          "text": "Acquisition math collapses if clients leave in month two. The levers are the unglamorous ones: send the same caregivers so the family isn't retraining strangers ("
+        },
+        {
+          "_type": "span",
+          "_key": "k3n",
+          "marks": [
+            "k3m"
+          ],
+          "text": "caregiver retention"
+        },
+        {
+          "_type": "span",
+          "_key": "k3o",
+          "marks": [],
+          "text": " is a client-retention strategy wearing a staffing costume), catch small complaints in week one before they become cancellations, and ask happy families for the reviews that feed the next family's Google search. Growth compounds when the front door converts and the back door stays shut."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k3q",
+      "q": "How do home care agencies get their first clients?",
+      "a": "Start with the channels that don't require a reputation: a complete Google Business Profile, personal networks told explicitly that you're open and taking clients, and one paid lead source to fill the empty schedule while referral relationships mature. Then visit the same ten referral partners on a repeating route until the first one tests you."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3r",
+      "q": "Where do private-pay home care leads come from?",
+      "a": "Referral partners (discharge planners, hospices, elder-law attorneys, care managers), Google searches and reviews, word-of-mouth from current families, community presence, and paid aggregators. Relationship sources compound and arrive pre-sold; paid sources are fast, shared, and reward whichever agency answers first."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3s",
+      "q": "Should I buy leads from A Place for Mom or similar aggregators?",
+      "a": "Buy when you have an empty schedule and caregivers ready to work — speed is the whole value. Skip it if nobody owns your phone, because shared leads are a callback race: paying for a lead a competitor converts is the most expensive way to lose. Fix call handling first; it raises the return on every source."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3t",
+      "q": "How long does it take to build a steady client base?",
+      "a": "Expect referral partners to take one to three months of consistent contact before the first client, and three to six for hospital and rehab relationships. Reviews and community presence build over a similar horizon. Paid leads produce in days but stop when you stop paying — which is why the mix matters."
+    },
+    {
+      "_type": "faq",
+      "_key": "k3u",
+      "q": "What's the fastest way to get more clients without new marketing spend?",
+      "a": "Convert more of the calls you already get. Answer live, let the caller tell the story, ask three good questions, quote price attached to a care sketch, and close with two assessment times. Then follow up on day one, three, and seven. Most agencies lose winnable callers on rungs they never practiced."
+    }
+  ],
+  "cover": {
+    "_type": "image",
+    "alt": "A home care agency coordinator taking an inquiry call at her desk, caregiver schedule board behind her",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-f0b77485b9f8f6a4b41621bd652b997b44635d6e-2752x1536-jpg"
+    }
+  },
+  "thumbnail": {
+    "_type": "image",
+    "alt": "A home care coordinator on the phone, taking notes",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-6665d0ac6bf7dcab39f7bab977972f6000d56eb4-1024x1024-jpg"
+    }
+  }
+}

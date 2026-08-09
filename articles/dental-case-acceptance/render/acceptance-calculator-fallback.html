@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f4f6f5;font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding:24px}
+#card{width:1000px;background:#fff;border:1px solid #ececec;border-radius:24px;box-shadow:0 1px 2px rgb(18 18 18/.04),0 12px 32px rgb(18 18 18/.07);padding:40px 44px 36px;color:#121212}
+.eyebrow{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#056631;margin-bottom:12px}
+.dot{width:8px;height:8px;border-radius:50%;background:#056631}
+h1{font-size:29px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin-bottom:7px}
+.sub{font-size:15px;color:#6b6b6b;line-height:1.5;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:stretch}
+.in{border:1px solid #ececec;border-radius:16px;padding:20px;background:#fafafa}
+.f{margin-bottom:16px}
+.fl{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:#333;margin-bottom:8px}
+.fl b{color:#045427;font-size:15px}
+.bar{height:6px;border-radius:99px;background:#d3ebdd;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:#056631}
+.bar span{position:absolute;top:-7px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff;border:3px solid #056631;box-shadow:0 1px 4px rgb(18 18 18/.2)}
+.bm{font-size:11.5px;color:#6b6b6b;margin-top:6px}
+.out{display:flex;flex-direction:column;gap:12px}
+.big{background:#056631;border-radius:16px;padding:20px 22px;color:#fff}
+.bl{font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.85}
+.bv{font-size:34px;font-weight:700;line-height:1.15}
+.bs{font-size:13.5px;opacity:.85;margin-top:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini{background:#fff;border:1px solid #ececec;border-radius:12px;padding:13px 15px}
+.ml{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#6b6b6b}
+.mv{font-size:19px;font-weight:700;color:#045427;margin-top:3px}
+.ms{font-size:11.5px;color:#6b6b6b}
+.foot{margin-top:20px;font-size:12px;color:#8a8a8a}
+</style></head>
+<body>
+<div id="card">
+  <div class="eyebrow"><span class="dot"></span>Case acceptance calculator</div>
+  <h1>What does your case acceptance rate cost you?</h1>
+  <div class="sub">A practice presenting 40 plans a month at the ~45% average, $1,800 average plan value:</div>
+  <div class="grid">
+    <div class="in">
+      <div class="f"><div class="fl"><span>Treatment plans presented / month</span><b>40</b></div><div class="bar"><i style="width:16%"></i><span style="left:16%"></span></div></div>
+      <div class="f"><div class="fl"><span>Acceptance rate</span><b>45%</b></div><div class="bar"><i style="width:41%"></i><span style="left:41%"></span></div><div class="bm">Average: ~45% · top performers: 70–80%</div></div>
+      <div class="f" style="margin-bottom:0"><div class="fl"><span>Average plan value</span><b>$1,800</b></div><div class="bar"><i style="width:19%"></i><span style="left:19%"></span></div></div>
+    </div>
+    <div class="out">
+      <div class="big"><div class="bl">Left on the table each year</div><div class="bv">$475,200</div><div class="bs">22 declined or stalled plans / month</div></div>
+      <div class="row2">
+        <div class="mini"><div class="ml">Accepted now</div><div class="mv">$32,400 / mo</div><div class="ms">18 plans</div></div>
+        <div class="mini"><div class="ml">At +10 points</div><div class="mv">+$86,400 / yr</div><div class="ms">≈ 4 more yeses / mo</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">Open the interactive version on this page to run your own numbers. Benchmarks: Henry Schein One DSO data.</div>
+</div>
+</body></html>

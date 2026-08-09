@@ -23,9 +23,9 @@ Generated from the live Trainio schema + existing published articles (Phase 0, 2
 | `category` | reference | funnel/topic map | See category map below. |
 | `date` | date | publish date | `YYYY-MM-DD` |
 | `updated` | date | re-publish | Optional. |
-| `tags` | array<string> | 01 keywords + variants | The keyword + its close variants. |
+| `tags` | array<string> | 01 keywords + cluster tag | **Tags drive the site's auto-related selection** (when `relatedPosts` is empty, the front-end picks by category + tags). So include ≥1 shared **cluster tag** from the controlled vocabulary — `de-escalation`, `communication`, `patient-experience`, `onboarding-retention`, `accreditation-compliance`, `ai-roleplay`, `front-desk` — alongside the keyword variants. Shared tags connect posts; unique keyword strings don't. (Ported from the EdMe controlled-vocabulary pattern, 2026-07-16.) |
 | `funnelStage` | string | 00 brief | `TOFU` \| `MOFU` \| `BOFU`. |
-| `relatedPosts` | array<reference→post> | cluster links | Optional; leave empty to auto-select. Hand-pick the hub + key spokes. |
+| `relatedPosts` | array<reference→post> | cluster links | Optional override; empty = auto-select by category + tags. Hand-pick the hub + key spokes — **keep to the 3–4 most relevant** (the "Keep reading" block renders ~3; a 9-entry list is curation debt, not linking). Reciprocal-append scripts should replace the weakest entry rather than grow past 4. |
 | `seo` | object | 07 overrides | `{metaTitle, canonical(url), ogImage(image), noIndex(bool)}` — all optional. |
 | `cta` | string | 04 annotation / funnel | `trial`\|`demo`\|`library`\|`custom-scenarios`. CTA band after body. Default `trial`. |
 | `cover` | image+alt | hero asset | ~1600×800. Hero + OG + JSON-LD. `{asset:{_ref}, alt}` |

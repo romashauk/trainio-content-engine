@@ -1,0 +1,1259 @@
+{
+  "_id": "drafts.healthcare-training-software",
+  "_type": "post",
+  "title": "Healthcare Training Software: The 3 Types You Need",
+  "slug": {
+    "_type": "slug",
+    "current": "healthcare-training-software"
+  },
+  "headline": "Healthcare Training Software: The 3 Types You Need",
+  "description": "Healthcare training software isn't one thing — it's three jobs. The healthcare-native tools for compliance, clinical skills, and the practice layer most teams miss.",
+  "funnelStage": "BOFU",
+  "cta": "library",
+  "tags": [
+    "healthcare training software",
+    "healthcare training platforms",
+    "best healthcare training software",
+    "healthcare LMS",
+    "nurse training software",
+    "healthcare training tools"
+  ],
+  "date": "2026-07-07",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy1Pv"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "\"Healthcare training software\" gets treated like one category, but it's really three jobs — and most buyers already own a tool for the first one. If you have Relias or HealthStream, you don't have a software problem; you have a gap problem. The honest question isn't \"what's the best healthcare training software\" — it's \"which type closes the gap my current tool leaves?\" This guide maps the three types, names the healthcare-native tools in each (no generic LMSs padding the list), and shows where each one actually fits — including the practice layer most teams don't realize is missing."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kc",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "Healthcare training software spans three distinct jobs: deliver-and-prove compliance (an LMS), build clinical skills (a clinical/CE platform), and build soft skills through practice (a practice layer)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "Most organizations already run a compliance LMS — so the real decision is usually about the gap it leaves, not replacing it."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "Healthcare-native tools tie every module to a regulation and produce the surveyor's audit trail; generic LMSs make you build and supply that yourself."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "No single tool is \"the best.\" The right pick depends on the job you're solving — and many teams need two."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "The most overlooked gap: completion tracking proves a nurse watched a module, not that they can de-escalate an angry family in the moment."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ke",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "What is healthcare training software?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "Healthcare training software is any platform used to train and develop healthcare staff — but that umbrella covers three very different jobs. Most tools sold as \"healthcare training software\" do the first: deliver courses, track completion, and produce the compliance record a surveyor asks for. A second group builds clinical competency and continuing education. A third — the newest and least understood — builds the soft skills (communication, de-escalation) through realistic practice. Conflating them is why buyers end up frustrated: they buy a compliance LMS, then wonder why staff still freeze during hard conversations."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ki",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "Healthcare-native vs. horizontal (why generic LMSs aren't on this list)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kk",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [],
+          "text": "You'll see generic platforms — Docebo, Moodle, iSpring — on other \"healthcare training software\" lists. They're left off this one on purpose. A healthcare-native tool ties every module to a regulation (HIPAA, OSHA bloodborne pathogens, CMS conditions of participation, Joint Commission standards, license/CE renewal) and produces the completion-to-the-individual audit trail a surveyor will demand. A horizontal LMS is an empty shell you configure and supply that content for yourself. For a healthcare buyer, native beats horizontal — you're paying for the regulatory content and the audit trail, not just the delivery engine."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "km",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": "The three types of healthcare training software"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ko",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": "Before comparing tools, get the categories straight — because the right tool depends entirely on which job you're solving. The three:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kr",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [
+            "strong"
+          ],
+          "text": "Compliance & workforce LMS"
+        },
+        {
+          "_type": "span",
+          "_key": "kq",
+          "marks": [],
+          "text": " — delivers required training, tracks completion, and proves it to a surveyor."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "ku",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ks",
+          "marks": [
+            "strong"
+          ],
+          "text": "Clinical skills & CE"
+        },
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [],
+          "text": " — builds and documents clinical competency and continuing education."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kv",
+          "marks": [
+            "strong"
+          ],
+          "text": "The practice layer"
+        },
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": " — builds soft skills like communication and de-escalation through realistic rehearsal."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "kz",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": "Use the explorer below to see which job each tool does and who it's for."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k10",
+      "mode": "inline",
+      "title": "The three types of healthcare training software",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#htsx{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#htsx *{box-sizing:border-box}\n#htsx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:htsxIn .5s ease both}\n@keyframes htsxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#htsx .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--border)}\n#htsx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)}\n#htsx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:htsxPulse 2.6s infinite}\n@keyframes htsxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#htsx .count{font-size:.8125rem;color:var(--ink-500)}\n#htsx .body{display:grid;grid-template-columns:230px 1fr;gap:0}\n#htsx .steps{border-right:1px solid var(--border);padding:10px}\n#htsx .step{display:block;width:100%;text-align:left;font-family:inherit;border:0;background:transparent;border-radius:var(--r-md);padding:12px 12px;cursor:pointer;transition:background .15s;margin-bottom:2px}\n#htsx .step:hover{background:var(--brand-50)}\n#htsx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}\n#htsx .step.active{background:var(--brand-600)}\n#htsx .step .t{font-size:.9375rem;font-weight:600;color:var(--ink-900);line-height:1.25}\n#htsx .step.active .t{color:#fff}\n#htsx .step .s{font-size:.75rem;color:var(--ink-500);margin-top:3px}\n#htsx .step.active .s{color:rgba(255,255,255,.8)}\n#htsx .detail{padding:22px 24px;animation:htsxIn .4s ease both}\n#htsx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}\n#htsx .job{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#htsx .dname{font-size:1.35rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 9px}\n#htsx .dwhat{font-size:1rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}\n#htsx .tools{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 14px}\n#htsx .tool{font-size:.8125rem;font-weight:600;color:var(--brand-700);background:var(--brand-50);border:1px solid var(--brand-100);border-radius:999px;padding:5px 12px}\n#htsx .who{font-size:.9375rem;line-height:1.55;color:var(--ink-700);background:var(--subtle);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}\n#htsx .who b{color:var(--brand-700);font-weight:600}\n#htsx .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n@media(max-width:560px){#htsx .body{grid-template-columns:1fr}#htsx .steps{border-right:0;border-bottom:1px solid var(--border);display:flex;gap:6px}#htsx .step{flex:1}#htsx .step .s{display:none}}\n</style>\n<div id=\"htsx\">\n<h2 class=\"sr\">Interactive explorer of the three types of healthcare training software. Select a type to see the job it does, the healthcare-native tools, and who it's for.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Healthcare training software · the 3 types</span><span class=\"count\">by the job it does</span></div>\n  <div class=\"body\">\n    <div class=\"steps\" id=\"htsx-steps\"></div>\n    <div class=\"detail\" id=\"htsx-detail\"></div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var S=[\n    {n:'Compliance & workforce LMS',sub:'Deliver · track · prove',job:'The system of record',\n     w:'Assigns required training, tracks completion to the individual, and produces the audit trail a surveyor asks for. Every module ties to a regulation (HIPAA, OSHA, CMS, Joint Commission). This is what most teams already own.',\n     tools:['Relias','HealthStream','MedTrainer','CareAcademy'],\n     who:'For <b>accredited organizations</b> that need to assign, document, and prove compliance training. If you can\\'t show a surveyor who completed what, this is the gap.'},\n    {n:'Clinical skills & CE',sub:'Build clinical competency',job:'Clinical content',\n     w:'Delivers accredited continuing education and builds clinical competency — depth in specific disciplines (rehab, PT, MSK), plus patient-education content clinicians can assign.',\n     tools:['MedBridge'],\n     who:'For <b>rehab, therapy, and clinical teams</b> that need accredited CE and clinical skill-building — not compliance admin or soft-skills practice.'},\n    {n:'The practice layer',sub:'Build soft skills',job:'Readiness, not completion',\n     w:'Builds the soft skills completion can\\'t — de-escalation, hard conversations, patient communication — through realistic rehearsal with feedback. A layer you add alongside your LMS, not instead of it.',\n     tools:['Trainio'],\n     who:'For teams whose staff <b>pass the modules but freeze in real conversations</b>. It won\\'t track your OSHA training — it makes people ready for the moment that isn\\'t in a slide deck.'}\n  ];\n  var root=document.getElementById('htsx'); if(!root) return;\n  var stepsEl=root.querySelector('#htsx-steps'), detail=root.querySelector('#htsx-detail');\n  var html=''; S.forEach(function(s,i){html+='<button class=\"step\" data-i=\"'+i+'\" aria-pressed=\"false\"><span class=\"t\">'+s.n+'</span><span class=\"s\">'+s.sub+'</span></button>';});\n  stepsEl.innerHTML=html;\n  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));\n  function paint(i){var s=S[i];\n    detail.innerHTML='<span class=\"job\">'+s.job+'</span><h3 class=\"dname\">'+s.n+'</h3><p class=\"dwhat\">'+s.w+'</p><div class=\"tools\">'+s.tools.map(function(t){return '<span class=\"tool\">'+t+'</span>';}).join('')+'</div><p class=\"who\">'+s.who+'</p>';}\n  function show(i,animate){\n    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-pressed',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},120);}\n    else paint(i);\n  }\n  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "fallbackImage": {
+        "_type": "image",
+        "alt": "an interactive explorer of the three types of healthcare training software and the tools in each",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-85c84a15deb382f61cf7667fcd4302ce2f36caad-2000x910-png"
+        }
+      },
+      "height": 560
+    },
+    {
+      "_type": "block",
+      "_key": "k12",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [],
+          "text": "Compliance & workforce LMS (your system of record)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k14",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k13",
+          "marks": [],
+          "text": "This is what most people mean by \"healthcare training software\": the system that assigns required training, tracks completion to the individual, and produces the audit trail. If you're accredited, this is your system of record — and you probably already have one. These four are the healthcare-native leaders."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k16",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k15",
+          "marks": [],
+          "text": "Relias"
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k7ps",
+      "alt": "Relias homepage",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-60f6bf3b8117a49057d0ba104a1457bfb3f91d74-1600x800-webp"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k1a",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k17",
+          "href": "https://www.relias.com"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [
+            "k17"
+          ],
+          "text": "Relias"
+        },
+        {
+          "_type": "span",
+          "_key": "k19",
+          "marks": [],
+          "text": " is the heavyweight for compliance-driven training in behavioral health, post-acute, and senior care, built around a large library of over 3,000 accredited, healthcare-specific courses. Its strength is breadth: if you need a course for a regulation, Relias almost certainly has it, pre-built and maintained. That's also its trade-off — it's a big, compliance-first system that rewards organizations with the scale and admin capacity to run it, and teams sometimes describe the experience as course-completion-heavy rather than engaging."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1b",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1c",
+          "marks": [],
+          "text": " mid-to-large, compliance-heavy organizations that want the deepest healthcare course library and don't want to build content themselves."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1e",
+          "marks": [
+            "strong"
+          ],
+          "text": "Where it's weaker:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1f",
+          "marks": [],
+          "text": " it's a system of record, not a place staff practice a hard conversation."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1i",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1h",
+          "marks": [],
+          "text": "HealthStream"
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k7pt",
+      "alt": "HealthStream homepage",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-c0637ab3ed5c33e4f247c3d9df574f9be4e0b4ae-1600x800-webp"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k1m",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1j",
+          "href": "https://www.healthstream.com"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1k",
+          "marks": [
+            "k1j"
+          ],
+          "text": "HealthStream"
+        },
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [],
+          "text": " is the incumbent in large hospitals and health systems, where its platform handles required learning, credentialing, competency management, and scheduling in one workforce ecosystem. If you're a hospital already running it, the appeal is consolidation: one vendor for the workforce-management stack, deeply integrated with clinical operations. The flip side is that it's built for that scale — the breadth and price make it heavy for a small clinic or a single senior-living community."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1n",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1o",
+          "marks": [],
+          "text": " hospitals and health systems that want required learning, credentialing, and competency in one integrated ecosystem."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [
+            "strong"
+          ],
+          "text": "Where it's weaker:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1r",
+          "marks": [],
+          "text": " overkill (and overpriced) for smaller organizations, and — like any LMS — it tracks completion, not readiness."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1u",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [],
+          "text": "MedTrainer"
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k7pu",
+      "alt": "MedTrainer homepage",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-6722836a79ea4fdf8b03b99bf4636ee0709ff91b-1600x800-webp"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k1y",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1v",
+          "href": "https://medtrainer.com"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1w",
+          "marks": [
+            "k1v"
+          ],
+          "text": "MedTrainer"
+        },
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": "'s pitch is consolidation for smaller and mid-sized healthcare organizations: it combines a healthcare LMS with credentialing and compliance management in a single platform. For a clinic, ASC, or growing group that doesn't want three separate systems, having training, credentialing, and compliance documents in one place is the draw. Its course library isn't as deep as Relias's, so content-heavy enterprises may outgrow it, but for the \"we just need compliance handled without enterprise complexity\" buyer it hits the mark."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k21",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k20",
+          "marks": [],
+          "text": " small-to-mid healthcare orgs wanting training, credentialing, and compliance in one tool."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k24",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [
+            "strong"
+          ],
+          "text": "Where it's weaker:"
+        },
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [],
+          "text": " thinner course catalog than the enterprise incumbents."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k26",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k25",
+          "marks": [],
+          "text": "CareAcademy"
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k7pv",
+      "alt": "CareAcademy homepage",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-b0e31d2182ad38e3afd91aae12439e769c35c2f6-1600x800-webp"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k2a",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k27",
+          "href": "https://careacademy.com"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [
+            "k27"
+          ],
+          "text": "CareAcademy"
+        },
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [],
+          "text": " is purpose-built for the caregiver workforce — home care, home health, and senior living — with a mobile-friendly design that lets caregivers complete required training on a phone, and compliance tracking aimed at state caregiver requirements. In a workforce that's distributed, high-turnover, and rarely at a desk, mobile-friendly delivery isn't a nice-to-have; it's the difference between training getting done or not."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2c",
+          "marks": [],
+          "text": " home care, home health, and senior-living operators managing caregiver compliance at scale."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2e",
+          "marks": [
+            "strong"
+          ],
+          "text": "Where it's weaker:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": " it's built for the caregiver-compliance use case, not hospital clinical education or deep skills practice."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2i",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": "Clinical skills & continuing education"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2j",
+          "marks": [],
+          "text": "A different job from compliance: building and maintaining clinical competency and delivering accredited continuing education. This is where clinical content depth matters more than compliance administration."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2m",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [],
+          "text": "MedBridge"
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k7pw",
+      "alt": "MedBridge homepage",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-8bf5ce8679979f64b57bfc6aa34606c5282d65dd-1600x800-webp"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2n",
+          "href": "https://www.medbridge.com"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2o",
+          "marks": [
+            "k2n"
+          ],
+          "text": "MedBridge"
+        },
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": " focuses on clinical education and continuing education, with 2,500+ accredited courses across 15+ disciplines and particular depth in rehabilitation, physical therapy, and musculoskeletal care, plus patient-education and home-exercise content clinicians can assign. For therapy and rehab teams especially, it functions as both a CE library and a clinical-skills platform, and the patient-education side extends it past staff training into care delivery. It's less a compliance-admin system than a clinical-content one."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [],
+          "text": " rehab, therapy, and clinical teams that need accredited CE and clinical skill-building with strong MSK content."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [
+            "strong"
+          ],
+          "text": "Where it's weaker:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [],
+          "text": " it's clinical-content-led, not a compliance system of record or a soft-skills tool."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2y",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2x",
+          "marks": [],
+          "text": "The practice layer — building the soft skills completion can't"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k34",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2z",
+          "marks": [],
+          "text": "Here's the gap none of the tools above fill, and the one buyers feel most. A compliance LMS proves a nurse "
+        },
+        {
+          "_type": "span",
+          "_key": "k30",
+          "marks": [
+            "em"
+          ],
+          "text": "watched"
+        },
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [],
+          "text": " a de-escalation module; it can't prove she can actually calm a furious family member at 2 a.m. The healthcare training leaders we talk to already own an LMS — what they're hunting for is readiness, not another completion tracker. Training that's \"watch a video, click through slides, pass a quiz\" doesn't build the muscle for a hard conversation. Practice does. That's a distinct category: a practice layer you add "
+        },
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [
+            "em"
+          ],
+          "text": "alongside"
+        },
+        {
+          "_type": "span",
+          "_key": "k33",
+          "marks": [],
+          "text": " your LMS, not instead of it."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k36",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [],
+          "text": "Trainio"
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "k7px",
+      "alt": "Trainio homepage",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-924de6a265a70878361f53dfe54f8237bb810649-1600x800-webp"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k3i",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k37",
+          "href": "https://www.trainio.ai"
+        },
+        {
+          "_type": "link",
+          "_key": "k3c",
+          "href": "/blog/best-ai-roleplay-training-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k3f",
+          "href": "/blog/de-escalation-training-healthcare-workers"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k38",
+          "marks": [
+            "k37"
+          ],
+          "text": "Trainio"
+        },
+        {
+          "_type": "span",
+          "_key": "k39",
+          "marks": [],
+          "text": " is a practice layer for healthcare soft skills: staff rehearse realistic patient and family conversations — an angry patient, a grieving family, a de-escalation — out loud with an AI voice persona, and get rubric-based feedback plus competency records you can keep on file. It's built for the job the others don't do: turning \"knows the policy\" into \"can do it under pressure,\" across a library of 1,000+ healthcare scenarios. To be clear about fit: "
+        },
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [
+            "strong"
+          ],
+          "text": "Trainio is not your LMS or system of record"
+        },
+        {
+          "_type": "span",
+          "_key": "k3b",
+          "marks": [],
+          "text": " — it doesn't track your OSHA modules or store credentials, and it won't replace Relias or HealthStream. It's the practice layer you add when completion tracking isn't producing ready staff. For the mechanics, see our guide to "
+        },
+        {
+          "_type": "span",
+          "_key": "k3d",
+          "marks": [
+            "k3c"
+          ],
+          "text": "AI roleplay training for healthcare"
+        },
+        {
+          "_type": "span",
+          "_key": "k3e",
+          "marks": [],
+          "text": " and how it powers "
+        },
+        {
+          "_type": "span",
+          "_key": "k3g",
+          "marks": [
+            "k3f"
+          ],
+          "text": "de-escalation training"
+        },
+        {
+          "_type": "span",
+          "_key": "k3h",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3l",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3k",
+          "marks": [],
+          "text": " teams whose staff pass the modules but still struggle with real conversations."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3m",
+          "marks": [
+            "strong"
+          ],
+          "text": "Where it's weaker:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3n",
+          "marks": [],
+          "text": " it's a specialist, not a suite — you pair it with your compliance LMS."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3q",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3p",
+          "marks": [],
+          "text": "How to choose (by the job you're solving)"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3r",
+          "marks": [],
+          "text": "Don't shop for \"the best healthcare training software\" — shop for the job you need done:"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3v",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3t",
+          "marks": [
+            "strong"
+          ],
+          "text": "You need to assign, track, and prove compliance training"
+        },
+        {
+          "_type": "span",
+          "_key": "k3u",
+          "marks": [],
+          "text": " → a compliance & workforce LMS (Relias or HealthStream at enterprise scale; MedTrainer for smaller orgs; CareAcademy for caregiver workforces)."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3w",
+          "marks": [
+            "strong"
+          ],
+          "text": "You need clinical competency and accredited CE"
+        },
+        {
+          "_type": "span",
+          "_key": "k3x",
+          "marks": [],
+          "text": " → a clinical platform like MedBridge."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k41",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3z",
+          "marks": [
+            "strong"
+          ],
+          "text": "Your staff pass the modules but freeze in real conversations"
+        },
+        {
+          "_type": "span",
+          "_key": "k40",
+          "marks": [],
+          "text": " → a practice layer like Trainio."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k47",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k44",
+          "href": "/blog/how-to-improve-hcahps-scores"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k42",
+          "marks": [
+            "strong"
+          ],
+          "text": "Most organizations need two:"
+        },
+        {
+          "_type": "span",
+          "_key": "k43",
+          "marks": [],
+          "text": " a compliance LMS as the system of record, plus a practice layer for the soft skills that actually move incidents, complaints, and "
+        },
+        {
+          "_type": "span",
+          "_key": "k45",
+          "marks": [
+            "k44"
+          ],
+          "text": "HCAHPS scores"
+        },
+        {
+          "_type": "span",
+          "_key": "k46",
+          "marks": [],
+          "text": ". They solve different jobs; owning one doesn't cover the other."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k49",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k48",
+          "marks": [],
+          "text": "The fastest way to decide is to name your gap out loud. If it's \"we can't prove training happened,\" that's an LMS problem. If it's \"our people know what to do but can't do it when it's tense,\" no LMS will fix that — and that's the gap most teams miss."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k4a",
+      "q": "What is healthcare training software?",
+      "a": "Healthcare training software is any platform used to train healthcare staff, spanning three jobs: compliance and workforce training (an LMS that delivers, tracks, and proves required training), clinical skills and continuing education, and a practice layer that builds soft skills like communication and de-escalation through realistic rehearsal. The right type depends on which job you're solving."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4b",
+      "q": "Is an LMS the same as healthcare training software?",
+      "a": "An LMS is one type of healthcare training software, not a synonym for it. A healthcare LMS delivers and tracks courses and produces the compliance audit trail — that's its job. But it doesn't build clinical competency or the soft skills that need practice. Treating \"LMS\" and \"healthcare training software\" as the same thing is why buyers overlook the gaps their LMS leaves."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4c",
+      "q": "What's the best healthcare training software?",
+      "a": "There isn't a single best — it depends on the job. For compliance and workforce training, Relias and HealthStream lead at enterprise scale, with MedTrainer for smaller orgs and CareAcademy for caregivers. For clinical CE, MedBridge. For building soft skills through practice, a practice layer like Trainio. Match the tool to the gap you have, not to a ranking."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4d",
+      "q": "Do you need both an LMS and a practice tool?",
+      "a": "Often, yes. A compliance LMS is your system of record — it assigns, tracks, and proves required training. A practice layer builds the skills completion can't: de-escalation, difficult conversations, patient communication. They do different jobs, so owning an LMS doesn't cover the practice gap, and a practice tool won't handle your compliance tracking. Many healthcare teams run one of each."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4e",
+      "q": "Is healthcare-native software better than a general LMS?",
+      "a": "For most healthcare buyers, yes. Healthcare-native tools tie training to specific regulations (HIPAA, OSHA, CMS, Joint Commission) and produce the audit trail surveyors expect, with the content pre-built. A general LMS is a delivery engine you have to supply that healthcare content and compliance structure for yourself — more work, and easier to get wrong when a surveyor comes."
+    }
+  ],
+  "cover": {
+    "_type": "image",
+    "alt": "A healthcare training leader comparing software options on a laptop",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-ac5a37c22b7b5b450e8061c5a12200eddc335e20-2752x1536-jpg"
+    }
+  },
+  "thumbnail": {
+    "_type": "image",
+    "alt": "A healthcare administrator reviewing training-software options",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-243510fc6960de26c4f966627d23172f26cc5311-2048x2048-jpg"
+    }
+  }
+}

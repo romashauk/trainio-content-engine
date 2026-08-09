@@ -1,0 +1,74 @@
+<div id="rrb" class="rrbx">
+  <style>
+  #rrb{--rrb-accent:#0f766e;--rrb-bg:#f8fafc;--rrb-border:#e2e8f0;--rrb-ink:#0f172a;--rrb-muted:#475569;--rrb-warn:#b45309;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--rrb-ink);max-width:760px;margin:0 auto;border:1px solid var(--rrb-border);border-radius:12px;padding:22px;background:var(--rrb-bg)}
+  #rrb *{box-sizing:border-box}
+  #rrb .rrb-title{font-size:19px;font-weight:800;margin-bottom:4px}
+  #rrb .rrb-sub{font-size:14px;color:var(--rrb-muted);margin-bottom:14px;line-height:1.5}
+  #rrb .rrb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  #rrb .rrb-tab{flex:1 1 160px;cursor:pointer;border:1px solid var(--rrb-border);background:#fff;border-radius:10px;padding:11px 13px;text-align:left;transition:.13s;font:inherit;color:inherit}
+  #rrb .rrb-tab:hover{border-color:var(--rrb-accent)}
+  #rrb .rrb-tab[aria-selected="true"]{background:var(--rrb-accent);border-color:var(--rrb-accent);color:#fff}
+  #rrb .rrb-tab b{display:block;font-size:15px;font-weight:700}
+  #rrb .rrb-tab span{display:block;font-size:12px;opacity:.85;margin-top:2px}
+  #rrb .rrb-panel{border:1px solid var(--rrb-border);background:#fff;border-radius:12px;padding:18px}
+  #rrb .rrb-k{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--rrb-muted);font-weight:700;margin:12px 0 4px}
+  #rrb .rrb-k:first-child{margin-top:0}
+  #rrb .rrb-say{background:var(--rrb-bg);border-left:3px solid var(--rrb-accent);border-radius:0 8px 8px 0;padding:12px 14px;font-size:15px;line-height:1.55}
+  #rrb .rrb-why{font-size:14px;line-height:1.55;color:var(--rrb-muted)}
+  #rrb .rrb-never{font-size:14px;line-height:1.55;color:var(--rrb-warn);font-weight:600}
+  #rrb .rrb-copy{display:inline-block;margin-top:12px;cursor:pointer;border:0;background:var(--rrb-accent);color:#fff;border-radius:8px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700}
+  </style>
+  <div class="rrb-title">Pick the review. Get the reply.</div>
+  <div class="rrb-sub">Four situations the standard templates don't cover. Every reply follows the same law: thank, decline to discuss care in public, offer a private door. Replace bracketed parts and post once.</div>
+  <div class="rrb-tabs" role="tablist" aria-label="Review situations">
+    <button type="button" class="rrb-tab" role="tab" data-i="0" aria-selected="true"><b>Billing dispute</b><span>"They overcharged me"</span></button>
+    <button type="button" class="rrb-tab" role="tab" data-i="1" aria-selected="false"><b>Staff accusation</b><span>"The receptionist was rude"</span></button>
+    <button type="button" class="rrb-tab" role="tab" data-i="2" aria-selected="false"><b>Clinical outcome</b><span>"The treatment didn't work"</span></button>
+    <button type="button" class="rrb-tab" role="tab" data-i="3" aria-selected="false"><b>Suspected fake</b><span>"Never a patient here"</span></button>
+  </div>
+  <div class="rrb-panel" id="rrb-panel" role="tabpanel"></div>
+  <script>
+  (function(){
+    var EM="\u2014", LQ="\u201c", RQ="\u201d", AP="\u2019";
+    var data=[
+      {say:"Thank you for flagging this. Billing questions deserve a real answer, and privacy law keeps us from discussing any account "+EM+" or confirming whether someone has been a patient "+EM+" in a public reply. Please call [Billing lead] at [number] and we"+AP+"ll walk through it line by line.",
+       why:"Names a concrete next step (line-by-line walk-through), which future readers register as accountability "+EM+" without conceding or disputing the charge in public.",
+       never:"Never post the amount, the insurance outcome, or "+LQ+"our records show"+RQ+" anything. A balance is protected health information."},
+      {say:"Thank you for this feedback. How our team treats people matters to us, and we review concerns like this seriously "+EM+" but privacy law prevents us from discussing any visit publicly, or confirming who has been here. If you"+AP+"re willing, please call [Manager] at [number] so we can hear exactly what happened.",
+       why:"Signals the team is accountable without convicting your own staff in public "+EM+" or calling the reviewer a liar. Both destroy trust with different audiences.",
+       never:"Never defend the named employee point-by-point, and never promise discipline in the reply. Investigate off Google."},
+      {say:"Thank you for sharing this. We can"+AP+"t discuss anyone"+AP+"s care or treatment in a public forum "+EM+" federal privacy law is strict about that, even when details have already been posted. Please contact [Clinical lead] at [number]; conversations about care belong between you and your care team.",
+       why:"Outcome complaints are the highest-risk replies "+EM+" any clinical context you add is a textbook HIPAA disclosure. This is the one to hand to the most senior person, not the most online one.",
+       never:"Never explain the treatment rationale, cite their chart, or imply noncompliance. That exact pattern cost a New Jersey practice $30,000."},
+      {say:"Thank you for the feedback. We take every review seriously, though we can"+AP+"t discuss individuals or confirm who has or hasn"+AP+"t been a patient here. If you believe you"+AP+"ve reviewed the wrong practice, we"+AP+"d appreciate a second look "+EM+" and we"+AP+"re at [number] for anything we can help resolve.",
+       why:"Reads as calm and credible to future patients while you flag the review through the platform"+AP+"s reporting flow in parallel.",
+       never:"Never write "+LQ+"this person was never seen here"+RQ+" "+EM+" stating who is not your patient is still a statement about patient status. Flag it; don"+AP+"t litigate it in the reply."}
+    ];
+    var root=document.getElementById("rrb"); if(!root)return;
+    var panel=root.querySelector("#rrb-panel"), tabs=root.querySelectorAll(".rrb-tab");
+    function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+    function render(i){
+      var d=data[i];
+      panel.innerHTML='<div class="rrb-k">The reply to post</div><div class="rrb-say" id="rrb-say">'+esc(d.say)+'</div>'+
+        '<div class="rrb-k">Why it works</div><div class="rrb-why">'+esc(d.why)+'</div>'+
+        '<div class="rrb-k">What never goes in it</div><div class="rrb-never">'+esc(d.never)+'</div>'+
+        '<button type="button" class="rrb-copy" id="rrb-copy">Copy this reply</button>';
+      var btn=panel.querySelector("#rrb-copy");
+      btn.addEventListener("click",function(){
+        var t=panel.querySelector("#rrb-say").textContent;
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t);}
+        btn.textContent="Copied";
+        setTimeout(function(){btn.textContent="Copy this reply";},1600);
+      });
+    }
+    for(var j=0;j<tabs.length;j++){
+      tabs[j].addEventListener("click",function(){
+        for(var n=0;n<tabs.length;n++)tabs[n].setAttribute("aria-selected","false");
+        this.setAttribute("aria-selected","true");
+        render(parseInt(this.getAttribute("data-i"),10));
+      });
+    }
+    render(0);
+  })();
+  </script>
+</div>

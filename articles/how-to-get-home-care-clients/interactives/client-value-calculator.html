@@ -1,0 +1,94 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');
+#hccv{color-scheme:light;
+  --brand-100:#d3ebdd;--brand-600:#056631;--brand-700:#045427;
+  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;
+  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);
+  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:820px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}
+#hccv *{box-sizing:border-box}
+#hccv .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:hccvIn .5s ease both}
+@keyframes hccvIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#hccv .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--border)}
+#hccv .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}
+#hccv .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:hccvPulse 2.6s infinite}
+@keyframes hccvPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}
+#hccv .hint{font-size:.8125rem;color:var(--ink-500)}
+#hccv .body{display:grid;grid-template-columns:1fr 1fr;gap:0}
+#hccv .inputs{padding:20px 22px;border-right:1px solid var(--border)}
+#hccv .field{margin-bottom:18px}
+#hccv .lab{display:flex;justify-content:space-between;align-items:baseline;font-size:.8125rem;font-weight:600;color:var(--ink-700);margin-bottom:8px}
+#hccv .lab .val{font-size:1rem;font-weight:700;color:var(--brand-700);font-variant-numeric:tabular-nums}
+#hccv input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--brand-600) var(--fill,50%),var(--brand-100) var(--fill,50%));outline:none;cursor:pointer}
+#hccv input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--brand-600);box-shadow:0 1px 4px rgb(18 18 18/.2);cursor:grab}
+#hccv input[type=range]:focus-visible{outline:2px solid var(--brand-600);outline-offset:3px}
+#hccv .scale{display:flex;justify-content:space-between;font-size:.6875rem;color:var(--ink-500);margin-top:5px}
+#hccv .out{padding:20px 22px;background:var(--subtle);display:flex;flex-direction:column}
+#hccv .big{background:var(--brand-600);border-radius:var(--r-lg);padding:16px 18px;color:#fff;margin-bottom:12px}
+#hccv .big .bl{font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.85}
+#hccv .big .bv{font-size:1.9rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+#hccv .big .bs{font-size:.8125rem;opacity:.85;margin-top:2px}
+#hccv .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#hccv .mini{background:#fff;border:1px solid var(--border);border-radius:var(--r-md);padding:11px 13px}
+#hccv .mini .ml{font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-500)}
+#hccv .mini .mv{font-size:1.15rem;font-weight:700;color:var(--brand-700);margin-top:3px;font-variant-numeric:tabular-nums}
+#hccv .mini .ms{font-size:.71rem;color:var(--ink-500);margin-top:1px}
+#hccv .note{font-size:.75rem;color:var(--ink-500);line-height:1.45;margin-top:auto;padding-top:12px}
+#hccv .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:600px){#hccv .body{grid-template-columns:1fr}#hccv .inputs{border-right:0;border-bottom:1px solid var(--border)}}
+</style>
+<div id="hccv">
+<h2 class="sr">Interactive client value calculator: set weekly hours, your bill rate, and expected months of service to see what one private-pay home care client is worth — and what one extra converted inquiry call per month adds in a year.</h2>
+<div class="panel">
+  <div class="head"><span class="eyebrow"><span class="dot"></span>What one client is worth</span><span class="hint">drag the sliders — your numbers</span></div>
+  <div class="body">
+    <div class="inputs">
+      <div class="field">
+        <div class="lab"><span>Care hours per week</span><span class="val" id="hccv-vhours">20 hrs</span></div>
+        <input type="range" id="hccv-hours" min="4" max="40" step="1" value="20" aria-label="Care hours per week">
+        <div class="scale"><span>4</span><span>40</span></div>
+      </div>
+      <div class="field">
+        <div class="lab"><span>Your bill rate</span><span class="val" id="hccv-vrate">$32/hr</span></div>
+        <input type="range" id="hccv-rate" min="22" max="48" step="1" value="34" aria-label="Bill rate per hour">
+        <div class="scale"><span>$22</span><span>$48</span></div>
+      </div>
+      <div class="field">
+        <div class="lab"><span>Months of service</span><span class="val" id="hccv-vmonths">10 mo</span></div>
+        <input type="range" id="hccv-months" min="2" max="24" step="1" value="10" aria-label="Expected months of service">
+        <div class="scale"><span>2</span><span>24</span></div>
+      </div>
+    </div>
+    <div class="out">
+      <div class="big"><div class="bl">Revenue from one client</div><div class="bv" id="hccv-total">$0</div><div class="bs" id="hccv-totalsub">over the length of service</div></div>
+      <div class="row2">
+        <div class="mini"><div class="ml">Per month of care</div><div class="mv" id="hccv-monthly">$0</div><div class="ms">at your hours &amp; rate</div></div>
+        <div class="mini"><div class="ml">+1 booked call / month</div><div class="mv" id="hccv-extra">$0</div><div class="ms">12 extra clients over a year, in lifetime value</div></div>
+      </div>
+      <div class="note">Estimates use your inputs only — no industry defaults assumed. For market rate context, see Genworth's Cost of Care Survey; rates vary widely by region and service type.</div>
+    </div>
+  </div>
+</div></div>
+<script>
+(function(){
+  var root=document.getElementById('hccv'); if(!root) return;
+  var hours=root.querySelector('#hccv-hours'), rate=root.querySelector('#hccv-rate'), months=root.querySelector('#hccv-months');
+  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US');};
+  function fill(el){var p=(el.value-el.min)/(el.max-el.min)*100;el.style.setProperty('--fill',p+'%');}
+  function calc(){
+    var H=+hours.value, R=+rate.value, M=+months.value;
+    var monthly=H*R*4.33, lifetime=monthly*M;
+    // +1 booked call per month over a year = 12 extra clients, each worth one lifetime value
+    var extra=lifetime*12;
+    root.querySelector('#hccv-vhours').textContent=H+' hrs';
+    root.querySelector('#hccv-vrate').textContent='$'+R+'/hr';
+    root.querySelector('#hccv-vmonths').textContent=M+' mo';
+    root.querySelector('#hccv-total').textContent=fmt(lifetime);
+    root.querySelector('#hccv-totalsub').textContent='over '+M+' months of service';
+    root.querySelector('#hccv-monthly').textContent=fmt(monthly);
+    root.querySelector('#hccv-extra').textContent=fmt(extra);
+    [hours,rate,months].forEach(fill);
+  }
+  [hours,rate,months].forEach(function(el){el.addEventListener('input',calc);});
+  calc();
+})();
+</script>

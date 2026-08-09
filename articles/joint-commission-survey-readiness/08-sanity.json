@@ -7,7 +7,7 @@
     "current": "joint-commission-survey-readiness"
   },
   "headline": "Joint Commission Survey Readiness: A Practical Checklist and How to Prepare",
-  "description": "How to get Joint Commission survey-ready: what surveyors check, tracer methodology, a practical readiness checklist, and the staff-readiness step most teams miss.",
+  "description": "How to get Joint Commission survey-ready: what surveyors check, tracer methodology, a readiness checklist, and the staff-readiness step teams miss.",
   "funnelStage": "MOFU",
   "cta": "demo",
   "tags": [
@@ -18,7 +18,7 @@
     "what is a joint commission survey",
     "tracer methodology"
   ],
-  "date": "2026-06-30",
+  "date": "2026-07-21",
   "author": {
     "_type": "reference",
     "_ref": "HipUx4AkhoAVzOqaoIy12z"
@@ -318,7 +318,7 @@
           "_type": "span",
           "_key": "k13",
           "marks": [],
-          "text": " examine a high-risk process across the whole organization — medication management, infection prevention and control, or data use, for example. Because the tracer follows real care, surveyors end up talking to whoever happens to be on shift. There's no way to script which staff get questioned, which is exactly why broad readiness matters more than a polished show team."
+          "text": " examine a high-risk process across the whole organization — medication management, infection prevention and control, or data use, for example. Because the tracer follows real care, surveyors end up talking to whoever happens to be on shift. There's no way to script which staff get questioned, which is exactly why broad readiness matters more than a polished show team. Many teams keep a dedicated Joint Commission tracer checklist — the bedside questions surveyors actually ask — alongside the master readiness checklist below."
         }
       ]
     },

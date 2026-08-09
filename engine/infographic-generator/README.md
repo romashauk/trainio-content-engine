@@ -80,6 +80,24 @@ corpus of its own** — never leave a placeholder number in a shipped image, and
 never present one as a Trainio finding. Swap every value for the article's own
 sourced data, then rewrite the eyebrow and footer note.
 
+### The footer note is a SOURCE LINE or it is empty
+
+Roman's rule (2026-07-29): **no explanatory / hedging footers on images.**
+
+- The image carries numbers → the note is the **source**, as short as possible
+  ("Activated Insights 2025 Benchmarking Report, ~1,000 providers").
+- The image carries no numbers (a qualitative contrast, a process, a framework)
+  → **leave `.note` empty** and keep only the `● Trainio` brand mark. Nothing to
+  source means nothing to caveat.
+- Never write a disclaimer as the footer — "editorial framing", "not a measured
+  distribution", "illustrative only", "sample shape". They read defensive, add
+  zero reader value, and the honesty they were protecting comes from the image
+  containing no fabricated numbers in the first place.
+
+Honesty is enforced by what the image *shows*, not by a caption apologising for
+it. If an image needs a disclaimer to be defensible, the image is wrong — fix
+the image.
+
 Trainio is a **practice layer, not an LMS** — keep LMS framing, LMS buyer
 language and LMS comparisons out of these images entirely (that's EducateMe's
 lane).

@@ -1,0 +1,1225 @@
+{
+  "_id": "drafts.spikes-protocol",
+  "_type": "post",
+  "title": "SPIKES protocol: the six steps and the words to say",
+  "slug": {
+    "_type": "slug",
+    "current": "spikes-protocol"
+  },
+  "headline": "SPIKES protocol: the six steps and the words to say",
+  "description": "The SPIKES protocol explained: what the six steps mean, the words that work at each one, and how to train a team to deliver bad news without practicing on real families.",
+  "funnelStage": "TOFU",
+  "cta": "library",
+  "tags": [
+    "spikes protocol",
+    "spikes framework",
+    "breaking bad news",
+    "delivering bad news to patients",
+    "what does spikes stand for",
+    "how to break bad news to a patient"
+  ],
+  "date": "2026-07-14",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "There's a version of this conversation your team can't take back. A biopsy result. A scan that changed. A parent who came in expecting reassurance. Most clinicians meet the SPIKES protocol once — six letters on a slide during orientation — and then meet their first real family in a corridor with no plan. The protocol was never the hard part. Doing it while someone's world comes apart is. This guide covers the six steps, the words that hold up in the room, what the evidence says about training, and what changes now that results reach patients before you do."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2",
+          "marks": [],
+          "text": "The SPIKES protocol is a six-step framework for delivering serious news to a patient or family — Setting, Perception, Invitation, Knowledge, Empathy, and Strategy. Published in 2000 by Walter Baile, Robert Buckman and colleagues, it is now taught far beyond cancer care."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "ke",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "SPIKES stands for Setting, Perception, Invitation, Knowledge, Empathy, and Strategy — six named steps for delivering serious news."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "The steps that go missing under pressure are the invitation and the pause after the news. Both cost time. Both decide how the conversation lands."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "Knowing the protocol doesn't produce the behavior. Clinicians who get targeted instruction improve measurably; a slide in orientation changes nothing."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "Telehealth strips out the nonverbal cues the empathy step depends on, and portal results mean patients often know before you call."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kd",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc",
+              "marks": [],
+              "text": "The six steps have names, which makes them observable — and that is what makes SPIKES something a team can practice and score rather than admire."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "What is the SPIKES protocol?"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kq",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ki",
+          "href": "https://academic.oup.com/oncolo/article/5/4/302/6386019"
+        },
+        {
+          "_type": "link",
+          "_key": "kn",
+          "href": "https://www.ons.org/publications-research/cjon/14/4/spikes-framework-breaking-bad-news-patients-cancer"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kh",
+          "marks": [],
+          "text": "SPIKES came out of oncology. Walter Baile, Robert Buckman and colleagues published "
+        },
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [
+            "ki"
+          ],
+          "text": "SPIKES — A Six-Step Protocol for Delivering Bad News"
+        },
+        {
+          "_type": "span",
+          "_key": "kk",
+          "marks": [],
+          "text": " in "
+        },
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [
+            "em"
+          ],
+          "text": "The Oncologist"
+        },
+        {
+          "_type": "span",
+          "_key": "km",
+          "marks": [],
+          "text": " in 2000, and the six letters have been on teaching slides ever since. It was written for cancer. It is now used in hospice, intensive care, primary care and genetics — anywhere a result changes a life — and "
+        },
+        {
+          "_type": "span",
+          "_key": "ko",
+          "marks": [
+            "kn"
+          ],
+          "text": "the Oncology Nursing Society teaches the same six steps to nurses"
+        },
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ks",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [],
+          "text": "What makes it useful isn't clever psychology. It's that the steps have names. A named step can be taught, watched and scored, which is more than you can say for \"be compassionate.\" When a conversation goes badly and you sit down to debrief it, \"you skipped the invitation\" is a sentence someone can actually act on."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ku",
+          "href": "/blog/communication-in-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [],
+          "text": "It is also deceptively easy. You can learn SPIKES in ten minutes and fail it in ten seconds. "
+        },
+        {
+          "_type": "span",
+          "_key": "kv",
+          "marks": [
+            "ku"
+          ],
+          "text": "Communication is the first skill to collapse under pressure"
+        },
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": ", and no conversation applies more pressure than this one."
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "kuv4",
+      "alt": "A nurse practitioner sitting down at eye level with an older patient before a difficult conversation",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-4a77a081be8afbd899a25c68f036517fb0826d01-2752x1536-jpg"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "kz",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [],
+          "text": "The six steps of SPIKES — and what to say at each one"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k11",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k10",
+          "marks": [],
+          "text": "Here are the six, in order, with the words that work in the room and the way each one usually fails."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": "1. S — Setting: fix the room before you open your mouth"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k15",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [],
+          "text": "Private space. Sit down — standing tells the patient you're already leaving. Phone silenced, team told to hold interruptions, and find out who they want with them before you begin. If a daughter needs to be on speakerphone, get her on the line first, not halfway through."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k18",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k16",
+          "marks": [
+            "strong"
+          ],
+          "text": "Say:"
+        },
+        {
+          "_type": "span",
+          "_key": "k17",
+          "marks": [],
+          "text": " \"Before we start — is there anyone you'd like to be here with you?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k19",
+          "marks": [
+            "strong"
+          ],
+          "text": "What breaks it:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1a",
+          "marks": [],
+          "text": " delivering the news in a corridor because no room was free. It's the only failure on this list that's purely logistical, and it's one of the most common."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1d",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1c",
+          "marks": [],
+          "text": "2. P — Perception: find out what they already believe"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1e",
+          "marks": [],
+          "text": "Ask before you tell. You are calibrating to their reality, not delivering the summary you rehearsed in the car. Some patients suspect everything. Some have been told nothing. A few have already read the report on their phone, which is a problem the original protocol never had to think about."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [
+            "strong"
+          ],
+          "text": "Say:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1h",
+          "marks": [],
+          "text": " \"What have you been told so far about what we were looking for?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1l",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1j",
+          "marks": [
+            "strong"
+          ],
+          "text": "What breaks it:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1k",
+          "marks": [],
+          "text": " opening with your monologue. Lead with your version and you've built the entire conversation on a guess about theirs."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1n",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1m",
+          "marks": [],
+          "text": "3. I — Invitation: ask how much they want to know"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1o",
+          "marks": [],
+          "text": "The step people skip. It takes eight seconds, and it hands a fragment of control back to someone who has just lost all of it."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1q",
+          "marks": [
+            "strong"
+          ],
+          "text": "Say:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1r",
+          "marks": [],
+          "text": " \"Some people want every detail. Others want the headline and the plan. Which are you?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1v",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1t",
+          "marks": [
+            "strong"
+          ],
+          "text": "What breaks it:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1u",
+          "marks": [],
+          "text": " assuming everyone wants the full picture right now. Some want it tomorrow, with their son in the room, after they've slept."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1x",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1w",
+          "marks": [],
+          "text": "4. K — Knowledge: a warning shot, a pause, then plain words"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1z",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1y",
+          "marks": [],
+          "text": "Fire a warning shot so the news doesn't arrive out of nowhere. Then stop talking. Then say the thing in one sentence, in words a frightened person can hold — not \"the histology is consistent with malignancy.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k24",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k20",
+          "marks": [
+            "strong"
+          ],
+          "text": "Say:"
+        },
+        {
+          "_type": "span",
+          "_key": "k21",
+          "marks": [],
+          "text": " \"I'm afraid I have difficult news.\" — "
+        },
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [
+            "em"
+          ],
+          "text": "pause"
+        },
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [],
+          "text": " — \"The biopsy shows cancer.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2a",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k27",
+          "href": "/library/difficult-conversations/deliver-a-serious-diagnosis-spikes"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k25",
+          "marks": [
+            "strong"
+          ],
+          "text": "What breaks it:"
+        },
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [],
+          "text": " jargon and speed, usually together. This is the moment teams "
+        },
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [
+            "k27"
+          ],
+          "text": "rehearse most often"
+        },
+        {
+          "_type": "span",
+          "_key": "k29",
+          "marks": [],
+          "text": ", and the moment clinicians most often rush."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2c",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": "5. E — Empathy: answer the emotion before you answer the question"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [],
+          "text": "Name what you see. Then be quiet."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2n",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2k",
+          "href": "/blog/therapeutic-communication"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2f",
+          "marks": [],
+          "text": "That's the whole step, and it's the hardest one in the protocol. In the original paper the E stands for addressing the patient's "
+        },
+        {
+          "_type": "span",
+          "_key": "k2g",
+          "marks": [
+            "em"
+          ],
+          "text": "emotions"
+        },
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": " with "
+        },
+        {
+          "_type": "span",
+          "_key": "k2i",
+          "marks": [
+            "em"
+          ],
+          "text": "empathic responses"
+        },
+        {
+          "_type": "span",
+          "_key": "k2j",
+          "marks": [],
+          "text": " — the two are inseparable, which is why \"be empathetic\" isn't the instruction. The silence after bad news feels endless from where you're standing. It isn't. It's where the person in front of you catches up with what just happened, and it needs to run its course. Most clinicians fill it — with prognosis, with treatment options, with statistics nobody asked for — because information is the thing they know how to do, and helplessness is not. "
+        },
+        {
+          "_type": "span",
+          "_key": "k2l",
+          "marks": [
+            "k2k"
+          ],
+          "text": "Therapeutic communication techniques"
+        },
+        {
+          "_type": "span",
+          "_key": "k2m",
+          "marks": [],
+          "text": " are what this step is built on, and they come down to the same discipline: let the silence do its work."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2o",
+          "marks": [
+            "strong"
+          ],
+          "text": "Say:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": " \"I can see this isn't what you were hoping for. Take whatever time you need.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [
+            "strong"
+          ],
+          "text": "What breaks it:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [],
+          "text": " rushing to the plan. The plan is step six for a reason."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2v",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [],
+          "text": "6. S — Strategy and summary: leave them with a next step, not a cliff"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2x",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2w",
+          "marks": [],
+          "text": "Check whether they're ready to talk about what comes next. Give a concrete plan — the appointment, the phone number, the name of the person who will call them. Then ask them to tell you what they heard, and write it down before they leave, because almost nobody retains what was said after the word \"cancer.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k30",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [
+            "strong"
+          ],
+          "text": "Say:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2z",
+          "marks": [],
+          "text": " \"Here's what happens next — and I'll write it down for you before you go.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k33",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k31",
+          "marks": [
+            "strong"
+          ],
+          "text": "What breaks it:"
+        },
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [],
+          "text": " ending on \"we'll be in touch.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k35",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k34",
+          "marks": [],
+          "text": "Why knowing SPIKES isn't the same as doing it"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k37",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k36",
+          "marks": [],
+          "text": "SPIKES fails in practice far more often than it fails in theory. A clinician can recite six letters in a competency check and still hand over a diagnosis in the first ten seconds, standing up, in a hallway, because the unit is short-staffed and the family caught them by the lift."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3c",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k39",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12990979/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k38",
+          "marks": [],
+          "text": "Instruction changes this. Exposure doesn't. In a 25-year review of the protocol, "
+        },
+        {
+          "_type": "span",
+          "_key": "k3a",
+          "marks": [
+            "k39"
+          ],
+          "text": "McCollom and Tsang (2026)"
+        },
+        {
+          "_type": "span",
+          "_key": "k3b",
+          "marks": [],
+          "text": " report that clinicians trained with SPIKES \"demonstrated measurable improvements following targeted instruction\" — instruction, practice, feedback. Not a slide in a folder."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3d",
+          "marks": [],
+          "text": "Two steps go missing first, and it isn't an accident which two. The invitation, and the pause. Both cost time. Both feel optional when you're already behind. Both are exactly where the conversation becomes survivable, or doesn't."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3f",
+          "marks": [],
+          "text": "The protocol has fair critics as well. It's clinician-centric, and it can read like a screenplay for a scene that refuses to be scripted — real families interrupt, ask about prognosis during step one, or arrive already knowing. Treat the six steps as a spine, not a script."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3h",
+          "marks": [],
+          "text": "Reading the six steps is easy. Spotting the missing one in a real conversation, while it's happening, is the skill. Six moments below — each one is a conversation coming off the rails. See how many you can place."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "k3j",
+      "mode": "inline",
+      "title": "",
+      "html": "<div id=\"spk-test\" class=\"spkt\">\n  <style>\n  #spk-test{--spkt-accent:#0f766e;--spkt-bg:#f8fafc;--spkt-border:#e2e8f0;--spkt-ink:#0f172a;--spkt-muted:#475569;--spkt-warn:#b45309;--spkt-ok:#15803d;font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--spkt-ink);max-width:760px;margin:0 auto;border:1px solid var(--spkt-border);border-radius:12px;padding:22px;background:var(--spkt-bg)}\n  #spk-test *{box-sizing:border-box}\n  #spk-test .spkt-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}\n  #spk-test .spkt-title{font-size:19px;font-weight:800}\n  #spk-test .spkt-count{font-size:13px;color:var(--spkt-muted);font-weight:600;white-space:nowrap}\n  #spk-test .spkt-snip{background:#fff;border-left:3px solid var(--spkt-muted);border-radius:0 8px 8px 0;padding:14px 16px;font-size:16px;line-height:1.55;margin-bottom:14px}\n  #spk-test .spkt-q{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--spkt-muted);font-weight:700;margin-bottom:8px}\n  #spk-test .spkt-opts{display:flex;flex-wrap:wrap;gap:8px}\n  #spk-test .spkt-opt{flex:1 1 140px;cursor:pointer;border:1px solid var(--spkt-border);background:#fff;border-radius:9px;padding:10px 12px;font:inherit;font-size:15px;font-weight:600;color:inherit;text-align:center;transition:.12s}\n  #spk-test .spkt-opt:hover:not(:disabled){border-color:var(--spkt-accent);color:var(--spkt-accent)}\n  #spk-test .spkt-opt:disabled{cursor:default;opacity:.55}\n  #spk-test .spkt-opt.is-right{background:var(--spkt-ok);border-color:var(--spkt-ok);color:#fff;opacity:1}\n  #spk-test .spkt-opt.is-wrong{background:var(--spkt-warn);border-color:var(--spkt-warn);color:#fff;opacity:1}\n  #spk-test .spkt-fb{margin-top:14px;font-size:15px;line-height:1.55;border-top:1px solid var(--spkt-border);padding-top:14px}\n  #spk-test .spkt-fb b{color:var(--spkt-accent)}\n  #spk-test .spkt-next{display:block;margin-top:16px;cursor:pointer;border:0;background:var(--spkt-accent);color:#fff;border-radius:9px;padding:11px 18px;font:inherit;font-size:15px;font-weight:700}\n  #spk-test .spkt-done{font-size:16px;line-height:1.6}\n  #spk-test .spkt-score{font-size:27px;font-weight:800;color:var(--spkt-accent);margin-bottom:6px}\n  </style>\n  <div class=\"spkt-head\">\n    <div class=\"spkt-title\">Which step broke?</div>\n    <div class=\"spkt-count\" id=\"spkt-count\"></div>\n  </div>\n  <div id=\"spkt-body\"></div>\n  <script>\n  (function(){\n    var EM=\"\\u2014\", RQ=\"\\u201d\", LQ=\"\\u201c\", AP=\"\\u2019\";\n    var STEPS=[\"Setting\",\"Perception\",\"Invitation\",\"Knowledge\",\"Empathy\",\"Strategy\"];\n    var items=[\n      {s:\"The consultant sees the family in the corridor outside the ward, and tells them there and then that the scan is worse than expected. It is the only moment he has between clinics.\",\n       a:0,why:\"No private room, no sitting down, nothing held. Everything after this is compromised, and it is the one failure that is purely logistical.\"},\n      {s:\"She has the room, the time and the family. She sits down and opens with: \"+LQ+\"So, the results are back, and I want to walk you through the staging and what it means for treatment.\"+RQ,\n       a:1,why:\"She never asked what they already understood. She may be explaining staging to a family who did not know there was a tumor \"+EM+\" or repeating what they read online last night.\"},\n      {s:\"He explains the diagnosis, the grade, the prognosis and the three treatment pathways in a single unbroken run. The patient had said, quietly, that her daughter was coming at four.\",\n       a:2,why:\"Nobody asked how much she wanted to hear, or when. The invitation takes eight seconds and it is the step that gets cut first.\"},\n      {s:LQ+\"The biopsy demonstrates a poorly differentiated adenocarcinoma with lymphovascular invasion, so we\"+AP+\"ll refer you to oncology for consideration of neoadjuvant therapy.\"+RQ,\n       a:3,why:\"Every word is accurate and none of it lands. No warning shot, no pause, no plain sentence a frightened person can hold.\"},\n      {s:\"He says it clearly, and she starts to cry. Within four seconds he is talking about response rates and the fact that many people do very well.\",\n       a:4,why:\"The silence got filled. Statistics arrive as comfort to the clinician, not to the person crying \"+EM+\" and the plan is step six for a reason.\"},\n      {s:\"The conversation ends warmly. He stands, says the team will be in touch, and shows them out. Nobody wrote anything down.\",\n       a:5,why:\"No concrete next step, no name, no check of what they actually heard. Almost nobody retains what was said after the word \"+LQ+\"cancer.\"+RQ}\n    ];\n    var root=document.getElementById(\"spk-test\"); if(!root)return;\n    var body=root.querySelector(\"#spkt-body\"), counter=root.querySelector(\"#spkt-count\");\n    var i=0, score=0;\n    function esc(s){return String(s).replace(/&/g,\"&amp;\").replace(/</g,\"&lt;\")}\n    function done(){\n      counter.textContent=\"\";\n      body.innerHTML='<div class=\"spkt-done\"><div class=\"spkt-score\">'+score+' / '+items.length+'</div>'+\n        'Spotting the missing step while the conversation is still moving is the whole skill '+esc(EM)+' and it is the part a slide in orientation never builds. '+\n        'That is what repetition against a realistic scenario is for.</div>';\n    }\n    function render(){\n      var it=items[i];\n      counter.textContent=\"Moment \"+(i+1)+\" of \"+items.length;\n      var html='<div class=\"spkt-snip\">'+esc(it.s)+'</div><div class=\"spkt-q\">Which step of SPIKES went missing?</div><div class=\"spkt-opts\">';\n      for(var s=0;s<STEPS.length;s++) html+='<button type=\"button\" class=\"spkt-opt\" data-s=\"'+s+'\">'+STEPS[s]+'</button>';\n      html+='</div><div id=\"spkt-fb\"></div>';\n      body.innerHTML=html;\n      var opts=body.querySelectorAll(\".spkt-opt\");\n      for(var b=0;b<opts.length;b++){\n        opts[b].addEventListener(\"click\",function(){\n          var pick=parseInt(this.getAttribute(\"data-s\"),10);\n          if(pick===it.a) score++;\n          for(var n=0;n<opts.length;n++){\n            opts[n].disabled=true;\n            if(n===it.a) opts[n].className=\"spkt-opt is-right\";\n            else if(n===pick) opts[n].className=\"spkt-opt is-wrong\";\n          }\n          var fb=body.querySelector(\"#spkt-fb\");\n          fb.className=\"spkt-fb\";\n          fb.innerHTML='<b>'+STEPS[it.a]+'.</b> '+esc(it.why);\n          var nx=document.createElement(\"button\");\n          nx.type=\"button\"; nx.className=\"spkt-next\";\n          nx.textContent = (i===items.length-1) ? \"See how you did\" : \"Next moment\";\n          nx.addEventListener(\"click\",function(){ i++; if(i>=items.length) done(); else render(); });\n          fb.appendChild(nx);\n        });\n      }\n    }\n    render();\n  })();\n  </script>\n</div>",
+      "fallbackImage": {
+        "_type": "image",
+        "alt": "a self-test — six conversation snippets, each missing one step of the SPIKES protocol",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-07c640711f78e56afc6e587f07a174b3296b4d95-1520x1590-png"
+        }
+      },
+      "height": 620
+    },
+    {
+      "_type": "block",
+      "_key": "k3l",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3k",
+          "marks": [],
+          "text": "What SPIKES looks like now: telehealth, portals, and news that arrives before you do"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3n",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3m",
+          "marks": [],
+          "text": "The protocol was written for a room. A lot of serious news no longer happens in one."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3o",
+          "marks": [],
+          "text": "Video changes the empathy step most. According to McCollom and Tsang (2026), telehealth interactions \"lose the nonverbal cues to emotional expression\" — the hand on the arm, the shift in posture, the tissues pushed across the desk. On a screen, empathy has to be spoken out loud and on purpose, because it cannot be shown."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3r",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3q",
+          "marks": [],
+          "text": "Then there's the portal. Results release automatically now, which means a family can read a scan report at eleven at night, days before anyone calls them. That reshapes step two entirely. Your first question is no longer \"what have you been told.\" It's \"what have you already read, and what did you make of it?\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3s",
+          "marks": [],
+          "text": "Three adjustments follow. Call ahead of a release when the system lets you. Ask where they are and who is with them before you say a word — nobody should hear this in a car. And slow the knowledge step right down on video, because you cannot read a room through a webcam."
+        }
+      ]
+    },
+    {
+      "_type": "image",
+      "_key": "kuv5",
+      "alt": "A clinician delivering bad news over a video call, where the nonverbal cues of the empathy step are lost",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-f2e782b07c2e7bf8f171f3f9e990818191bf5121-2752x1536-jpg"
+      }
+    },
+    {
+      "_type": "block",
+      "_key": "k3v",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3u",
+          "marks": [],
+          "text": "How to train a team on SPIKES without practicing on real families"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3x",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3w",
+          "marks": [],
+          "text": "You cannot learn this conversation on the job without someone paying for the lesson, and the person paying is a family."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3z",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3y",
+          "marks": [],
+          "text": "That's the pressure behind what buyers keep telling us. A training lead at a multi-site clinic network put it plainly on a call this month: \"we want every provider to be able to practice with difficult clients before they're in clinic.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k41",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k40",
+          "marks": [],
+          "text": "What works is unglamorous. Pick the three conversations your team actually has — the serious diagnosis, the flat result after months of effort, the family that wants everything done. Write them as scenarios with the reactions a real family gives you: the interruption, the anger, the prognosis question that arrives four steps early. Then give people repetitions and feedback against the six named steps."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k49",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k43",
+          "href": "/blog/role-play-scenarios-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k46",
+          "href": "/blog/ai-roleplay-training-healthcare"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k42",
+          "marks": [],
+          "text": "The options are honest ones. Peer roleplay is free, awkward and inconsistent. Simulation with trained actors is the gold standard, and it's rationed — a session or two a year, if the budget survives. AI voice roleplay gives unlimited repetitions with no scheduling, which is why teams use it for the "
+        },
+        {
+          "_type": "span",
+          "_key": "k44",
+          "marks": [
+            "k43"
+          ],
+          "text": "conversations worth rehearsing"
+        },
+        {
+          "_type": "span",
+          "_key": "k45",
+          "marks": [],
+          "text": ": practice with AI, not on real patients. It has limits "
+        },
+        {
+          "_type": "span",
+          "_key": "k47",
+          "marks": [
+            "k46"
+          ],
+          "text": "worth understanding"
+        },
+        {
+          "_type": "span",
+          "_key": "k48",
+          "marks": [],
+          "text": " before you build a program on it."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4e",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k4b",
+          "href": "/library/difficult-conversations/talk-a-family-through-goals-of-care"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4a",
+          "marks": [],
+          "text": "Whichever you choose, the shape is the same. Repetitions, feedback, and the six steps as the rubric. Start with the conversation your team dreads most — often "
+        },
+        {
+          "_type": "span",
+          "_key": "k4c",
+          "marks": [
+            "k4b"
+          ],
+          "text": "the family that wants everything done"
+        },
+        {
+          "_type": "span",
+          "_key": "k4d",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k4f",
+      "q": "What does SPIKES stand for?",
+      "a": "SPIKES stands for Setting, Perception, Invitation, Knowledge, Empathy, and Strategy. Setting prepares the room, Perception asks what the patient already knows, Invitation asks how much they want told, Knowledge delivers the news plainly, Empathy responds to the emotion, and Strategy leaves them with a concrete next step."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4g",
+      "q": "Who developed the SPIKES protocol?",
+      "a": "Walter Baile, Robert Buckman and colleagues published SPIKES in *The Oncologist* in 2000, drawing on their own experience delivering cancer diagnoses. It was written for oncology and has been adopted across healthcare since."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4h",
+      "q": "Is the SPIKES protocol only for cancer?",
+      "a": "No. SPIKES was developed in cancer care, but it is used anywhere a result changes someone's life — hospice, intensive care, primary care, genetics, and any clinic delivering a diagnosis the patient didn't see coming. It is the framework most healthcare teams standardize on."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4i",
+      "q": "How do you practice the SPIKES protocol?",
+      "a": "Repetition against realistic scenarios, with feedback against the six steps. Reading the protocol doesn't change behavior — targeted instruction does. Score practice conversations step by step: the names are what make SPIKES observable."
+    }
+  ],
+  "cover": {
+    "_type": "image",
+    "alt": "A clinician delivering serious news to a patient and family member",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-0e3ec0180ef544acf8636061d5f2e9de375a6570-2752x1536-jpg"
+    }
+  },
+  "thumbnail": {
+    "_type": "image",
+    "alt": "A clinician and patient sitting together after difficult news",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-65f67de4b8e54bcdcd700b6e9f5c8e8e83f3170f-2048x2048-jpg"
+    }
+  }
+}

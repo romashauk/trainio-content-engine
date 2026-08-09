@@ -1,7 +1,8 @@
 ---
 title: "Joint Commission Survey Readiness: A Practical Checklist and How to Prepare"
 slug: joint-commission-survey-readiness
-meta: "How to get Joint Commission survey-ready: what surveyors check, tracer methodology, a practical readiness checklist, and the staff-readiness step most teams miss."
+meta: "How to get Joint Commission survey-ready: what surveyors check, tracer methodology, a readiness checklist, and the staff-readiness step teams miss."
+word_count: 2200
 category: /blog/category/training-programs
 funnel_stage: MOFU
 target_keyword: joint commission survey readiness
@@ -31,7 +32,7 @@ The Joint Commission surveys accredited hospitals on a triennial cycle — at le
 
 ### What is tracer methodology?
 
-[Tracer methodology](https://www.jointcommission.org/en-us/knowledge-library/support-center/survey-or-review-preparation/tracer-methodology) is the primary tool surveyors use during the survey. Rather than reviewing your organization department by department, a surveyor selects actual patients and "traces" their experience through your entire care process — combining interviews, document review, and direct observation along the way. There are two main types. **Individual tracers** follow a specific patient's journey, from admission through each handoff and intervention. **System tracers** examine a high-risk process across the whole organization — medication management, infection prevention and control, or data use, for example. Because the tracer follows real care, surveyors end up talking to whoever happens to be on shift. There's no way to script which staff get questioned, which is exactly why broad readiness matters more than a polished show team.
+[Tracer methodology](https://www.jointcommission.org/en-us/knowledge-library/support-center/survey-or-review-preparation/tracer-methodology) is the primary tool surveyors use during the survey. Rather than reviewing your organization department by department, a surveyor selects actual patients and "traces" their experience through your entire care process — combining interviews, document review, and direct observation along the way. There are two main types. **Individual tracers** follow a specific patient's journey, from admission through each handoff and intervention. **System tracers** examine a high-risk process across the whole organization — medication management, infection prevention and control, or data use, for example. Because the tracer follows real care, surveyors end up talking to whoever happens to be on shift. There's no way to script which staff get questioned, which is exactly why broad readiness matters more than a polished show team. Many teams keep a dedicated Joint Commission tracer checklist — the bedside questions surveyors actually ask — alongside the master readiness checklist below.
 
 ## What surveyors actually look at
 

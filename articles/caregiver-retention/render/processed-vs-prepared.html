@@ -1,0 +1,103 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../engine/infographic-generator/templates/_brand.css">
+<link rel="stylesheet" href="../../../engine/infographic-generator/templates/_charts.css">
+<!-- split-compare instance — caregiver-retention, the ghost window (days 0–30).
+     NOTE: this is an EDITORIAL contrast, not a measured distribution. No numbers are
+     drawn or implied; both bands are qualitative criteria lists, and the footer says so.
+     Band B leads are labels (like the archetype's own sample), not frequencies. -->
+<style>
+h1{line-height:1.35;margin-bottom:14px}
+.split{gap:0}
+.band{gap:14px;padding:14px 16px;align-items:center;min-height:94px}
+.disc{width:46px;height:46px}
+.disc svg{width:22px;height:22px}
+.band-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:7px}
+.band-top .band-h{margin-bottom:0}
+.era{flex:none;font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--mut);
+     background:#eef6f1;border-radius:99px;padding:3px 10px;line-height:1.35;white-space:nowrap}
+.band-list{padding:0}
+.band-list.two{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;row-gap:5px}
+.band-list li b{font-weight:700;color:var(--g600)}
+.band.now{box-shadow:0 8px 22px rgba(5,102,49,.10)}
+.band.now .era{background:#fff;color:var(--g600)}
+.band.now .band-list li{color:var(--ink5)}
+.band.now .band-list li::before{opacity:1}
+.band.now .band-list li b{font-size:12px}
+.turn{display:flex;align-items:center;gap:14px;margin:10px 0}
+.turn-rule{flex:1;height:1.5px;border-radius:1px;
+           background-image:linear-gradient(90deg,var(--c-dash) 0 5px,transparent 5px 10px);
+           background-size:10px 1.5px;background-repeat:repeat-x}
+.turn-rule.l{background-position:right center}
+.pin svg{flex:none}
+</style></head><body><div id="chart">
+
+<div class="eyebrow"><i></i>THE GHOST WINDOW &middot; DAYS 0&ndash;30</div>
+<h1>The first 30 days: processed, or prepared?</h1>
+
+<div class="split">
+
+  <div class="band">
+    <div class="disc">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <rect x="1.9" y="3.1" width="5.4" height="5.4" rx="1.6"/>
+        <path d="M10.4 5.8h7.7"/>
+        <rect x="1.9" y="11.5" width="5.4" height="5.4" rx="1.6"/>
+        <path d="M10.4 14.2h7.7"/>
+      </svg>
+    </div>
+    <div class="grow">
+      <div class="band-top">
+        <div class="band-h">How most agencies onboard</div>
+        <span class="era">PROCESSED</span>
+      </div>
+      <ul class="band-list two">
+        <li>Paperwork packet and a policy video</li>
+        <li>One shadowed shift, then solo</li>
+        <li>First hard moment happens live</li>
+        <li>Proof of completion, not readiness</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="turn">
+    <span class="turn-rule l"></span>
+    <span class="pin">
+      <svg width="11" height="12" viewBox="0 0 11 12" fill="none" stroke="currentColor"
+           stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5.5 1v8.6"/><path d="m1.9 6.4 3.6 3.7 3.6-3.7"/>
+      </svg>
+      They quit the job they weren't ready for
+    </span>
+    <span class="turn-rule"></span>
+  </div>
+
+  <div class="band tinted now">
+    <div class="disc solid">
+      <svg viewBox="0 0 20 20" fill="currentColor">
+        <path d="M10 1.5Q10 10 18.5 10Q10 10 10 18.5Q10 10 1.5 10Q10 10 10 1.5Z"/>
+      </svg>
+    </div>
+    <div class="grow">
+      <div class="band-top">
+        <div class="band-h">How agencies that keep them onboard</div>
+        <span class="era">PREPARED</span>
+      </div>
+      <ul class="band-list two">
+        <li><b>Before day one</b> &mdash; rehearse the hard moments</li>
+        <li><b>Out loud</b> &mdash; the words, not a quiz</li>
+        <li><b>A named buddy</b> &mdash; someone to text from the car</li>
+        <li><b>Day 7&middot;30&middot;60&middot;90</b> &mdash; ask what nearly broke them</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<!-- No footer note: this image carries no numbers, so there is nothing to source and
+     nothing to caveat. A disclaimer here reads defensive and adds no reader value. -->
+<div class="foot">
+  <div class="note"></div>
+  <div class="brand"><span class="dot"></span>Trainio</div>
+</div>
+
+</div></body></html>

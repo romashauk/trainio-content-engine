@@ -1,0 +1,1512 @@
+{
+  "_id": "drafts.role-play-scenarios-healthcare",
+  "_type": "post",
+  "title": "Healthcare Role-Play Scenarios: 10 Situations Your Team Should Practice",
+  "slug": {
+    "_type": "slug",
+    "current": "role-play-scenarios-healthcare"
+  },
+  "headline": "Healthcare Role-Play Scenarios: 10 Situations Your Team Should Practice",
+  "description": "10 healthcare role-play scenarios your team can actually run — angry patients, hard news, the copay ask, handoffs — each with a way to practice.",
+  "funnelStage": "MOFU",
+  "cta": "library",
+  "tags": [
+    "healthcare role play scenarios",
+    "difficult patient scenarios examples",
+    "difficult conversation role play scenarios",
+    "angry patient scenario",
+    "front office role play scenarios",
+    "mental health scenarios role play",
+    "de-escalation role play scenarios",
+    "ai roleplay scenarios"
+  ],
+  "date": "2026-07-10",
+  "author": {
+    "_type": "reference",
+    "_ref": "HipUx4AkhoAVzOqaoIy12z"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "lam0QrU1I74uWM1Y3m3Kdc"
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k0",
+          "marks": [],
+          "text": "Your team can pass the de-escalation module and still freeze when a father starts shouting in the waiting room. Knowing what to say and being able to say it while someone is angry at you are two different skills — and only one of them is built by clicking through slides. The fix is reps: practicing the actual conversation before it happens for real. Below are 10 healthcare role-play scenarios worth practicing, drawn from the moments that generate the most complaints, incidents, and staff anxiety. Each one comes with a persona to play, a clear bar for what a good response looks like, and a link to rehearse it out loud."
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "kc",
+      "tone": "takeaways",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "marks": [],
+              "text": "Role-play works when the scenario has three things: a realistic setup, a persona who behaves like a real patient, and a defined bar for what \"good\" looks like — without those, it's just awkward improv."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "marks": [],
+              "text": "The highest-value scenarios aren't hypothetical. They're the situations already showing up in your complaint logs and incident reports: angry patients, hard news, money conversations, and handoffs."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "marks": [],
+              "text": "Reading a script builds recognition; saying it out loud under a little pressure builds the skill. Practice the delivery, not just the wording."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8",
+              "marks": [],
+              "text": "Start with two or three scenarios tied to your actual pain points rather than trying to cover everything at once."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "marks": [],
+              "text": "A two-question debrief turns a single rep into learning that sticks."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ke",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kd",
+          "marks": [],
+          "text": "What makes a role-play scenario actually work"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "kg",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kf",
+          "marks": [],
+          "text": "Most role-play fails for the same reason: someone hands out a one-line prompt (\"a patient is upset about their bill\"), two colleagues improvise for a minute, everyone laughs, and nothing transfers. A scenario that actually builds skill has four parts, and every scenario below is built on them."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "kh",
+      "mode": "inline",
+      "title": "Anatomy of a role-play scenario that works",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#rpsf{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:760px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#rpsf *{box-sizing:border-box}\n#rpsf .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:rpsfIn .5s ease both}\n@keyframes rpsfIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#rpsf .head{padding:16px 22px;border-bottom:1px solid var(--border)}\n#rpsf .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}\n#rpsf .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600)}\n#rpsf .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--border)}\n#rpsf .tab{position:relative;font-family:inherit;border:0;background:transparent;padding:14px 10px 13px;cursor:pointer;text-align:center;transition:background .15s;border-right:1px solid var(--border)}\n#rpsf .tab:last-child{border-right:0}\n#rpsf .tab:hover{background:var(--brand-50)}\n#rpsf .tab:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}\n#rpsf .tab .k{display:block;width:30px;height:30px;margin:0 auto 7px;border-radius:9px;background:var(--brand-50);color:var(--brand-700);font-size:.9375rem;font-weight:700;line-height:30px}\n#rpsf .tab.active .k{background:var(--brand-600);color:#fff}\n#rpsf .tab .tt{font-size:.8125rem;font-weight:600;color:var(--ink-700);line-height:1.2}\n#rpsf .tab.active .tt{color:var(--brand-700)}\n#rpsf .tab.active:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--brand-600)}\n#rpsf .detail{padding:22px 24px;animation:rpsfIn .4s ease both}\n#rpsf .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .18s,transform .18s}\n#rpsf .dname{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 8px}\n#rpsf .dsub{font-size:.8125rem;font-weight:600;color:var(--brand-600);margin:0 0 10px}\n#rpsf .dtext{font-size:.9375rem;line-height:1.6;color:var(--ink-700);margin:0 0 14px}\n#rpsf .eg{font-size:.9375rem;line-height:1.55;color:var(--ink-700);background:var(--subtle);border-left:3px solid var(--brand-400);border-radius:0 var(--r-md) var(--r-md) 0;padding:11px 14px}\n#rpsf .eg b{color:var(--brand-700);font-weight:600}\n#rpsf .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n@media(max-width:520px){#rpsf .tab .tt{font-size:.6875rem}#rpsf .tab .k{width:26px;height:26px;line-height:26px;font-size:.8125rem}}\n</style>\n<div id=\"rpsf\">\n<h2 class=\"sr\">The four parts of a role-play scenario that works: setup, persona, what good looks like, and debrief. Select each to see what it means and an example.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>Anatomy of a scenario that works</span></div>\n  <div class=\"tabs\" id=\"rpsf-tabs\" role=\"tablist\"></div>\n  <div class=\"detail\" id=\"rpsf-detail\" role=\"tabpanel\"></div>\n</div></div>\n<script>\n(function(){\n  var P=[\n    {k:'1',t:'Setup',sub:'The situation and the stakes',\n     text:'Where the learner is and what they’re trying to do — specific enough that they don’t have to invent context. Vague prompts produce vague practice.',\n     eg:'<b>Instead of</b> “a patient is upset about their bill,” try “a patient who waited 40 minutes just learned their copay doubled, and they’re raising their voice at a full front desk.”'},\n    {k:'2',t:'Persona',sub:'Who the other person is',\n     text:'How the patient, family member, or caller actually behaves — their emotion, their tactic, what they want. The persona is what makes a rep feel real instead of cooperative.',\n     eg:'<b>Give the actor a job:</b> “You interrupt the first attempt to help, and you calm down only once you feel genuinely heard — not at the first apology.”'},\n    {k:'3',t:'What good looks like',sub:'The bar, named up front',\n     text:'The two or three things a strong response does — shared before the rep, not sprung afterward. A target turns practice into skill-building instead of a guessing game.',\n     eg:'<b>For an angry patient:</b> lowers their own volume, names the feeling, and moves to one concrete next step — rather than defending the wait.'},\n    {k:'4',t:'Debrief',sub:'Where the learning happens',\n     text:'Two questions after the rep — what worked, and what you’d change. Skip it and you’ve run an activity, not a training. Keep it a conversation, never a group critique.',\n     eg:'<b>Ask:</b> “What worked in how you handled that?” then “What’s one thing you’d do differently next time?” — and let them answer first.'}\n  ];\n  var root=document.getElementById('rpsf'); if(!root) return;\n  var tabsEl=root.querySelector('#rpsf-tabs'), detail=root.querySelector('#rpsf-detail');\n  var html=''; P.forEach(function(p,i){html+='<button class=\"tab\" role=\"tab\" data-i=\"'+i+'\" aria-selected=\"false\"><span class=\"k\">'+p.k+'</span><span class=\"tt\">'+p.t+'</span></button>';});\n  tabsEl.innerHTML=html;\n  var tabs=Array.prototype.slice.call(root.querySelectorAll('.tab'));\n  function paint(i){var p=P[i];\n    detail.innerHTML='<h3 class=\"dname\">'+p.t+'</h3><p class=\"dsub\">'+p.sub+'</p><p class=\"dtext\">'+p.text+'</p><p class=\"eg\">'+p.eg+'</p>';}\n  function show(i,animate){\n    tabs.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-selected',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},110);}\n    else paint(i);\n  }\n  tabs.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "_fallbackFile": "inline-1-framework.png",
+      "_fallbackAlt": "the four parts of a role-play scenario that works — setup, persona, what good looks like, and debrief"
+    },
+    {
+      "_type": "block",
+      "_key": "kq",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ki",
+          "marks": [
+            "strong"
+          ],
+          "text": "Setup"
+        },
+        {
+          "_type": "span",
+          "_key": "kj",
+          "marks": [],
+          "text": " is the situation and what's at stake — specific enough that the learner knows where they are and what they're trying to do. "
+        },
+        {
+          "_type": "span",
+          "_key": "kk",
+          "marks": [
+            "strong"
+          ],
+          "text": "Persona"
+        },
+        {
+          "_type": "span",
+          "_key": "kl",
+          "marks": [],
+          "text": " is who the other person is and how they behave: an angry patient who interrupts, a grieving daughter who goes quiet, a caller who won't stop talking. "
+        },
+        {
+          "_type": "span",
+          "_key": "km",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like"
+        },
+        {
+          "_type": "span",
+          "_key": "kn",
+          "marks": [],
+          "text": " is the two or three things a strong response does, named up front so the rep has a target instead of a vibe. "
+        },
+        {
+          "_type": "span",
+          "_key": "ko",
+          "marks": [
+            "strong"
+          ],
+          "text": "Debrief"
+        },
+        {
+          "_type": "span",
+          "_key": "kp",
+          "marks": [],
+          "text": " is the two questions you ask afterward — what worked, what you'd change — which is where the actual learning happens. Skip the debrief and you've run an activity, not a training."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ks",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kr",
+          "marks": [],
+          "text": "10 role-play scenarios healthcare teams should practice"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "ku",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kt",
+          "marks": [],
+          "text": "These span the real moments across a care setting — the front desk, the exam room, the phone, the family meeting. Use the explorer to jump to the ones that match your team, then rehearse each in the scenario library."
+        }
+      ]
+    },
+    {
+      "_type": "htmlEmbed",
+      "_key": "kv",
+      "mode": "inline",
+      "title": "Explore the 10 healthcare role-play scenarios",
+      "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap');\n#rpsx{color-scheme:light;\n  --brand-50:#e9f5ee;--brand-100:#d3ebdd;--brand-200:#a8d7bc;--brand-400:#3f9e6c;--brand-600:#056631;--brand-700:#045427;\n  --ink-900:#121212;--ink-700:#333;--ink-500:#6b6b6b;--surface:#fff;--subtle:#fafafa;--border:#ececec;\n  --r-md:.625rem;--r-lg:1rem;--r-xl:1.5rem;--shadow:0 1px 2px rgb(18 18 18/.04),0 8px 24px rgb(18 18 18/.06);\n  font-family:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;max-width:820px;margin:0 auto;-webkit-font-smoothing:antialiased;color:var(--ink-900)}\n#rpsx *{box-sizing:border-box}\n#rpsx .panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden;animation:rpsxIn .5s ease both}\n@keyframes rpsxIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n#rpsx .head{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;border-bottom:1px solid var(--border);gap:12px}\n#rpsx .eyebrow{display:flex;align-items:center;gap:9px;font-size:.8125rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-600)}\n#rpsx .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-600);animation:rpsxPulse 2.6s infinite}\n@keyframes rpsxPulse{0%{box-shadow:0 0 0 0 rgba(5,102,49,0)}40%{box-shadow:0 0 0 8px rgba(5,102,49,.07)}100%{box-shadow:0 0 0 0 rgba(5,102,49,0)}}\n#rpsx .count{font-size:.8125rem;color:var(--ink-500)}\n#rpsx .body{display:grid;grid-template-columns:250px 1fr;gap:0}\n#rpsx .steps{border-right:1px solid var(--border);padding:8px;max-height:430px;overflow-y:auto}\n#rpsx .step{display:flex;align-items:center;gap:10px;width:100%;text-align:left;font-family:inherit;border:0;background:transparent;border-radius:var(--r-md);padding:10px 11px;cursor:pointer;transition:background .15s;margin-bottom:1px}\n#rpsx .step:hover{background:var(--brand-50)}\n#rpsx .step:focus-visible{outline:2px solid var(--brand-600);outline-offset:-2px}\n#rpsx .step.active{background:var(--brand-600)}\n#rpsx .step .n{flex:0 0 24px;height:24px;border-radius:7px;background:var(--brand-50);color:var(--brand-700);font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}\n#rpsx .step.active .n{background:rgba(255,255,255,.22);color:#fff}\n#rpsx .step .t{font-size:.875rem;font-weight:600;color:var(--ink-900);line-height:1.2}\n#rpsx .step.active .t{color:#fff}\n#rpsx .step .c{font-size:.6875rem;color:var(--ink-500);margin-top:2px}\n#rpsx .step.active .c{color:rgba(255,255,255,.8)}\n#rpsx .detail{padding:22px 24px;animation:rpsxIn .4s ease both}\n#rpsx .detail.swap{opacity:0;transform:translateY(6px);transition:opacity .18s,transform .18s}\n#rpsx .cat{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--brand-700);background:var(--brand-50);border-radius:999px;padding:4px 11px;margin:0 0 11px}\n#rpsx .dname{font-size:1.3rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:0 0 14px}\n#rpsx .row{margin:0 0 12px}\n#rpsx .lab{font-size:.6875rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--brand-600);margin:0 0 3px}\n#rpsx .val{font-size:.9375rem;line-height:1.5;color:var(--ink-700);margin:0}\n#rpsx .good{display:flex;flex-wrap:wrap;gap:6px}\n#rpsx .chip{font-size:.8125rem;font-weight:500;color:var(--brand-700);background:var(--brand-50);border:1px solid var(--brand-100);border-radius:999px;padding:4px 11px}\n#rpsx .cta{display:inline-flex;align-items:center;gap:7px;margin-top:6px;font-size:.9375rem;font-weight:600;color:#fff;background:var(--brand-600);border-radius:var(--r-md);padding:10px 16px;text-decoration:none;transition:background .15s}\n#rpsx .cta:hover{background:var(--brand-700)}\n#rpsx .cta .arr{transition:transform .15s}\n#rpsx .cta:hover .arr{transform:translateX(3px)}\n#rpsx .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n@media(max-width:600px){#rpsx .body{grid-template-columns:1fr}#rpsx .steps{border-right:0;border-bottom:1px solid var(--border);max-height:190px}#rpsx .step .c{display:none}}\n</style>\n<div id=\"rpsx\">\n<h2 class=\"sr\">Interactive explorer of 10 healthcare role-play scenarios. Select a scenario to see its setup, the persona to play, what a good response looks like, and a link to practice it.</h2>\n<div class=\"panel\">\n  <div class=\"head\"><span class=\"eyebrow\"><span class=\"dot\"></span>10 healthcare role-play scenarios</span><span class=\"count\">pick a moment to practice</span></div>\n  <div class=\"body\">\n    <div class=\"steps\" id=\"rpsx-steps\" role=\"tablist\"></div>\n    <div class=\"detail\" id=\"rpsx-detail\" role=\"tabpanel\"></div>\n  </div>\n</div></div>\n<script>\n(function(){\n  var S=[\n    {c:'De-escalation',n:'Calm an angry patient at the front desk',\n     setup:'A patient who has waited 40 minutes hits an unexpected copay and starts raising their voice at the desk, full waiting room watching.',\n     persona:'Leads with the complaint, talks over the first fix, testing whether staff match their heat or hold steady.',\n     good:['Lower your volume, don’t match it','Name the feeling','Move to one concrete next step'],\n     url:'/library/de-escalation/calm-an-angry-patient-at-the-desk'},\n    {c:'Difficult conversations',n:'Tell a family hard news, gently',\n     setup:'A clinician delivers a difficult update — a diagnosis, a decline, a plan that isn’t working — often in a hallway or a cramped consult room.',\n     persona:'Frightened; may go quiet or push back. Will remember how it was said longer than what was said.',\n     good:['A warning shot before the news','Plain language, no jargon','A pause before filling the silence'],\n     url:'/library/difficult-conversations/tell-a-family-hard-news-gently'},\n    {c:'Payments & collections',n:'Ask for a copay without the awkwardness',\n     setup:'Front desk has to collect a past-due balance or an unexpected copay without it feeling like a shakedown.',\n     persona:'Embarrassed or surprised; reads hesitation as a sign the charge might be negotiable.',\n     good:['Matter-of-fact, non-apologetic ask','State the amount and why','Offer a plan if they can’t pay today'],\n     url:'/library/payments-collections/ask-for-a-copay-without-the-awkwardness'},\n    {c:'Scheduling & access',n:'Win back a patient who wants to cancel',\n     setup:'A patient calls to cancel an appointment, plan, or membership — one short conversation to understand why and offer an alternative.',\n     persona:'Already decided; gives a surface reason that hides the real one; expects a scripted rebuttal.',\n     good:['Ask a genuine question first','Listen for the real objection','Offer a specific alternative, not pressure'],\n     url:'/library/scheduling-access/win-back-a-patient-who-wants-to-cancel'},\n    {c:'Empathy & patient experience',n:'Respond to a disclosure of trauma',\n     setup:'Mid-conversation a patient discloses something heavy — abuse, self-harm, a loss — and staff must respond safely without overstepping.',\n     persona:'Testing whether it was safe to say it; watching for any flicker of judgment.',\n     good:['Stay calm and present','Thank them for trusting you','Know the handoff to the right resource'],\n     url:'/library/empathy-patient-experience/respond-to-a-disclosure-of-trauma'},\n    {c:'Patient education',n:'Explain a care plan a patient resists',\n     setup:'A patient won’t follow the plan — skipping the medication, refusing the referral — and the clinician has to work with that, not lecture past it.',\n     persona:'Has a real reason (cost, fear, a past bad experience) and shuts down the moment they feel judged.',\n     good:['Ask what’s behind the resistance','Acknowledge the concern as legitimate','Find the smallest plan they’ll agree to'],\n     url:'/library/patient-education/explain-a-care-plan-a-client-resists'},\n    {c:'Boundaries & professionalism',n:'Set boundaries with a demanding family',\n     setup:'A family member wants more than the team can give — constant updates, a specific clinician, a rule bent — and staff must hold the line.',\n     persona:'Mistakes every “no” for not caring; tends to go over the staffer’s head.',\n     good:['Warmth and firmness together','State what is and isn’t possible plainly','Offer the alternative that is available'],\n     url:'/library/boundaries-professionalism/set-boundaries-with-a-demanding-family'},\n    {c:'Handoffs & escalation',n:'Report a change in a patient’s condition',\n     setup:'An aide or new nurse notices something off and must escalate to the charge nurse or physician clearly and fast.',\n     persona:'A busy senior clinician who needs the relevant facts in seconds and gets impatient with a rambling story.',\n     good:['Structured handoff: situation, change, ask','Lead with the vital detail','A clear ask, not “something seems wrong”'],\n     url:'/library/handoffs-escalation/report-a-change-in-condition-to-the-nurse'},\n    {c:'Enrollment & acceptance',n:'Present a treatment plan and earn acceptance',\n     setup:'A provider has walked a patient through findings and now presents the recommended plan in a way that earns a yes.',\n     persona:'Weighing cost, time, and trust; says “let me think about it” when the value isn’t clear.',\n     good:['Connect the plan to what they said they wanted','Options without overwhelm','Make the next step concrete'],\n     url:'/library/enrollment-acceptance/present-a-treatment-plan-and-earn-acceptance'},\n    {c:'Safety & compliance',n:'Spot a safety threat and act',\n     setup:'A situation is turning unsafe — a patient escalating toward violence, a visitor who won’t leave — and staff must act before it tips over.',\n     persona:'Agitation building in observable steps, giving staff a chance to read the signs and act early.',\n     good:['Name the risk early','Create space and a clear exit','Know when to stop and call for help'],\n     url:'/library/safety-compliance/spot-a-safety-threat-and-act'}\n  ];\n  var root=document.getElementById('rpsx'); if(!root) return;\n  var stepsEl=root.querySelector('#rpsx-steps'), detail=root.querySelector('#rpsx-detail');\n  var html=''; S.forEach(function(s,i){html+='<button class=\"step\" role=\"tab\" data-i=\"'+i+'\" aria-selected=\"false\"><span class=\"n\">'+(i+1)+'</span><span><span class=\"t\">'+s.n+'</span><span class=\"c\">'+s.c+'</span></span></button>';});\n  stepsEl.innerHTML=html;\n  var steps=Array.prototype.slice.call(root.querySelectorAll('.step'));\n  function paint(i){var s=S[i];\n    detail.innerHTML='<span class=\"cat\">'+s.c+'</span><h3 class=\"dname\">'+s.n+'</h3>'+\n      '<div class=\"row\"><p class=\"lab\">The moment</p><p class=\"val\">'+s.setup+'</p></div>'+\n      '<div class=\"row\"><p class=\"lab\">Who plays the patient</p><p class=\"val\">'+s.persona+'</p></div>'+\n      '<div class=\"row\"><p class=\"lab\">What good looks like</p><div class=\"good\">'+s.good.map(function(g){return '<span class=\"chip\">'+g+'</span>';}).join('')+'</div></div>'+\n      '<a class=\"cta\" href=\"'+s.url+'\">Practice this scenario <span class=\"arr\">→</span></a>';}\n  function show(i,animate){\n    steps.forEach(function(c){var on=parseInt(c.dataset.i,10)===i;c.classList.toggle('active',on);c.setAttribute('aria-selected',on?'true':'false');});\n    if(animate){detail.classList.add('swap');setTimeout(function(){paint(i);requestAnimationFrame(function(){detail.classList.remove('swap');});},110);}\n    else paint(i);\n  }\n  steps.forEach(function(c){c.addEventListener('click',function(){show(parseInt(c.dataset.i,10),true);});});\n  show(0,false);\n})();\n</script>",
+      "_fallbackFile": "inline-2-scenario-explorer.png",
+      "_fallbackAlt": "an interactive explorer of 10 healthcare role-play scenarios organized by category, each with its setup, persona, and practice link"
+    },
+    {
+      "_type": "block",
+      "_key": "kx",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "kw",
+          "marks": [],
+          "text": "Calm an angry patient at the front desk"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k10",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ky",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "kz",
+          "marks": [],
+          "text": " A patient has been waiting 40 minutes, the copay is higher than they expected, and they're now raising their voice at the desk with a full waiting room watching."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k13",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k11",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k12",
+          "marks": [],
+          "text": " Someone who leads with the complaint, talks over the first attempt to help, and is testing whether staff will match their heat or hold steady."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k19",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k16",
+          "href": "https://www.aafp.org/pubs/afp/issues/2023/1100/difficult-patient-encounters.html"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k14",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k15",
+          "marks": [],
+          "text": " The staff member lowers their own volume instead of matching it, names the feeling (\"I can see this is frustrating\"), and moves to one concrete next step — not a defense of the wait. It's the same approach "
+        },
+        {
+          "_type": "span",
+          "_key": "k17",
+          "marks": [
+            "k16"
+          ],
+          "text": "family medicine recommends for difficult encounters"
+        },
+        {
+          "_type": "span",
+          "_key": "k18",
+          "marks": [],
+          "text": ": stay calm and look for the cause rather than defend."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1c",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1a",
+          "href": "/library/de-escalation/calm-an-angry-patient-at-the-desk"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1b",
+          "marks": [
+            "k1a"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1e",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1d",
+          "marks": [],
+          "text": "Tell a family hard news, gently"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1h",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1f",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1g",
+          "marks": [],
+          "text": " A clinician has to deliver a difficult update to a patient's family — a diagnosis, a decline, a plan that isn't working — in a hallway or a cramped consult room."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1i",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1j",
+          "marks": [],
+          "text": " A family member who is frightened, may go silent or may push back, and who will remember how this was said far longer than what was said."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1q",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1n",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/10964998/"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1l",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1m",
+          "marks": [],
+          "text": " A warning shot before the news — the move at the heart of the widely used "
+        },
+        {
+          "_type": "span",
+          "_key": "k1o",
+          "marks": [
+            "k1n"
+          ],
+          "text": "SPIKES protocol"
+        },
+        {
+          "_type": "span",
+          "_key": "k1p",
+          "marks": [],
+          "text": " — plain language instead of jargon, and a pause that lets the family react before rushing to fill the silence."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1t",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k1r",
+          "href": "/library/difficult-conversations/tell-a-family-hard-news-gently"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1s",
+          "marks": [
+            "k1r"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1v",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1u",
+          "marks": [],
+          "text": "Ask for a copay without the awkwardness"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k1y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1w",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k1x",
+          "marks": [],
+          "text": " A front-desk staffer has to collect a past-due balance or a copay the patient wasn't expecting, without making it feel like a shakedown."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k21",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k1z",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k20",
+          "marks": [],
+          "text": " A patient who's embarrassed, defensive, or genuinely surprised — and who reads hesitation in the staffer's voice as a sign the charge might be negotiable."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k24",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k22",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k23",
+          "marks": [],
+          "text": " A matter-of-fact, non-apologetic ask, a clear statement of the amount and why, and a ready option (payment plan, itemized breakdown) if the patient can't pay today."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k27",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k25",
+          "href": "/library/payments-collections/ask-for-a-copay-without-the-awkwardness"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k26",
+          "marks": [
+            "k25"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k29",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k28",
+          "marks": [],
+          "text": "Win back a patient who wants to cancel"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2c",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2a",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2b",
+          "marks": [],
+          "text": " A patient calls to cancel — an appointment, a plan of care, a membership — and the person answering has one short conversation to understand why and offer an alternative."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2d",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2e",
+          "marks": [],
+          "text": " Someone who's already decided, gives a surface reason (\"too busy,\" \"too expensive\") that hides the real one, and expects a scripted rebuttal."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2g",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2h",
+          "marks": [],
+          "text": " A genuine question before any save attempt, listening for the real objection under the stated one, and offering a specific alternative rather than pressure."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2l",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2j",
+          "href": "/library/scheduling-access/win-back-a-patient-who-wants-to-cancel"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2k",
+          "marks": [
+            "k2j"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2n",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2m",
+          "marks": [],
+          "text": "Respond to a disclosure of trauma"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2o",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2p",
+          "marks": [],
+          "text": " Mid-conversation, a patient discloses something heavy — abuse, self-harm, a loss — and the staff member has to respond in a way that's safe and supportive without overstepping their role."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2t",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2r",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2s",
+          "marks": [],
+          "text": " A patient who's testing whether it's safe to have said it, watching for any flicker of judgment or discomfort."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2u",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k2v",
+          "marks": [],
+          "text": " Staying calm and present, thanking them for trusting the staff member, avoiding interrogation, and knowing the handoff to the right clinical resource."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k2z",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k2x",
+          "href": "/library/empathy-patient-experience/respond-to-a-disclosure-of-trauma"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [
+            "k2x"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k31",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k30",
+          "marks": [],
+          "text": "Explain a care plan a patient resists"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k34",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k32",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k33",
+          "marks": [],
+          "text": " A patient doesn't want to follow the plan — skipping the medication, refusing the referral, disagreeing with the diagnosis — and the clinician has to work with that instead of lecturing past it."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k37",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k35",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k36",
+          "marks": [],
+          "text": " Someone with a real reason for resisting (cost, fear, a past bad experience) who shuts down the moment they feel judged."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k38",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k39",
+          "marks": [],
+          "text": " Asking what's behind the resistance before re-explaining, acknowledging the concern as legitimate, and finding the smallest version of the plan the patient will actually agree to."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3d",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3b",
+          "href": "/library/patient-education/explain-a-care-plan-a-client-resists"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3c",
+          "marks": [
+            "k3b"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3f",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3e",
+          "marks": [],
+          "text": "Set boundaries with a demanding family"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3g",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3h",
+          "marks": [],
+          "text": " A family member wants more than the team can give — constant updates, a specific clinician, a rule bent — and staff have to hold the line without escalating it into a battle."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3l",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3j",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3k",
+          "marks": [],
+          "text": " An advocate who mistakes every \"no\" for not caring and who tends to go over the staffer's head."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3m",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3n",
+          "marks": [],
+          "text": " Warmth and firmness together — acknowledging the concern, stating what is and isn't possible plainly, and offering the alternative that is available rather than just refusing."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3r",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k3p",
+          "href": "/library/boundaries-professionalism/set-boundaries-with-a-demanding-family"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3q",
+          "marks": [
+            "k3p"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3t",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3s",
+          "marks": [],
+          "text": "Report a change in a patient's condition"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3u",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3v",
+          "marks": [],
+          "text": " An aide or new nurse notices something off and has to escalate it to the charge nurse or physician clearly and fast — the moment where a fumbled handoff becomes a safety event."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k3z",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3x",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k3y",
+          "marks": [],
+          "text": " A busy senior clinician who needs the relevant facts in seconds and will get impatient with a rambling, out-of-order story."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k42",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k40",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k41",
+          "marks": [],
+          "text": " A structured handoff (situation, what changed, what they need), the vital detail led with rather than buried, and a clear ask instead of a vague \"something seems wrong.\""
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k45",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k43",
+          "href": "/library/handoffs-escalation/report-a-change-in-condition-to-the-nurse"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k44",
+          "marks": [
+            "k43"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k47",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k46",
+          "marks": [],
+          "text": "Present a treatment plan and earn acceptance"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4a",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k48",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k49",
+          "marks": [],
+          "text": " A provider has walked a patient through findings and now has to present the recommended plan in a way that earns a yes — the enrollment or case-acceptance conversation."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4b",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4c",
+          "marks": [],
+          "text": " A patient weighing cost, time, and trust, who says \"let me think about it\" when the value isn't clear."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4e",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4f",
+          "marks": [],
+          "text": " Connecting the plan to what the patient said they wanted, presenting options without overwhelming, and making the next step concrete instead of leaving it open-ended."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4j",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k4h",
+          "href": "/library/enrollment-acceptance/present-a-treatment-plan-and-earn-acceptance"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4i",
+          "marks": [
+            "k4h"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4l",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4k",
+          "marks": [],
+          "text": "Spot a safety threat and act"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4m",
+          "marks": [
+            "strong"
+          ],
+          "text": "The moment:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4n",
+          "marks": [],
+          "text": " A situation is turning unsafe — a patient escalating toward violence, a visitor who won't leave, a scene in the home-care setting — and staff have to recognize the warning signs and respond before it tips over."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4r",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4p",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who plays them:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4q",
+          "marks": [],
+          "text": " Someone whose agitation is building in observable steps, giving the staff member a chance to read the signs and act early."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4s",
+          "marks": [
+            "strong"
+          ],
+          "text": "What good looks like:"
+        },
+        {
+          "_type": "span",
+          "_key": "k4t",
+          "marks": [],
+          "text": " Naming the risk early, creating space and a clear exit, using a calm and low posture, and knowing exactly when to stop de-escalating and call for help."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4x",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k4v",
+          "href": "/library/safety-compliance/spot-a-safety-threat-and-act"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4w",
+          "marks": [
+            "k4v"
+          ],
+          "text": "Practice this scenario →"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k4z",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k4y",
+          "marks": [],
+          "text": "How to run these so they don't feel awkward"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k51",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k50",
+          "marks": [],
+          "text": "The number-one objection to role-play is that it feels forced — grown professionals performing for each other. That's a format problem, not a role-play problem, and it's fixable."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k55",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k52",
+          "marks": [],
+          "text": "Start with the person playing the patient, not the learner — let them set the scene so the learner reacts to something real. Give the \"what good looks like\" bar before the rep, not after, so it's practice with a target instead of a test. Keep reps short: three to five minutes beats a fifteen-minute scene that drifts. Debrief with two questions, never a group critique. And let people practice "
+        },
+        {
+          "_type": "span",
+          "_key": "k53",
+          "marks": [
+            "strong"
+          ],
+          "text": "solo first"
+        },
+        {
+          "_type": "span",
+          "_key": "k54",
+          "marks": [],
+          "text": " — most of the awkwardness comes from performing in front of peers, and it disappears when someone can run the scenario privately a few times before doing it live."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k5j",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k57",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224887/"
+        },
+        {
+          "_type": "link",
+          "_key": "k5a",
+          "href": "/blog/ai-roleplay-training-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k5d",
+          "href": "/blog/de-escalation-training-healthcare-workers"
+        },
+        {
+          "_type": "link",
+          "_key": "k5g",
+          "href": "/blog/how-to-deal-with-angry-patients"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k56",
+          "marks": [],
+          "text": "That last point is where AI voice practice fits. With a tool like Trainio, staff rehearse these scenarios out loud with a voice persona that plays the angry patient or the grieving family, and get private, scored feedback against a rubric — as many times as they need, alongside the training you already run. The healthcare teams we talk to keep describing the same gap: staff pass the module and then freeze in the real conversation. Reps are what close it — and "
+        },
+        {
+          "_type": "span",
+          "_key": "k58",
+          "marks": [
+            "k57"
+          ],
+          "text": "simulation-based training"
+        },
+        {
+          "_type": "span",
+          "_key": "k59",
+          "marks": [],
+          "text": " consistently outperforms passive review on exactly this kind of skill. For the mechanics of how that works, see our guide to "
+        },
+        {
+          "_type": "span",
+          "_key": "k5b",
+          "marks": [
+            "k5a"
+          ],
+          "text": "AI roleplay training for healthcare"
+        },
+        {
+          "_type": "span",
+          "_key": "k5c",
+          "marks": [],
+          "text": ", and for the technique itself, our "
+        },
+        {
+          "_type": "span",
+          "_key": "k5e",
+          "marks": [
+            "k5d"
+          ],
+          "text": "de-escalation training guide"
+        },
+        {
+          "_type": "span",
+          "_key": "k5f",
+          "marks": [],
+          "text": " and the "
+        },
+        {
+          "_type": "span",
+          "_key": "k5h",
+          "marks": [
+            "k5g"
+          ],
+          "text": "scripts for difficult patient conversations"
+        },
+        {
+          "_type": "span",
+          "_key": "k5i",
+          "marks": [],
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "k5k",
+      "q": "What are examples of difficult patient scenarios?",
+      "a": "Common difficult patient scenarios include calming an angry patient at the front desk, telling a family hard news, responding when a patient resists a care plan, setting boundaries with a demanding family member, handling an escalating safety situation, and collecting a payment the patient wasn't expecting. The most useful ones to practice are the situations already generating complaints or incidents in your setting, not generic hypotheticals. Family medicine research groups what makes an encounter difficult into patient, clinician, and situational factors — a useful lens when picking which to rehearse."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5l",
+      "q": "How do you run a role-play scenario in training?",
+      "a": "Give the scenario four parts: a specific setup, a persona for whoever plays the patient, a clear \"what good looks like\" bar shared before the rep, and a two-question debrief afterward. Keep each rep to three to five minutes, let the persona set the scene, and debrief with \"what worked?\" and \"what would you change?\" rather than a group critique. Structure is what keeps role-play from feeling like awkward improv."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5m",
+      "q": "Do role-play and simulation trainings actually work?",
+      "a": "Practicing a skill under realistic conditions transfers better than passively consuming content, which is why simulation is standard in clinical education. The catch is that a role-play only works if it has a realistic persona, a defined standard for a good response, and a debrief — a vague prompt and a quick improv build little. Repetition with feedback is what turns knowing into doing."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5n",
+      "q": "What scenarios should new healthcare staff practice first?",
+      "a": "Start with the situations that carry the most risk and show up most often in your setting — usually de-escalating an angry patient and the core front-desk conversations (the copay ask, a cancellation, a frustrated caller). Pull your top two or three complaint or incident drivers and practice those before broadening out. It's better to make staff genuinely ready for a few high-stakes moments than lightly rehearsed on twenty."
+    },
+    {
+      "_type": "faq",
+      "_key": "k5o",
+      "q": "I'm interviewing and need to describe a difficult patient I handled — where should I look?",
+      "a": "This guide is written for teams building training rather than for interview prep, but our guide on how to deal with angry patients walks through real situations and the language that works, which you can adapt into an example of your own."
+    }
+  ]
+}

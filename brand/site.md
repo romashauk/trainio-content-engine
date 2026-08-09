@@ -52,9 +52,6 @@ Blog hub: https://www.trainio.ai/blog · categories: /blog/category/healthcare-c
 
 | URL | Topic / primary keyword | Funnel |
 | --- | --- | --- |
-| https://www.trainio.ai/blog/communication-in-healthcare | communication in healthcare (cluster hub: why it fails, costs, types, how to train) | TOFU |
-| https://www.trainio.ai/blog/de-escalation-techniques-healthcare | de-escalation techniques in healthcare (spoke #2: 10 BETA techniques, the don'ts, the window) | TOFU |
-| https://www.trainio.ai/blog/how-to-deal-with-angry-patients | how to deal with angry patients (spoke #3: 6 scripts, never-say swaps, anger vs abuse) | TOFU (MOFU bridge) |
-| https://www.trainio.ai/blog/de-escalation-training-healthcare-workers | de-escalation training for healthcare workers (spoke #4: physical-intervention fork, 7 criteria, all options compared) | MOFU |
+**➡️ The full, current corpus (18 posts, all clusters, with funnel/intent/summary) is `brand/blog-index.md`** — the source of truth for cannibalization checks, internal-link targets, and reciprocal links. This section is kept only as the original de-escalation-cluster mesh note; use blog-index.md for everything.
 
-Cross-links live: hub ↔ #2 ↔ #3 ↔ #4 fully meshed. Hub → #2 (de-escalation skills cell) + #3 (angry-patient cost line). #2 → #3 (hospital row) + hub (closing). #3 → hub + #2 + #4 (closing). #4 → hub + #2 (ten techniques) + #3 (angry-patient scripts) + all 7 solutions LPs.
+Original cluster seed (de-escalation): `communication-in-healthcare` (hub) ↔ `de-escalation-techniques-healthcare` ↔ `how-to-deal-with-angry-patients` ↔ `de-escalation-training-healthcare-workers` (MOFU pillar), fully meshed + linking the 7 solutions LPs.

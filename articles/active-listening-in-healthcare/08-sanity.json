@@ -1,13 +1,13 @@
 {
   "_id": "drafts.active-listening-in-healthcare",
   "_type": "post",
-  "title": "Active Listening in Healthcare: Techniques, Examples, and How to Build the Skill",
+  "title": "Active Listening in Nursing: Techniques & Real Examples",
   "slug": {
     "_type": "slug",
     "current": "active-listening-in-healthcare"
   },
-  "headline": "Active Listening in Healthcare: Techniques, Examples, and How to Build the Skill",
-  "description": "What active listening in healthcare really means, the techniques that work at the bedside, real nursing examples, and how to actually build the skill.",
+  "headline": "Active Listening in Nursing: Techniques and Real Examples",
+  "description": "Active listening in nursing: what it really means at the bedside, the core techniques, real nursing examples, and how to actually build the skill.",
   "funnelStage": "TOFU",
   "cta": "library",
   "tags": [
@@ -18,7 +18,7 @@
     "active listening skills",
     "importance of active listening in nursing"
   ],
-  "date": "2026-06-30",
+  "date": "2026-07-21",
   "author": {
     "_type": "reference",
     "_ref": "HipUx4AkhoAVzOqaoIy12z"
@@ -706,12 +706,17 @@
     },
     {
       "_type": "block",
-      "_key": "k2r",
+      "_key": "k2u",
       "style": "normal",
       "markDefs": [
         {
           "_type": "link",
           "_key": "k2o",
+          "href": "/blog/de-escalation-techniques-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k2r",
           "href": "/blog/how-to-deal-with-angry-patients"
         }
       ],
@@ -728,7 +733,7 @@
           "_type": "span",
           "_key": "k2n",
           "marks": [],
-          "text": " A relative is sharp and demanding at the desk. Rather than getting defensive, the nurse lets them finish, reflects the underlying concern (\"It sounds like you're frightened we've missed something\"), and de-escalates by acknowledging it. (More on this in "
+          "text": " A relative is sharp and demanding at the desk. Rather than getting defensive, the nurse lets them finish, reflects the underlying concern (\"It sounds like you're frightened we've missed something\"), and "
         },
         {
           "_type": "span",
@@ -736,37 +741,27 @@
           "marks": [
             "k2o"
           ],
-          "text": "dealing with angry patients"
+          "text": "de-escalates"
         },
         {
           "_type": "span",
           "_key": "k2q",
           "marks": [],
-          "text": ".)"
-        }
-      ],
-      "level": 1,
-      "listItem": "bullet"
-    },
-    {
-      "_type": "block",
-      "_key": "k2u",
-      "style": "normal",
-      "markDefs": [],
-      "children": [
+          "text": " by acknowledging it. (More on this in "
+        },
         {
           "_type": "span",
           "_key": "k2s",
           "marks": [
-            "strong"
+            "k2r"
           ],
-          "text": "The under-reported symptom."
+          "text": "dealing with angry patients"
         },
         {
           "_type": "span",
           "_key": "k2t",
           "marks": [],
-          "text": " A patient mentions, almost in passing, that they've been \"a bit short of breath.\" A nurse who's truly listening picks up the throwaway line and follows it instead of moving to the next checklist item — and surfaces something clinically important."
+          "text": ".)"
         }
       ],
       "level": 1,
@@ -784,11 +779,35 @@
           "marks": [
             "strong"
           ],
-          "text": "Discharge teaching."
+          "text": "The under-reported symptom."
         },
         {
           "_type": "span",
           "_key": "k2w",
+          "marks": [],
+          "text": " A patient mentions, almost in passing, that they've been \"a bit short of breath.\" A nurse who's truly listening picks up the throwaway line and follows it instead of moving to the next checklist item — and surfaces something clinically important."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k30",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k2y",
+          "marks": [
+            "strong"
+          ],
+          "text": "Discharge teaching."
+        },
+        {
+          "_type": "span",
+          "_key": "k2z",
           "marks": [],
           "text": " Instead of reciting instructions, the nurse asks the patient to say the plan back, listens for the gaps, and fills them. The patient leaves actually understanding what to do."
         }
@@ -798,29 +817,15 @@
     },
     {
       "_type": "block",
-      "_key": "k2z",
+      "_key": "k32",
       "style": "h2",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k2y",
+          "_key": "k31",
           "marks": [],
           "text": "Barriers to active listening in healthcare (and how to overcome them)"
-        }
-      ]
-    },
-    {
-      "_type": "block",
-      "_key": "k31",
-      "style": "normal",
-      "markDefs": [],
-      "children": [
-        {
-          "_type": "span",
-          "_key": "k30",
-          "marks": [],
-          "text": "Most clinicians know how to listen. What stops them is the environment, and naming the barriers is the first step to beating them."
         }
       ]
     },
@@ -832,21 +837,11 @@
       "children": [
         {
           "_type": "span",
-          "_key": "k32",
-          "marks": [
-            "strong"
-          ],
-          "text": "Time pressure."
-        },
-        {
-          "_type": "span",
           "_key": "k33",
           "marks": [],
-          "text": " When you have six patients and twenty minutes, listening feels like a luxury. But a few seconds of genuine attention up front usually saves time later by getting the real issue out sooner. Sitting down, even briefly, helps more than staying longer while standing."
+          "text": "Most clinicians know how to listen. What stops them is the environment, and naming the barriers is the first step to beating them."
         }
-      ],
-      "level": 1,
-      "listItem": "bullet"
+      ]
     },
     {
       "_type": "block",
@@ -860,13 +855,13 @@
           "marks": [
             "strong"
           ],
-          "text": "The EHR screen."
+          "text": "Time pressure."
         },
         {
           "_type": "span",
           "_key": "k36",
           "marks": [],
-          "text": " Documentation pulls eyes and attention away from the patient. Where you can, gather the story first and chart after, or narrate what you're typing so the patient doesn't feel ignored."
+          "text": " When you have six patients and twenty minutes, listening feels like a luxury. But a few seconds of genuine attention up front usually saves time later by getting the real issue out sooner. Sitting down, even briefly, helps more than staying longer while standing."
         }
       ],
       "level": 1,
@@ -884,13 +879,13 @@
           "marks": [
             "strong"
           ],
-          "text": "Noise and interruptions."
+          "text": "The EHR screen."
         },
         {
           "_type": "span",
           "_key": "k39",
           "marks": [],
-          "text": " Wards are loud and chaotic. Closing a door, lowering your voice, and turning your body away from the corridor signals that this conversation has your focus."
+          "text": " Documentation pulls eyes and attention away from the patient. Where you can, gather the story first and chart after, or narrate what you're typing so the patient doesn't feel ignored."
         }
       ],
       "level": 1,
@@ -908,11 +903,35 @@
           "marks": [
             "strong"
           ],
-          "text": "Burnout and compassion fatigue."
+          "text": "Noise and interruptions."
         },
         {
           "_type": "span",
           "_key": "k3c",
+          "marks": [],
+          "text": " Wards are loud and chaotic. Closing a door, lowering your voice, and turning your body away from the corridor signals that this conversation has your focus."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet"
+    },
+    {
+      "_type": "block",
+      "_key": "k3g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k3e",
+          "marks": [
+            "strong"
+          ],
+          "text": "Burnout and compassion fatigue."
+        },
+        {
+          "_type": "span",
+          "_key": "k3f",
           "marks": [],
           "text": " Listening takes emotional energy, and depleted staff have less of it. This is an organizational issue as much as an individual one — it's hard to listen well on your tenth hour. Protecting staff wellbeing is part of protecting patient communication."
         }
@@ -922,13 +941,13 @@
     },
     {
       "_type": "block",
-      "_key": "k3f",
+      "_key": "k3i",
       "style": "h2",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k3e",
+          "_key": "k3h",
           "marks": [],
           "text": "How nurses build active listening skills"
         }
@@ -936,13 +955,13 @@
     },
     {
       "_type": "block",
-      "_key": "k3h",
+      "_key": "k3k",
       "style": "normal",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k3g",
+          "_key": "k3j",
           "marks": [],
           "text": "Here's the honest part. Everything above is easy to read and hard to do consistently — with a frightened patient, an angry family, or your tenth admission of the shift."
         }
@@ -950,13 +969,13 @@
     },
     {
       "_type": "block",
-      "_key": "k3j",
+      "_key": "k3m",
       "style": "h3",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k3i",
+          "_key": "k3l",
           "marks": [],
           "text": "Why you can't learn it from a poster"
         }
@@ -964,13 +983,13 @@
     },
     {
       "_type": "block",
-      "_key": "k3l",
+      "_key": "k3o",
       "style": "normal",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k3k",
+          "_key": "k3n",
           "marks": [],
           "text": "Active listening is a skill, and skills don't transfer from a lecture or a break-room poster to a real, emotionally charged conversation. You can know every SOLER letter and still talk over a scared patient when you're behind. The gap between knowing and doing only closes with repetition — actually having the hard conversations, getting feedback, and trying again."
         }
@@ -978,13 +997,13 @@
     },
     {
       "_type": "block",
-      "_key": "k3n",
+      "_key": "k3q",
       "style": "h3",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k3m",
+          "_key": "k3p",
           "marks": [],
           "text": "Practice the conversations"
         }
@@ -992,18 +1011,13 @@
     },
     {
       "_type": "block",
-      "_key": "k41",
+      "_key": "k44",
       "style": "normal",
       "markDefs": [
         {
           "_type": "link",
-          "_key": "k3p",
-          "href": "/library"
-        },
-        {
-          "_type": "link",
           "_key": "k3s",
-          "href": "/blog/communication-in-healthcare"
+          "href": "/library"
         },
         {
           "_type": "link",
@@ -1013,29 +1027,20 @@
         {
           "_type": "link",
           "_key": "k3y",
+          "href": "/blog/conflict-resolution-in-healthcare"
+        },
+        {
+          "_type": "link",
+          "_key": "k41",
           "href": "/blog/de-escalation-training-healthcare-workers"
         }
       ],
       "children": [
         {
           "_type": "span",
-          "_key": "k3o",
-          "marks": [],
-          "text": "The traditional way to build this is role-play in communication workshops, which works but is expensive and hard to schedule across every shift. Newer tools make the same practice available on demand: "
-        },
-        {
-          "_type": "span",
-          "_key": "k3q",
-          "marks": [
-            "k3p"
-          ],
-          "text": "Trainio"
-        },
-        {
-          "_type": "span",
           "_key": "k3r",
           "marks": [],
-          "text": " is AI voice-roleplay for healthcare teams, where staff practice real patient conversations out loud — an anxious patient, an angry relative, a discharge explanation — and get instant feedback on how well they listened and responded. It's the same logic as a clinical simulation: rehearse the moment before it's real. To go deeper, start with the fundamentals of "
+          "text": "The traditional way to build this is role-play in communication workshops, which works but is expensive and hard to schedule across every shift. Newer tools make the same practice available on demand: "
         },
         {
           "_type": "span",
@@ -1043,13 +1048,13 @@
           "marks": [
             "k3s"
           ],
-          "text": "communication in healthcare"
+          "text": "Trainio"
         },
         {
           "_type": "span",
           "_key": "k3u",
           "marks": [],
-          "text": " and "
+          "text": " is AI voice-roleplay for healthcare teams, where staff practice real patient conversations out loud — an anxious patient, an angry relative, a discharge explanation — and get instant feedback on how well they listened and responded. It's the same logic as a clinical simulation: rehearse the moment before it's real. To go deeper, start with the fundamentals of "
         },
         {
           "_type": "span",
@@ -1063,7 +1068,7 @@
           "_type": "span",
           "_key": "k3x",
           "marks": [],
-          "text": ", or build a structured program with "
+          "text": ", learn what to do "
         },
         {
           "_type": "span",
@@ -1071,11 +1076,25 @@
           "marks": [
             "k3y"
           ],
-          "text": "de-escalation training"
+          "text": "when listening turns into disagreement"
         },
         {
           "_type": "span",
           "_key": "k40",
+          "marks": [],
+          "text": ", or build a structured program with "
+        },
+        {
+          "_type": "span",
+          "_key": "k42",
+          "marks": [
+            "k41"
+          ],
+          "text": "de-escalation training"
+        },
+        {
+          "_type": "span",
+          "_key": "k43",
           "marks": [],
           "text": "."
         }
@@ -1083,13 +1102,13 @@
     },
     {
       "_type": "block",
-      "_key": "k43",
+      "_key": "k46",
       "style": "normal",
       "markDefs": [],
       "children": [
         {
           "_type": "span",
-          "_key": "k42",
+          "_key": "k45",
           "marks": [],
           "text": "Listening is the most underrated clinical skill there is — and the most trainable. Treat it like one: name the techniques, practice them, and get feedback until they hold under pressure."
         }
@@ -1099,31 +1118,37 @@
   "faqs": [
     {
       "_type": "faq",
-      "_key": "k44",
+      "_key": "k47",
       "q": "What is active listening in nursing?",
       "a": "Active listening in nursing is concentrating fully on a patient — their words, tone, and body language — to understand their real meaning, then reflecting it back to confirm you understood. It's a core clinical communication skill because accurate information, trust, and safe care all depend on patients feeling genuinely heard."
     },
     {
       "_type": "faq",
-      "_key": "k45",
+      "_key": "k48",
       "q": "What are the 5 active listening techniques?",
       "a": "Five core techniques are: (1) give your full attention (sit down, face the patient, put the screen aside), (2) reflect and paraphrase what you heard, (3) ask open-ended questions and clarify, (4) don't interrupt — let the patient finish, and (5) summarize and confirm understanding at the end."
     },
     {
       "_type": "faq",
-      "_key": "k46",
+      "_key": "k49",
       "q": "What is the 80/20 rule of active listening?",
       "a": "The 80/20 rule is a guideline to spend roughly 80% of a conversation listening and only about 20% talking. In healthcare it's a reminder to resist the urge to interrupt or jump to solutions, and to give the patient room to say what they actually came to say."
     },
     {
       "_type": "faq",
-      "_key": "k47",
+      "_key": "k4a",
       "q": "What are the 4 types of active listening?",
       "a": "There's no single official list, but listening is commonly described in four types: informational (to learn facts), critical (to evaluate), empathetic or therapeutic (to understand feelings), and appreciative (for enjoyment). In nursing, empathetic or therapeutic listening matters most, because the goal is to understand the patient's experience, not just collect data."
     },
     {
       "_type": "faq",
-      "_key": "k48",
+      "_key": "k4b",
+      "q": "What is an example of active listening in nursing?",
+      "a": "A patient says, \"I don't want to take that medication anymore.\" Instead of correcting them, the nurse puts down the chart, makes eye contact, and reflects: \"It sounds like something about it is bothering you — tell me what's been happening.\" The patient reveals a side effect nobody had documented. That's active listening in nursing: full attention, reflection, an open question — and information that changes care."
+    },
+    {
+      "_type": "faq",
+      "_key": "k4c",
       "q": "Why is active listening important in healthcare?",
       "a": "Because so much of safe care depends on what patients tell you. Active listening surfaces more accurate histories, builds the trust that drives adherence, reduces misunderstandings and errors, and improves the patient experience — including the communication measures hospitals are scored on."
     }

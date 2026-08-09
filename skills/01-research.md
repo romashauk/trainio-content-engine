@@ -104,7 +104,7 @@ AI Overviews don't answer one query — they synthesize a **cluster of sub-quest
 - **The page-1 gap** (one sentence — the angle) and **3 strongest information-gain opportunities**, incl. which gain elements are feasible (VoC quote / product data / coined framework / original mini-analysis — see `skills/01b-voc.md` and stage 03's gain gate).
 - **Cannibalization verdict** (checked against the live blog, not just Ahrefs).
 - **Internal-link map** (from / to).
-- **Target length** — based on what ranks, not a fixed number.
+- **Length tier** (`brand/guidelines/content_guidelines.md` §Length): count the **real competitors** (content-matched page-1 articles only — not directories/stubs/forums) and the **median word count of the top 3** → **Tier A/B/C** → target range. Record it as `Tier <A|B|C> — <n> real competitors, median ~<w>w → target <lo>–<hi>` (hard cap 2,500). Stage 03 turns this into the front-matter `word_count` number with visible arithmetic.
 - **Metrics table** for the shortlist (kw, volume, KD, TP, parent, intent, SERP features).
 
 ## Quality bar

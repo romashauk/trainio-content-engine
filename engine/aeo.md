@@ -20,6 +20,9 @@ Goal: be the page that featured snippets, AI Overviews, and AI assistants quote.
     - **Interactive** when the unit benefits from one-at-a-time reading (many items, per-item depth, step explorers, pickers, quizzes/self-tests). Deep prose (H3 runs, step sections) may coexist with a compact interactive *selector* of the same items — that's navigation, not duplication; an adjacent identical table may not.
     Vary the choice across articles — some pages carry the table, others the interactive; aim for one interactive per article where a natural unit exists (a Trainio signature). Interactives always get a `fallbackImage` (crawlers/no-JS), and if the interactive is the only render of load-bearing facts, those facts must also surface in the section's prose.
 
+    **The "compact selector" exception is NARROW — read this before invoking it (Roman, 2026-07-14).** It permits a *navigational* element: item names and a one-line label, nothing more. The moment the interactive (or an infographic) carries the same *substance* as the prose — the same explanations, the same scripts, the same failure modes — it is duplication, and it ships as a visible duplicate section on the page. This exact failure shipped in the SPIKES draft: a six-step explorer that reproduced the six H3 sections verbatim, plus an infographic that restated the three "What breaks it" lines. Roman: *"you just duplicated the section… you should never do this."*
+    **The test (apply it, don't reason around it):** *could a reader skip the prose entirely and lose nothing?* If yes, it's duplication — cut one, or change the interactive to a unit whose content exists nowhere else (a self-test on new scenarios, a calculator, a diagnostic). "It's navigation" is not a defense once the panel holds real content.
+
 ## Authority signals (E-E-A-T)
 
 - First-hand evidence beats paraphrase: real examples, numbers, tests, screenshots (`[IMAGE: …]` markers).
